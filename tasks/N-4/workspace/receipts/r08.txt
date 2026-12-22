@@ -1,0 +1,4 @@
+Merchant: Steakhouse
+Date: 2025-03-04
+Category: meal
+Amount: $80.00

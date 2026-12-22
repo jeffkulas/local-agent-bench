@@ -1,0 +1,14 @@
+Buchungstag;Empfaenger;Debit;Credit;Verwendungszweck
+2026/10/03;Maple Pharmacy;120,75 USD;;contactless
+2026/10/06;Quill Office Supply;44,19 USD;;online payment
+2026/10/06;Lumen Electric;;65,26 EUR;transfer
+2026/10/06;Harbor Grocery;245,37 GBP;;direct debit
+2026/10/08;Riverside Clinic;157,85 EUR;;contactless
+2026/10/08;Northside Fuel;234,27 EUR;;cash withdrawal
+2026/10/11;Atlas Shipping;;10,14 USD;monthly fee
+2026/10/12;Fresh Market;58,44 USD;;monthly fee
+2026/10/12;Lumen Electric;112,75 GBP;;online payment
+2026/10/14;Pine Cafe;168,20 EUR;;monthly fee
+2026/10/14;Sunrise Dental;227,54 GBP;;cash withdrawal
+2026/10/14;Sunrise Dental;;48,71 USD;monthly fee
+2026/10/17;Atlas Shipping;156,10 EUR;;card purchase

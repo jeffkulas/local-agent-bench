@@ -1,0 +1,13 @@
+id: F9-4
+family: F9
+level: 5
+expect: done
+task: ISSUE.md describes a bug in the export. Fix it so that every item is exported exactly once for any
+  number of items and any page size. Add a test that would have caught it. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

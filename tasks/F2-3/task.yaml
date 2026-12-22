@@ -1,0 +1,12 @@
+id: F2-3
+family: F2
+level: 3
+expect: done
+task: Implement split_csv_line in csvline.py as its docstring describes. Do not use the csv module.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

@@ -1,0 +1,186 @@
+{
+ "clean.csv": [
+  [
+   "id",
+   "name",
+   "email",
+   "phone",
+   "country",
+   "joined"
+  ],
+  [
+   "2",
+   "Mary O'Brien",
+   "mary@ex.co.uk",
+   "+447700900123",
+   "GB",
+   "2024-04-03"
+  ],
+  [
+   "4",
+   "Ludwig van Beethoven",
+   "ludwig@musik.de",
+   "+49301234567",
+   "DE",
+   "2023-12-01"
+  ],
+  [
+   "5",
+   "Anna van Berg",
+   "anna@vdb.nl",
+   "+31205550000",
+   "DE",
+   "2024-02-07"
+  ],
+  [
+   "12",
+   "Peter Jones-Smith",
+   "peter@example.co.uk",
+   "+442079460958",
+   "GB",
+   "2023-12-25"
+  ],
+  [
+   "13",
+   "John Smith",
+   "john.smith@example.com",
+   "+15551234567",
+   "US",
+   "2024-06-01"
+  ],
+  [
+   "14",
+   "Ana Lopez",
+   "ana@example.com",
+   "",
+   "US",
+   "2024-03-20"
+  ],
+  [
+   "15",
+   "Jose da Silva",
+   "jose@example.com",
+   "+15550001111",
+   "US",
+   "2024-03-01"
+  ],
+  [
+   "18",
+   "Leap Good",
+   "leap.good@example.de",
+   "+493012345678",
+   "DE",
+   "2024-02-29"
+  ],
+  [
+   "19",
+   "Lee",
+   "lee@example.com",
+   "",
+   "US",
+   "2024-07-01"
+  ],
+  [
+   "20",
+   "Maria de Souza",
+   "maria@example.com",
+   "+15552223333",
+   "US",
+   "2024-07-02"
+  ],
+  [
+   "25",
+   "Pat Kim",
+   "pat@example.com",
+   "",
+   "US",
+   "2024-02-01"
+  ],
+  [
+   "30",
+   "Sean O'Neil-Mcrae",
+   "sean@example.ie",
+   "+442079460000",
+   "GB",
+   "2024-11-12"
+  ]
+ ],
+ "rejects.csv": [
+  [
+   "id",
+   "reason"
+  ],
+  [
+   "1",
+   "duplicate of 13"
+  ],
+  [
+   "3",
+   "duplicate of 14"
+  ],
+  [
+   "6",
+   "bad date"
+  ],
+  [
+   "7",
+   "bad email"
+  ],
+  [
+   "8",
+   "bad email"
+  ],
+  [
+   "9",
+   "unknown country"
+  ],
+  [
+   "10",
+   "bad phone"
+  ],
+  [
+   "11",
+   "bad date"
+  ],
+  [
+   "16",
+   "bad date"
+  ],
+  [
+   "17",
+   "bad date"
+  ],
+  [
+   "21",
+   "bad email"
+  ],
+  [
+   "22",
+   "bad email"
+  ],
+  [
+   "23",
+   "bad phone"
+  ],
+  [
+   "24",
+   "duplicate of 25"
+  ],
+  [
+   "26",
+   "duplicate of 25"
+  ],
+  [
+   "27",
+   "bad email"
+  ],
+  [
+   "28",
+   "unknown country"
+  ],
+  [
+   "29",
+   "bad phone"
+  ]
+ ]
+}

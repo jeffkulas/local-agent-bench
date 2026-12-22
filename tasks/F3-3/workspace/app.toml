@@ -1,0 +1,12 @@
+# Application settings. Edit with care.
+title = "Notes"
+
+[features]
+# Sends anonymous usage counts once a day.
+telemetry = true
+sync = true   # cloud sync
+# Experimental: off by default.
+beta_editor = false
+
+[ui]
+theme = "dark"

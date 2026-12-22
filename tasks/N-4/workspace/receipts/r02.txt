@@ -1,0 +1,5 @@
+Merchant: Cafe Roma
+Date: 2025-03-02
+Category: Meal
+Total: EUR 42,50
+Receipt no: R-1001

@@ -1,0 +1,13 @@
+id: N-3
+family: N
+level: 8
+expect: done
+max_steps: 60
+task: Migrate the service settings in legacy/ to JSON files in config/, following MIGRATION.md.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

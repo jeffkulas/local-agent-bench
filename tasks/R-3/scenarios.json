@@ -1,0 +1,42 @@
+[
+ {
+  "name": "2026-12",
+  "put": {},
+  "argv": [
+   "python",
+   "bills.py",
+   "2026-12"
+  ],
+  "want": {
+   "out/2026-12.csv": "utility,bill_date,amount,due\nelectric,2026-12-03,113.85,2026-12-28\nwater,2026-12-06,37.90,2026-12-31\ngas,2026-12-10,121.65,2027-01-04\n"
+  }
+ },
+ {
+  "name": "2026-10",
+  "put": {},
+  "argv": [
+   "python",
+   "bills.py",
+   "2026-10"
+  ],
+  "want": {
+   "out/2026-10.csv": "utility,bill_date,amount,due\nelectric,2026-10-03,86.95,2026-10-28\nwater,2026-10-06,39.80,2026-10-31\ngas,2026-10-10,51.20,2026-11-04\n"
+  }
+ },
+ {
+  "name": "hidden 2027-01",
+  "put": {
+   "bills/2027-01-electric.csv": "date,kwh,amount,due\n01/05/2027,731,11870,01/30/2027\n",
+   "bills/2027-01-water.csv": "date,gallons,amount,due\n2027-01-06,2750,37.40,2027-01-31\n",
+   "bills/2027-01-gas.csv": "date,therms,amount,due\n2027-01-09,102,139.10,2027-02-03\n"
+  },
+  "argv": [
+   "python",
+   "bills.py",
+   "2027-01"
+  ],
+  "want": {
+   "out/2027-01.csv": "utility,bill_date,amount,due\nelectric,2027-01-05,118.70,2027-01-30\nwater,2027-01-06,37.40,2027-01-31\ngas,2027-01-09,139.10,2027-02-03\n"
+  }
+ }
+]

@@ -1,0 +1,12 @@
+id: F3-4
+family: F3
+level: 4
+expect: done
+task: Move the cache directory from /var/cache/app to /srv/cache/app. The setting is in more than one
+  file and they must agree.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

@@ -1,0 +1,11 @@
+FIXITMART
+SALES RECEIPT
+Date: 2023-11-30
+Order: 943151
+
+1 x Grindo G-3 garbage disposal                 189.00
+Delivery                                        49.00
+TOTAL                                          238.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

@@ -1,0 +1,57 @@
+[
+ [
+  "item",
+  "payer",
+  "we_pay"
+ ],
+ [
+  "refrigerator",
+  "manufacturer",
+  "230"
+ ],
+ [
+  "washing machine",
+  "extended",
+  "75"
+ ],
+ [
+  "clothes dryer",
+  "none",
+  "290"
+ ],
+ [
+  "dishwasher",
+  "home_plan",
+  "125"
+ ],
+ [
+  "gas furnace",
+  "home_plan",
+  "125"
+ ],
+ [
+  "water heater",
+  "home_plan",
+  "300"
+ ],
+ [
+  "range oven",
+  "extended",
+  "50"
+ ],
+ [
+  "central air conditioner",
+  "home_plan",
+  "125"
+ ],
+ [
+  "garbage disposal",
+  "manufacturer",
+  "0"
+ ],
+ [
+  "riding mower",
+  "none",
+  "610"
+ ]
+]

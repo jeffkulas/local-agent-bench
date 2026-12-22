@@ -1,0 +1,14 @@
+Dunmore Credit Union transaction export v2
+Booking date	Counterparty	Amount (cents)	Ccy	Reference
+20261001	Metro Parking	4555	EUR	cash withdrawal
+20261002	City Water	-639	CHF	monthly fee
+20261002	Harbor Grocery	5338	USD	cash withdrawal
+20261002	Maple Pharmacy	-15037	USD	contactless
+20261004	Pine Cafe	-1125	CHF	direct debit
+20261004	Willow Vet	5437	CHF	standing order
+20261006	Blue Line Transit	-15085	USD	cash withdrawal
+20261006	Quill Office Supply	-24176	EUR	transfer
+20261008	Granite Gym	-3935	EUR	transfer
+20261009	Harbor Grocery	-11507	USD	cash withdrawal
+20261010	Cedar Insurance	-24473	USD	contactless
+20261010	Lumen Electric	-3551	GBP	direct debit

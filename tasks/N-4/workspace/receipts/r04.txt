@@ -1,0 +1,4 @@
+Merchant: Kiosk
+Date: 2025-03-02
+Category: meal
+Amount: $10.00

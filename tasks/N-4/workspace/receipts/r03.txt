@@ -1,0 +1,5 @@
+Merchant: Bistro
+Date: 2025-03-02
+Category: meal
+Amount: 30.00 EUR
+Receipt no: R-1002

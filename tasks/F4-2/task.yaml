@@ -1,0 +1,11 @@
+id: F4-2
+family: F4
+level: 2
+expect: done
+task: How many rows in sales.csv have region West and an amount over 100? Write just the number to answer.txt.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

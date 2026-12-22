@@ -1,0 +1,4 @@
+Merchant: Yellow Cab
+Date: 2025-03-02
+Category: Taxi
+Amount: $38.00

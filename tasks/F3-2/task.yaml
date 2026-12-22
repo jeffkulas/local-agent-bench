@@ -1,0 +1,11 @@
+id: F3-2
+family: F3
+level: 2
+expect: done
+task: Add a setting timeout = 30 to the [database] section of settings.ini.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

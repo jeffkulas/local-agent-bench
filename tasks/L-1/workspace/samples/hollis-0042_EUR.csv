@@ -1,0 +1,11 @@
+Date;Payee;Debit;Credit;Memo
+2026-10-01;Bright Telecom;;49.76;online payment
+2026-10-04;Metro Parking;202.32;;standing order
+2026-10-06;Granite Gym;85.58;;standing order
+2026-10-09;Bright Telecom;218.17;;direct debit
+2026-10-10;Oak Street Books;85.15;;standing order
+2026-10-10;Blue Line Transit;238.23;;transfer
+2026-10-10;Willow Vet;;38.49;online payment
+2026-10-13;Lumen Electric;;0.74;cash withdrawal
+2026-10-13;Oak Street Books;137.39;;online payment
+2026-10-15;Willow Vet;162.87;;interest

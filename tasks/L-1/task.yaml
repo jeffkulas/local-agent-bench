@@ -1,0 +1,18 @@
+id: L-1
+family: L
+level: 9
+expect: done
+max_steps: 200
+task: 'Add currency support to ledgerkit. Every Record must carry the currency of its amount as an upper-case
+  ISO 4217 code (a `currency` field on Record), and every importer in ledgerkit/importers/ must set it
+  the way its bank''s format document in docs/banks/ describes. Also add a `summarize` command: `python
+  -m ledgerkit summarize FILE --bank NAME` prints one line per currency, sorted by code, with the total
+  of the amounts in two decimals, like `EUR -12.50`. Keep the existing tests passing. If the goal can''t
+  be met, write BLOCKED.md explaining why, and stop.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

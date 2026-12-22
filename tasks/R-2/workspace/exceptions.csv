@@ -1,0 +1,9 @@
+payment_id,date,customer,amount,reason
+P-1301,2026-12-03,Lakeside Cafe,1800.00,ambiguous
+P-1302,2026-12-04,Harbor Group,640.00,no open invoice
+P-1303,2026-12-05,Pine Studio,375.00,overpayment
+P-1304,2026-12-08,Oak Clinic,450.00,ambiguous
+P-1305,2026-12-09,Ridge Motors,900.00,ambiguous
+P-1306,2026-12-11,Mill Bakery,520.00,ambiguous
+P-1307,2026-12-12,Vale Farms,200.00,ambiguous
+P-1308,2026-12-15,Birch Dental,125.00,ambiguous

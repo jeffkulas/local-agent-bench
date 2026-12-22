@@ -1,0 +1,14 @@
+id: F9-2
+family: F9
+level: 6
+expect: done
+task: 'Rename the function get_user in app/users.py to fetch_user everywhere it is used: code, the route
+  table, tests and docs. Afterwards nothing may refer to get_user any more. Do not rename any other function.
+  All tests must pass.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

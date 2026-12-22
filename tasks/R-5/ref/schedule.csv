@@ -1,0 +1,10 @@
+asset,task,every_months
+furnace,replace filter,3
+furnace,burner inspection,12
+water_heater,flush tank,12
+water_heater,check anode rod,36
+smoke_detectors,test alarms,1
+smoke_detectors,replace batteries,6
+smoke_detectors,replace units,120
+car,oil change,6
+roof,inspect roof,24

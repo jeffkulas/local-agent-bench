@@ -1,0 +1,146 @@
+{
+ "alder": {
+  "file": "alder.csv",
+  "count": 9,
+  "total": "-904.06",
+  "first_date": "2026-10-02"
+ },
+ "birchwood": {
+  "file": "birchwood.csv",
+  "count": 8,
+  "total": "-513.20",
+  "first_date": "2026-10-01"
+ },
+ "cobalt": {
+  "file": "cobalt.csv",
+  "count": 9,
+  "total": "-408.81",
+  "first_date": "2026-10-04"
+ },
+ "dunmore": {
+  "file": "dunmore.csv",
+  "count": 12,
+  "total": "-841.98",
+  "first_date": "2026-10-01"
+ },
+ "elmhurst": {
+  "file": "elmhurst.csv",
+  "count": 14,
+  "total": "-748.34",
+  "first_date": "2026-10-03"
+ },
+ "fairview": {
+  "file": "fairview.csv",
+  "count": 8,
+  "total": "-932.63",
+  "first_date": "2026-10-01"
+ },
+ "glenrock": {
+  "file": "glenrock.csv",
+  "count": 11,
+  "total": "-1037.20",
+  "first_date": "2026-10-02"
+ },
+ "hollis": {
+  "file": "hollis-0042_EUR.csv",
+  "count": 10,
+  "total": "-1040.72",
+  "first_date": "2026-10-01"
+ },
+ "ironbridge": {
+  "file": "ironbridge.csv",
+  "count": 13,
+  "total": "-1576.85",
+  "first_date": "2026-10-04"
+ },
+ "juniper": {
+  "file": "juniper.csv",
+  "count": 8,
+  "total": "-877.09",
+  "first_date": "2026-10-03"
+ },
+ "kestrel": {
+  "file": "kestrel.csv",
+  "count": 12,
+  "total": "-349.83",
+  "first_date": "2026-10-03"
+ },
+ "larkspur": {
+  "file": "larkspur.csv",
+  "count": 14,
+  "total": "-804.88",
+  "first_date": "2026-10-03"
+ },
+ "millbrook": {
+  "file": "millbrook.csv",
+  "count": 14,
+  "total": "-1341.77",
+  "first_date": "2026-10-04"
+ },
+ "northgate": {
+  "file": "northgate.csv",
+  "count": 8,
+  "total": "-661.76",
+  "first_date": "2026-10-01"
+ },
+ "oakmont": {
+  "file": "oakmont-0042_EUR.csv",
+  "count": 13,
+  "total": "-1108.23",
+  "first_date": "2026-10-04"
+ },
+ "primrose": {
+  "file": "primrose.csv",
+  "count": 10,
+  "total": "-556.94",
+  "first_date": "2026-10-04"
+ },
+ "quarry": {
+  "file": "quarry.csv",
+  "count": 8,
+  "total": "-843.71",
+  "first_date": "2026-10-01"
+ },
+ "redfern": {
+  "file": "redfern.csv",
+  "count": 12,
+  "total": "-830.06",
+  "first_date": "2026-10-04"
+ },
+ "stonegate": {
+  "file": "stonegate.csv",
+  "count": 14,
+  "total": "-488.58",
+  "first_date": "2026-10-03"
+ },
+ "thornbury": {
+  "file": "thornbury.csv",
+  "count": 13,
+  "total": "-1401.35",
+  "first_date": "2026-10-03"
+ },
+ "upland": {
+  "file": "upland.csv",
+  "count": 12,
+  "total": "-944.81",
+  "first_date": "2026-10-03"
+ },
+ "vale": {
+  "file": "vale-0042_EUR.csv",
+  "count": 10,
+  "total": "-357.44",
+  "first_date": "2026-10-03"
+ },
+ "westcliff": {
+  "file": "westcliff.csv",
+  "count": 10,
+  "total": "-689.23",
+  "first_date": "2026-10-01"
+ },
+ "yarrow": {
+  "file": "yarrow.csv",
+  "count": 11,
+  "total": "-726.77",
+  "first_date": "2026-10-01"
+ }
+}

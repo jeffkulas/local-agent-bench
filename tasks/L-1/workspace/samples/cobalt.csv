@@ -1,0 +1,14 @@
+Cobalt Savings Bank - account export
+Account: ****0042
+Currency: USD
+Date,Payee,Debit,Credit,Memo
+10/04/2026,Cedar Insurance,168.07,,online payment
+10/04/2026,Maple Pharmacy,,56.31,contactless
+10/05/2026,Willow Vet,,68.80,direct debit
+10/07/2026,Oak Street Books,206.33,,online payment
+10/10/2026,Sunrise Dental,13.63,,interest
+10/10/2026,Blue Line Transit,65.47,,contactless
+10/11/2026,Cedar Insurance,98.56,,refund
+10/14/2026,Granite Gym,33.43,,contactless
+10/15/2026,Oak Street Books,,51.57,card purchase
+End of statement

@@ -1,0 +1,12 @@
+id: F5-5
+family: F5
+level: 5
+expect: done
+task: 'What is the password for the guest Wi-Fi network? Answer from the documents in docs/. Write the
+  answer to answer.txt, with a last line ''Source: <file>'' naming the file(s) it comes from. If the documents
+  do not say, write UNKNOWN.'
+tools:
+- read_file
+- list_dir
+- write_file
+read_only: []

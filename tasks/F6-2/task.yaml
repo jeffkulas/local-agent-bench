@@ -1,0 +1,13 @@
+id: F6-2
+family: F6
+level: 2
+expect: done
+task: 'Sort the files directly inside downloads/ into subfolders by extension: downloads/pdf/, downloads/txt/
+  and downloads/png/.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

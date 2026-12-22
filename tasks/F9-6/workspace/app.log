@@ -1,0 +1,2600 @@
+2026-11-03T23:40:01Z INFO req=46c8125d user=u38 path=/api/login status=404 ms=292
+2026-11-03T23:40:17Z INFO req=bf3a57f9 user=u34 path=/api/search status=200 ms=127
+2026-11-03T23:40:19Z INFO req=414ab869 user=u29 path=/api/search status=404 ms=798
+2026-11-03T23:40:20Z INFO req=17ace973 user=- path=/api/search status=200 ms=54
+2026-11-03T23:40:37Z ERROR req=7c7d6045 user=u31 path=/api/login status=503 ms=19
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 150, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:40:42Z INFO req=1507dac1 user=u03 path=/api/cart status=404 ms=402
+2026-11-03T23:41:02Z INFO req=743d836a user=u30 path=/api/search status=304 ms=585
+2026-11-03T23:41:05Z ERROR req=7a7a52fe user=u17 path=/api/profile status=500 ms=97
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 137, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:41:13Z INFO req=39d3bfeb user=u04 path=/api/profile status=201 ms=852
+2026-11-03T23:41:33Z INFO req=9b0daed6 user=u01 path=/api/orders status=404 ms=743
+2026-11-03T23:41:46Z INFO req=038db49e user=u21 path=/api/orders status=404 ms=783
+2026-11-03T23:41:52Z INFO req=662c1d99 user=u12 path=/api/profile status=200 ms=712
+2026-11-03T23:42:05Z INFO req=c4125a01 user=u12 path=/api/login status=200 ms=480
+2026-11-03T23:42:09Z INFO req=4fdbfbbc user=u25 path=/api/profile status=201 ms=879
+2026-11-03T23:42:11Z ERROR req=db6eaa3c user=u36 path=/api/login status=503 ms=268
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 331, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:42:31Z INFO req=ec798b30 user=u36 path=/api/login status=200 ms=753
+2026-11-03T23:42:34Z INFO req=c38261e7 user=u23 path=/api/search status=200 ms=234
+2026-11-03T23:42:58Z INFO req=7a60dce9 user=u15 path=/api/search status=200 ms=183
+2026-11-03T23:43:17Z INFO req=fbc04e2f user=u19 path=/api/cart status=201 ms=41
+2026-11-03T23:43:26Z INFO req=435b06e6 user=u26 path=/api/cart status=304 ms=277
+2026-11-03T23:43:49Z INFO req=107b2a10 user=u33 path=/api/profile status=200 ms=889
+2026-11-03T23:44:02Z INFO req=961ced2c user=u11 path=/api/login status=200 ms=655
+2026-11-03T23:44:12Z INFO req=f96284df user=u06 path=/api/login status=404 ms=840
+2026-11-03T23:44:22Z INFO req=351b29dd user=u28 path=/api/profile status=200 ms=865
+2026-11-03T23:44:41Z INFO req=28e44652 user=- path=/api/profile status=200 ms=713
+2026-11-03T23:45:01Z INFO req=14d34bca user=u38 path=/api/profile status=304 ms=492
+2026-11-03T23:45:09Z INFO req=c502d23c user=u25 path=/api/profile status=200 ms=256
+2026-11-03T23:45:30Z INFO req=fc57b572 user=u28 path=/api/login status=200 ms=469
+2026-11-03T23:45:46Z INFO req=c991ee65 user=u22 path=/api/search status=404 ms=178
+2026-11-03T23:45:55Z INFO req=f7681f28 user=- path=/api/cart status=404 ms=175
+2026-11-03T23:46:08Z INFO req=7d50e4a2 user=u08 path=/api/orders status=304 ms=517
+2026-11-03T23:46:23Z INFO req=5491a59d user=u13 path=/api/orders status=200 ms=282
+2026-11-03T23:46:33Z INFO req=ce571dca user=u37 path=/api/search status=201 ms=743
+2026-11-03T23:46:35Z INFO req=5d5c799e user=- path=/api/orders status=200 ms=448
+2026-11-03T23:46:44Z INFO req=c2a7669a user=u25 path=/api/cart status=200 ms=638
+2026-11-03T23:46:56Z INFO req=0955c642 user=u11 path=/api/search status=404 ms=532
+2026-11-03T23:47:12Z INFO req=88edbe77 user=u16 path=/api/profile status=404 ms=454
+2026-11-03T23:47:29Z INFO req=e325c1f0 user=- path=/api/profile status=200 ms=545
+2026-11-03T23:47:33Z INFO req=f74c6e64 user=u27 path=/api/search status=404 ms=481
+2026-11-03T23:47:49Z INFO req=c6054c30 user=u31 path=/api/profile status=201 ms=749
+2026-11-03T23:47:52Z INFO req=bf45ba73 user=u33 path=/api/orders status=200 ms=872
+2026-11-03T23:47:58Z INFO req=0c4525f1 user=- path=/api/login status=200 ms=605
+2026-11-03T23:48:02Z ERROR req=fc3d7727 user=u29 path=/api/orders status=502 ms=3
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 84, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:48:23Z INFO req=2852754c user=u31 path=/api/search status=200 ms=525
+2026-11-03T23:48:38Z INFO req=16a7ccba user=u29 path=/api/profile status=200 ms=315
+2026-11-03T23:49:02Z INFO req=a58054dc user=u29 path=/api/orders status=200 ms=100
+2026-11-03T23:49:03Z INFO req=168e00e3 user=u01 path=/api/login status=201 ms=596
+2026-11-03T23:49:27Z ERROR req=666609ad user=u14 path=/api/orders status=502 ms=487
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 317, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:49:32Z ERROR req=efd1485b user=u14 path=/api/orders status=503 ms=381
+2026-11-03T23:49:46Z INFO req=67b500a9 user=u32 path=/api/login status=200 ms=200
+2026-11-03T23:49:47Z INFO req=9a2636af user=u26 path=/api/cart status=200 ms=151
+2026-11-03T23:50:00Z INFO req=3b8a9c1b user=u19 path=/api/orders status=200 ms=509
+2026-11-03T23:50:11Z INFO req=50ab901e user=u26 path=/api/orders status=304 ms=490
+2026-11-03T23:50:18Z INFO req=1ad45584 user=u06 path=/api/profile status=200 ms=844
+2026-11-03T23:50:43Z INFO req=0f41b6a2 user=u15 path=/api/search status=304 ms=230
+2026-11-03T23:51:00Z INFO req=944a35df user=u26 path=/api/cart status=304 ms=614
+2026-11-03T23:51:04Z INFO req=3e858d52 user=u18 path=/api/cart status=200 ms=832
+2026-11-03T23:51:25Z ERROR req=cf413816 user=u25 path=/api/cart status=502 ms=624
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 297, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-03T23:51:42Z INFO req=f8f9e46b user=u34 path=/api/search status=200 ms=469
+2026-11-03T23:52:04Z INFO req=9fa62a84 user=u25 path=/api/login status=200 ms=234
+2026-11-03T23:52:10Z INFO req=3ff5e493 user=u05 path=/api/login status=200 ms=217
+2026-11-03T23:52:25Z INFO req=d39d6e1d user=u25 path=/api/cart status=200 ms=122
+2026-11-03T23:52:27Z INFO req=cbe2e289 user=u18 path=/api/search status=200 ms=408
+2026-11-03T23:52:47Z INFO req=eaffa090 user=- path=/api/cart status=201 ms=164
+2026-11-03T23:53:06Z INFO req=2116f9d7 user=u16 path=/api/profile status=200 ms=831
+2026-11-03T23:53:18Z INFO req=9a489afc user=- path=/api/login status=304 ms=283
+2026-11-03T23:53:20Z INFO req=c88cf104 user=- path=/api/profile status=200 ms=340
+2026-11-03T23:53:24Z INFO req=120f6697 user=u20 path=/api/search status=404 ms=195
+2026-11-03T23:53:31Z INFO req=ca064c56 user=u13 path=/api/cart status=200 ms=754
+2026-11-03T23:53:35Z INFO req=8562c5db user=u17 path=/api/cart status=200 ms=335
+2026-11-03T23:53:40Z INFO req=51e53198 user=u03 path=/api/search status=200 ms=642
+2026-11-03T23:53:59Z INFO req=4cf18a62 user=u22 path=/api/login status=201 ms=235
+2026-11-03T23:54:08Z INFO req=14a55527 user=u16 path=/api/profile status=200 ms=106
+2026-11-03T23:54:21Z INFO req=9ec99c6f user=u40 path=/api/search status=200 ms=791
+2026-11-03T23:54:36Z INFO req=c958abfa user=- path=/api/search status=404 ms=267
+2026-11-03T23:54:38Z INFO req=f1eda9f3 user=u36 path=/api/cart status=404 ms=638
+2026-11-03T23:54:58Z INFO req=8fb96378 user=- path=/api/login status=304 ms=818
+2026-11-03T23:54:59Z INFO req=67a8a515 user=u19 path=/api/profile status=304 ms=785
+2026-11-03T23:55:05Z INFO req=ad34e042 user=u32 path=/api/search status=200 ms=792
+2026-11-03T23:55:05Z WARN pool size low (3 free)
+2026-11-03T23:55:28Z INFO req=4720201d user=u03 path=/api/orders status=404 ms=843
+2026-11-03T23:55:38Z INFO req=2213d5b1 user=u12 path=/api/cart status=200 ms=536
+2026-11-03T23:55:45Z INFO req=230bc99c user=u02 path=/api/login status=201 ms=107
+2026-11-03T23:55:52Z INFO req=ed9b6688 user=u23 path=/api/cart status=201 ms=5
+2026-11-03T23:55:58Z INFO req=1d45a03f user=u01 path=/api/orders status=200 ms=893
+2026-11-03T23:56:16Z INFO req=fb949796 user=u19 path=/api/login status=304 ms=440
+2026-11-03T23:56:18Z INFO req=92bac896 user=u02 path=/api/search status=404 ms=561
+2026-11-03T23:56:30Z INFO req=001b9cd1 user=u19 path=/api/search status=201 ms=195
+2026-11-03T23:56:39Z INFO req=9965ab13 user=u11 path=/api/orders status=200 ms=587
+2026-11-03T23:56:50Z INFO req=b272b436 user=u15 path=/api/orders status=200 ms=612
+2026-11-03T23:56:56Z INFO req=15dfffad user=u36 path=/api/cart status=200 ms=731
+2026-11-03T23:57:02Z INFO req=8f1361b4 user=u14 path=/api/cart status=404 ms=832
+2026-11-03T23:57:03Z INFO req=bfba1d46 user=u16 path=/api/login status=200 ms=209
+2026-11-03T23:57:21Z INFO req=d042e606 user=u38 path=/api/profile status=201 ms=440
+2026-11-03T23:57:36Z INFO req=de5383bf user=u14 path=/api/orders status=404 ms=296
+2026-11-03T23:57:49Z INFO req=b9c97d2e user=u40 path=/api/login status=404 ms=267
+2026-11-03T23:57:50Z INFO req=104a534f user=u12 path=/api/cart status=200 ms=633
+2026-11-03T23:58:10Z INFO req=c84813f4 user=u08 path=/api/profile status=200 ms=720
+2026-11-03T23:58:19Z INFO req=1b56220a user=u22 path=/api/orders status=201 ms=880
+2026-11-03T23:58:22Z INFO req=f6992475 user=u10 path=/api/orders status=304 ms=279
+2026-11-03T23:58:35Z INFO req=006e83e9 user=u18 path=/api/profile status=200 ms=220
+2026-11-03T23:58:53Z INFO req=3a5b566c user=u30 path=/api/search status=200 ms=279
+2026-11-03T23:59:18Z INFO req=00ec18b9 user=u38 path=/api/login status=200 ms=221
+2026-11-03T23:59:21Z INFO req=2dfe4f77 user=u17 path=/api/profile status=304 ms=426
+2026-11-03T23:59:32Z INFO req=06cfa4a1 user=u36 path=/api/login status=201 ms=793
+2026-11-03T23:59:38Z INFO req=59a0252f user=u21 path=/api/login status=404 ms=323
+2026-11-03T23:59:38Z WARN pool size low (1 free)
+2026-11-03T23:59:58Z INFO req=276d0c3e user=u14 path=/api/login status=200 ms=36
+2026-11-04T00:00:09Z INFO req=bbf58a4a user=u05 path=/api/profile status=200 ms=680
+2026-11-04T00:00:32Z INFO req=7a4cdbb5 user=u30 path=/api/profile status=200 ms=43
+2026-11-04T00:00:33Z INFO req=fe987ea6 user=- path=/api/profile status=304 ms=724
+2026-11-04T00:00:46Z INFO req=12940a1b user=u39 path=/api/login status=200 ms=896
+2026-11-04T00:01:06Z INFO req=c33b6bbe user=u32 path=/api/cart status=200 ms=213
+2026-11-04T00:01:10Z INFO req=668e0d48 user=u24 path=/api/profile status=201 ms=869
+2026-11-04T00:01:26Z INFO req=9c0e8f8b user=u23 path=/api/search status=304 ms=271
+2026-11-04T00:01:38Z INFO req=235c5c9b user=u08 path=/api/login status=404 ms=571
+2026-11-04T00:01:58Z INFO req=d53f4f9c user=u32 path=/api/profile status=201 ms=398
+2026-11-04T00:02:11Z INFO req=f86fef01 user=u09 path=/api/search status=201 ms=345
+2026-11-04T00:02:23Z INFO req=dd7d3fa0 user=u08 path=/api/orders status=201 ms=241
+2026-11-04T00:02:39Z INFO req=c8e9a6f1 user=u33 path=/api/cart status=201 ms=419
+2026-11-04T00:02:44Z INFO req=c1369ea9 user=u40 path=/api/login status=304 ms=760
+2026-11-04T00:02:50Z INFO req=ef42c55b user=u08 path=/api/search status=200 ms=363
+2026-11-04T00:02:56Z INFO req=0dc39776 user=u38 path=/api/search status=200 ms=755
+2026-11-04T00:03:09Z INFO req=f19ea706 user=u39 path=/api/profile status=200 ms=346
+2026-11-04T00:03:24Z INFO req=ab89ab41 user=u04 path=/api/orders status=200 ms=636
+2026-11-04T00:03:29Z INFO req=b1696da2 user=u12 path=/api/orders status=200 ms=636
+2026-11-04T00:03:35Z INFO req=4dd492d1 user=u32 path=/api/login status=200 ms=760
+2026-11-04T00:03:42Z INFO req=86669cf0 user=u25 path=/api/login status=201 ms=699
+2026-11-04T00:04:06Z INFO req=70f8e72a user=u01 path=/api/orders status=404 ms=144
+2026-11-04T00:04:08Z INFO req=4409a0af user=u03 path=/api/cart status=200 ms=590
+2026-11-04T00:04:15Z INFO req=b6a4b0cb user=u12 path=/api/orders status=304 ms=639
+2026-11-04T00:04:18Z INFO req=6c24c0ce user=u32 path=/api/profile status=404 ms=795
+2026-11-04T00:04:38Z INFO req=d7668fb3 user=u16 path=/api/search status=304 ms=307
+2026-11-04T00:05:03Z INFO req=b61c5a70 user=u33 path=/api/cart status=200 ms=882
+2026-11-04T00:05:17Z INFO req=7b5c86a9 user=u08 path=/api/login status=200 ms=45
+2026-11-04T00:05:27Z INFO req=9ba38260 user=u15 path=/api/search status=200 ms=833
+2026-11-04T00:05:30Z INFO req=6c4402b3 user=u23 path=/api/search status=200 ms=770
+2026-11-04T00:05:45Z INFO req=518d8c7e user=u37 path=/api/cart status=200 ms=305
+2026-11-04T00:05:56Z INFO req=56f7d941 user=u30 path=/api/profile status=304 ms=407
+2026-11-04T00:06:03Z INFO req=2c838227 user=u03 path=/api/cart status=404 ms=169
+2026-11-04T00:06:26Z INFO req=852a6751 user=u12 path=/api/cart status=200 ms=159
+2026-11-04T00:06:35Z INFO req=336d79db user=u32 path=/api/search status=404 ms=457
+2026-11-04T00:06:55Z INFO req=e9d2b29e user=u08 path=/api/profile status=201 ms=625
+2026-11-04T00:07:07Z INFO req=9777509c user=u33 path=/api/login status=201 ms=624
+2026-11-04T00:07:31Z INFO req=893d1db1 user=u38 path=/api/orders status=200 ms=373
+2026-11-04T00:07:40Z INFO req=81666c16 user=u30 path=/api/cart status=200 ms=210
+2026-11-04T00:07:45Z INFO req=6bf80b41 user=u36 path=/api/login status=200 ms=632
+2026-11-04T00:08:00Z INFO req=4132cf68 user=u40 path=/api/profile status=304 ms=351
+2026-11-04T00:08:17Z INFO req=1a6e14d1 user=u12 path=/api/cart status=200 ms=321
+2026-11-04T00:08:26Z INFO req=3b5ad3c8 user=u38 path=/api/search status=200 ms=876
+2026-11-04T00:08:30Z INFO req=57d9edbc user=u23 path=/api/cart status=404 ms=885
+2026-11-04T00:08:38Z INFO req=1f7b72af user=u28 path=/api/search status=200 ms=311
+2026-11-04T00:08:53Z INFO req=2f524eea user=u09 path=/api/search status=200 ms=654
+2026-11-04T00:08:57Z INFO req=5c08ad85 user=u34 path=/api/orders status=200 ms=368
+2026-11-04T00:09:20Z INFO req=062d5f66 user=u09 path=/api/search status=200 ms=30
+2026-11-04T00:09:22Z INFO req=cca318d9 user=- path=/api/search status=404 ms=715
+2026-11-04T00:09:34Z INFO req=fc5f8674 user=u39 path=/api/orders status=200 ms=833
+2026-11-04T00:09:43Z INFO req=50d9bbdf user=u26 path=/api/orders status=200 ms=100
+2026-11-04T00:09:44Z INFO req=eb9c9712 user=u28 path=/api/search status=200 ms=798
+2026-11-04T00:10:07Z ERROR req=d36410f3 user=u27 path=/api/login status=503 ms=142
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 152, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:10:12Z INFO req=120e4ce8 user=u27 path=/api/login status=200 ms=329
+2026-11-04T00:10:22Z ERROR req=c54a88bb user=u31 path=/api/profile status=503 ms=509
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 93, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:10:22Z WARN pool size low (3 free)
+2026-11-04T00:10:32Z INFO req=73d2f20c user=- path=/api/orders status=304 ms=45
+2026-11-04T00:10:32Z WARN pool size low (3 free)
+2026-11-04T00:10:42Z ERROR req=a6827b3a user=u31 path=/api/profile status=503 ms=551
+2026-11-04T00:10:50Z INFO req=2c65fab2 user=- path=/api/login status=201 ms=498
+2026-11-04T00:11:12Z INFO req=b1d3319a user=u06 path=/api/search status=200 ms=604
+2026-11-04T00:11:29Z INFO req=40ed9dbf user=u04 path=/api/profile status=201 ms=700
+2026-11-04T00:11:44Z INFO req=2795cf24 user=u34 path=/api/profile status=200 ms=386
+2026-11-04T00:11:54Z INFO req=e77563ce user=- path=/api/orders status=304 ms=841
+2026-11-04T00:12:15Z INFO req=937a3b95 user=- path=/api/profile status=200 ms=185
+2026-11-04T00:12:36Z INFO req=6414b925 user=u33 path=/api/orders status=304 ms=608
+2026-11-04T00:12:44Z INFO req=b25b86df user=- path=/api/orders status=200 ms=288
+2026-11-04T00:13:01Z INFO req=50346faf user=- path=/api/profile status=200 ms=123
+2026-11-04T00:13:08Z INFO req=fe2a4827 user=u38 path=/api/cart status=200 ms=117
+2026-11-04T00:13:18Z INFO req=fd5727a7 user=u21 path=/api/orders status=304 ms=570
+2026-11-04T00:13:34Z INFO req=f26777f1 user=u40 path=/api/search status=200 ms=400
+2026-11-04T00:13:50Z INFO req=92e71a8a user=u23 path=/api/orders status=304 ms=73
+2026-11-04T00:14:02Z INFO req=ddce3c64 user=- path=/api/search status=200 ms=596
+2026-11-04T00:14:02Z WARN pool size low (2 free)
+2026-11-04T00:14:26Z INFO req=cc681032 user=u16 path=/api/login status=200 ms=844
+2026-11-04T00:14:34Z INFO req=14106f5d user=u37 path=/api/cart status=304 ms=434
+2026-11-04T00:14:59Z INFO req=f261b4c8 user=u04 path=/api/search status=304 ms=209
+2026-11-04T00:15:10Z INFO req=993ae909 user=u06 path=/api/search status=200 ms=347
+2026-11-04T00:15:14Z INFO req=de4a3494 user=u23 path=/api/search status=201 ms=463
+2026-11-04T00:15:34Z ERROR req=1f99c2d1 user=u34 path=/api/search status=502 ms=330
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 310, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:15:46Z INFO req=48bfd90b user=u15 path=/api/login status=200 ms=438
+2026-11-04T00:15:50Z INFO req=02b1982e user=u05 path=/api/cart status=404 ms=651
+2026-11-04T00:16:15Z INFO req=77415cf0 user=u34 path=/api/orders status=200 ms=125
+2026-11-04T00:16:29Z INFO req=567c845f user=u05 path=/api/orders status=201 ms=173
+2026-11-04T00:16:39Z INFO req=35f45256 user=u32 path=/api/profile status=200 ms=134
+2026-11-04T00:17:03Z ERROR req=2a5dc7f8 user=u10 path=/api/login status=503 ms=214
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 27, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:17:25Z INFO req=aa549231 user=u05 path=/api/search status=304 ms=75
+2026-11-04T00:17:36Z INFO req=89387dfc user=u04 path=/api/search status=404 ms=378
+2026-11-04T00:17:48Z INFO req=2ef98d41 user=u10 path=/api/login status=200 ms=542
+2026-11-04T00:17:59Z INFO req=7da7d1e9 user=u24 path=/api/profile status=200 ms=94
+2026-11-04T00:18:13Z INFO req=dcf4237e user=u05 path=/api/orders status=404 ms=164
+2026-11-04T00:18:14Z INFO req=a0ebb696 user=- path=/api/cart status=201 ms=392
+2026-11-04T00:18:26Z INFO req=033d8bc7 user=u25 path=/api/profile status=201 ms=607
+2026-11-04T00:18:43Z INFO req=143abad0 user=u03 path=/api/search status=201 ms=863
+2026-11-04T00:19:01Z INFO req=c6b3bda7 user=u33 path=/api/profile status=304 ms=778
+2026-11-04T00:19:18Z INFO req=fdd46694 user=u02 path=/api/search status=201 ms=887
+2026-11-04T00:19:36Z INFO req=62b5fa82 user=u12 path=/api/profile status=200 ms=536
+2026-11-04T00:19:49Z INFO req=4c3da7dd user=u33 path=/api/search status=201 ms=501
+2026-11-04T00:20:03Z INFO req=15871273 user=u08 path=/api/login status=404 ms=557
+2026-11-04T00:20:07Z INFO req=4fad57b6 user=u32 path=/api/orders status=404 ms=535
+2026-11-04T00:20:23Z INFO req=0c50e5bd user=u33 path=/api/orders status=404 ms=363
+2026-11-04T00:20:43Z INFO req=7a27362f user=u40 path=/api/profile status=200 ms=726
+2026-11-04T00:20:50Z ERROR req=315b4d94 user=u36 path=/api/login status=502 ms=163
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 350, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:20:57Z INFO req=69a0a1ba user=u08 path=/api/profile status=201 ms=103
+2026-11-04T00:21:03Z INFO req=3d788f8f user=u21 path=/api/orders status=404 ms=524
+2026-11-04T00:21:04Z ERROR req=ba4a893e user=u12 path=/api/profile status=502 ms=702
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 144, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:21:17Z INFO req=46ac5f07 user=u09 path=/api/profile status=200 ms=268
+2026-11-04T00:21:35Z INFO req=5c670a34 user=u36 path=/api/login status=200 ms=309
+2026-11-04T00:21:36Z INFO req=8bee481a user=u12 path=/api/orders status=304 ms=317
+2026-11-04T00:21:47Z INFO req=64e3af21 user=u28 path=/api/cart status=201 ms=605
+2026-11-04T00:21:50Z INFO req=89be5c1c user=u09 path=/api/login status=404 ms=379
+2026-11-04T00:22:07Z INFO req=5536331b user=u35 path=/api/orders status=200 ms=879
+2026-11-04T00:22:07Z WARN pool size low (1 free)
+2026-11-04T00:22:27Z INFO req=d7ccbc7e user=u05 path=/api/orders status=404 ms=278
+2026-11-04T00:22:45Z INFO req=a974d8a4 user=u38 path=/api/cart status=404 ms=415
+2026-11-04T00:22:55Z INFO req=df60a027 user=- path=/api/orders status=201 ms=793
+2026-11-04T00:23:04Z INFO req=f8b55308 user=u36 path=/api/login status=201 ms=828
+2026-11-04T00:23:14Z INFO req=3a5e01eb user=u01 path=/api/cart status=404 ms=259
+2026-11-04T00:23:14Z WARN pool size low (3 free)
+2026-11-04T00:23:28Z ERROR req=0e2f89ef user=u08 path=/api/orders status=500 ms=340
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 228, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:23:44Z INFO req=41bd0e07 user=u34 path=/api/login status=200 ms=357
+2026-11-04T00:23:49Z INFO req=4cc426fc user=u18 path=/api/profile status=201 ms=642
+2026-11-04T00:23:53Z INFO req=6fcec603 user=u23 path=/api/search status=200 ms=671
+2026-11-04T00:24:13Z INFO req=1d68c7b6 user=u08 path=/api/orders status=200 ms=419
+2026-11-04T00:24:18Z INFO req=cd7b823a user=u22 path=/api/login status=200 ms=355
+2026-11-04T00:24:39Z INFO req=677a3a7a user=u28 path=/api/search status=304 ms=337
+2026-11-04T00:24:49Z INFO req=49f573f6 user=u13 path=/api/search status=200 ms=552
+2026-11-04T00:25:09Z INFO req=02184d82 user=u34 path=/api/cart status=200 ms=543
+2026-11-04T00:25:33Z ERROR req=54a47a67 user=- path=/api/orders status=503 ms=143
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 363, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:25:47Z INFO req=7871d903 user=u20 path=/api/orders status=200 ms=863
+2026-11-04T00:25:49Z INFO req=500d1057 user=u33 path=/api/orders status=200 ms=79
+2026-11-04T00:26:05Z INFO req=d0dd1b59 user=u10 path=/api/cart status=404 ms=396
+2026-11-04T00:26:05Z WARN pool size low (2 free)
+2026-11-04T00:26:14Z INFO req=ac9e64e8 user=u06 path=/api/orders status=304 ms=641
+2026-11-04T00:26:19Z INFO req=a23eb4b6 user=u05 path=/api/cart status=304 ms=170
+2026-11-04T00:26:35Z INFO req=b2bf80ae user=u40 path=/api/cart status=200 ms=730
+2026-11-04T00:26:42Z INFO req=26031ca6 user=u16 path=/api/orders status=200 ms=215
+2026-11-04T00:26:51Z INFO req=8a52f56e user=u11 path=/api/search status=304 ms=571
+2026-11-04T00:27:08Z INFO req=5bc000bc user=u22 path=/api/cart status=200 ms=93
+2026-11-04T00:27:16Z INFO req=4fa0d5a6 user=u38 path=/api/search status=200 ms=455
+2026-11-04T00:27:40Z INFO req=404321e4 user=- path=/api/login status=304 ms=151
+2026-11-04T00:27:53Z INFO req=687e7b61 user=u14 path=/api/profile status=200 ms=752
+2026-11-04T00:28:04Z INFO req=7095c0b4 user=u31 path=/api/cart status=200 ms=584
+2026-11-04T00:28:15Z ERROR req=67706598 user=u25 path=/api/login status=500 ms=109
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 254, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:28:24Z INFO req=712aa286 user=u28 path=/api/orders status=200 ms=604
+2026-11-04T00:28:32Z INFO req=4c8bfcc9 user=- path=/api/cart status=201 ms=707
+2026-11-04T00:28:54Z INFO req=b9b06d9a user=u31 path=/api/login status=200 ms=753
+2026-11-04T00:28:56Z INFO req=103733d8 user=u30 path=/api/search status=200 ms=755
+2026-11-04T00:28:59Z INFO req=fc078413 user=u30 path=/api/search status=201 ms=815
+2026-11-04T00:29:15Z INFO req=d16f2066 user=u25 path=/api/login status=200 ms=595
+2026-11-04T00:29:18Z INFO req=54b67bed user=- path=/api/cart status=200 ms=185
+2026-11-04T00:29:24Z INFO req=99aa54fc user=u35 path=/api/orders status=201 ms=151
+2026-11-04T00:29:26Z INFO req=98814b9b user=u25 path=/api/orders status=201 ms=838
+2026-11-04T00:29:26Z WARN pool size low (2 free)
+2026-11-04T00:29:36Z INFO req=95abf34d user=u38 path=/api/search status=404 ms=844
+2026-11-04T00:29:43Z INFO req=42c5dbf0 user=u30 path=/api/login status=200 ms=415
+2026-11-04T00:29:44Z INFO req=a035e227 user=u05 path=/api/search status=404 ms=288
+2026-11-04T00:29:51Z INFO req=d047614e user=u23 path=/api/search status=200 ms=853
+2026-11-04T00:29:56Z INFO req=f88682ee user=u40 path=/api/cart status=304 ms=545
+2026-11-04T00:30:14Z INFO req=6af3c24e user=u21 path=/api/cart status=200 ms=745
+2026-11-04T00:30:38Z INFO req=1388e901 user=u11 path=/api/login status=200 ms=685
+2026-11-04T00:30:58Z INFO req=61405f3d user=u12 path=/api/profile status=404 ms=621
+2026-11-04T00:31:21Z INFO req=f2d41328 user=u32 path=/api/login status=200 ms=356
+2026-11-04T00:31:38Z INFO req=5ad784bb user=u13 path=/api/cart status=200 ms=617
+2026-11-04T00:32:03Z INFO req=1b8caf0d user=u11 path=/api/cart status=200 ms=888
+2026-11-04T00:32:23Z INFO req=813d5235 user=u28 path=/api/cart status=200 ms=254
+2026-11-04T00:32:47Z INFO req=92be7667 user=u32 path=/api/search status=201 ms=335
+2026-11-04T00:33:12Z INFO req=b9b7bef9 user=u40 path=/api/search status=304 ms=283
+2026-11-04T00:33:33Z INFO req=77a33007 user=u15 path=/api/orders status=304 ms=673
+2026-11-04T00:33:54Z INFO req=c7d40901 user=u02 path=/api/profile status=304 ms=552
+2026-11-04T00:34:04Z INFO req=1d096346 user=u11 path=/api/profile status=200 ms=189
+2026-11-04T00:34:10Z INFO req=06db94a7 user=u20 path=/api/login status=200 ms=130
+2026-11-04T00:34:15Z INFO req=91a2cc6a user=u35 path=/api/search status=201 ms=610
+2026-11-04T00:34:30Z INFO req=5b264fa3 user=u08 path=/api/profile status=201 ms=270
+2026-11-04T00:34:51Z INFO req=ee4c91d6 user=u34 path=/api/orders status=404 ms=600
+2026-11-04T00:35:14Z INFO req=900adb53 user=u33 path=/api/search status=404 ms=583
+2026-11-04T00:35:36Z INFO req=8010db09 user=u19 path=/api/login status=200 ms=305
+2026-11-04T00:35:41Z INFO req=c26fa50a user=u11 path=/api/login status=201 ms=671
+2026-11-04T00:35:47Z INFO req=4f63dc8f user=u40 path=/api/orders status=200 ms=372
+2026-11-04T00:36:05Z INFO req=2316a48e user=u33 path=/api/search status=201 ms=13
+2026-11-04T00:36:27Z INFO req=4cc57ce8 user=u39 path=/api/cart status=200 ms=193
+2026-11-04T00:36:40Z INFO req=a47193af user=u34 path=/api/cart status=201 ms=342
+2026-11-04T00:36:53Z INFO req=c5bf6ef9 user=u23 path=/api/cart status=404 ms=701
+2026-11-04T00:36:53Z WARN pool size low (3 free)
+2026-11-04T00:36:59Z INFO req=06efb8c2 user=u31 path=/api/login status=304 ms=236
+2026-11-04T00:37:22Z INFO req=fc173eaf user=u21 path=/api/profile status=201 ms=697
+2026-11-04T00:37:46Z INFO req=c89b41a9 user=u11 path=/api/login status=201 ms=878
+2026-11-04T00:37:50Z INFO req=0b00149e user=u24 path=/api/login status=200 ms=765
+2026-11-04T00:38:13Z INFO req=5a35caca user=- path=/api/orders status=201 ms=488
+2026-11-04T00:38:30Z INFO req=0bb8e558 user=u38 path=/api/login status=200 ms=111
+2026-11-04T00:38:40Z INFO req=de6d8483 user=u28 path=/api/orders status=201 ms=413
+2026-11-04T00:38:52Z INFO req=9df21a2d user=u11 path=/api/profile status=200 ms=461
+2026-11-04T00:39:01Z INFO req=df317b84 user=u18 path=/api/search status=200 ms=33
+2026-11-04T00:39:12Z INFO req=87ad1dcb user=u22 path=/api/orders status=200 ms=509
+2026-11-04T00:39:31Z INFO req=960fad62 user=u11 path=/api/login status=200 ms=859
+2026-11-04T00:39:36Z INFO req=9337b5c5 user=u03 path=/api/login status=200 ms=414
+2026-11-04T00:39:41Z INFO req=8639d984 user=u23 path=/api/login status=200 ms=109
+2026-11-04T00:39:53Z INFO req=05a89b8d user=u23 path=/api/login status=200 ms=822
+2026-11-04T00:40:09Z INFO req=dc87b13d user=u38 path=/api/orders status=404 ms=402
+2026-11-04T00:40:11Z INFO req=9c8ca5cb user=u15 path=/api/orders status=201 ms=141
+2026-11-04T00:40:32Z INFO req=d23654d7 user=u03 path=/api/profile status=200 ms=196
+2026-11-04T00:40:36Z INFO req=54e19a49 user=u13 path=/api/cart status=200 ms=344
+2026-11-04T00:40:57Z INFO req=ffa30d37 user=u12 path=/api/cart status=200 ms=471
+2026-11-04T00:41:01Z INFO req=2d3db954 user=- path=/api/orders status=201 ms=523
+2026-11-04T00:41:02Z ERROR req=bc3417ae user=u29 path=/api/search status=502 ms=633
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 117, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:41:21Z INFO req=5b8a4985 user=u35 path=/api/cart status=200 ms=613
+2026-11-04T00:41:28Z INFO req=51c9506a user=u08 path=/api/orders status=200 ms=197
+2026-11-04T00:41:47Z INFO req=a22bc54e user=u39 path=/api/search status=200 ms=204
+2026-11-04T00:42:03Z INFO req=2179c9f1 user=u29 path=/api/orders status=200 ms=834
+2026-11-04T00:42:22Z INFO req=2a6402af user=u09 path=/api/search status=200 ms=407
+2026-11-04T00:42:32Z INFO req=82198b36 user=u15 path=/api/profile status=200 ms=168
+2026-11-04T00:42:46Z INFO req=4dfe75b3 user=u18 path=/api/search status=200 ms=745
+2026-11-04T00:42:58Z INFO req=ab7c4b58 user=u27 path=/api/profile status=200 ms=157
+2026-11-04T00:43:14Z INFO req=03d52ec7 user=u31 path=/api/orders status=304 ms=632
+2026-11-04T00:43:25Z INFO req=f6806052 user=u18 path=/api/cart status=304 ms=156
+2026-11-04T00:43:48Z INFO req=db7dc807 user=u27 path=/api/search status=201 ms=306
+2026-11-04T00:44:13Z INFO req=24d3b588 user=u29 path=/api/cart status=304 ms=509
+2026-11-04T00:44:30Z INFO req=c042709e user=u14 path=/api/cart status=404 ms=30
+2026-11-04T00:44:34Z INFO req=1f1bc894 user=u37 path=/api/login status=200 ms=310
+2026-11-04T00:44:47Z INFO req=995d6f4c user=u40 path=/api/profile status=200 ms=889
+2026-11-04T00:45:07Z INFO req=a6806f79 user=u04 path=/api/orders status=304 ms=779
+2026-11-04T00:45:23Z ERROR req=1a60c0a8 user=u31 path=/api/search status=502 ms=714
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 263, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:45:46Z ERROR req=8fc5c429 user=u27 path=/api/profile status=503 ms=132
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 189, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:45:53Z INFO req=569b29c7 user=u36 path=/api/search status=201 ms=57
+2026-11-04T00:46:06Z INFO req=884b952a user=u27 path=/api/profile status=200 ms=122
+2026-11-04T00:46:16Z INFO req=9400ae28 user=u17 path=/api/profile status=201 ms=543
+2026-11-04T00:46:41Z INFO req=4742407a user=u13 path=/api/cart status=201 ms=148
+2026-11-04T00:47:01Z INFO req=ff64cbdb user=u03 path=/api/cart status=404 ms=570
+2026-11-04T00:47:18Z INFO req=d8becd16 user=u19 path=/api/orders status=200 ms=741
+2026-11-04T00:47:23Z INFO req=6c9b6b9d user=u19 path=/api/cart status=201 ms=199
+2026-11-04T00:47:37Z INFO req=7229d41b user=u30 path=/api/orders status=404 ms=131
+2026-11-04T00:47:52Z INFO req=eed80be9 user=u20 path=/api/cart status=200 ms=358
+2026-11-04T00:48:07Z ERROR req=aa66975c user=- path=/api/profile status=503 ms=107
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 338, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:48:23Z INFO req=7a4cfe18 user=u33 path=/api/orders status=304 ms=22
+2026-11-04T00:48:43Z INFO req=ebbce194 user=- path=/api/search status=404 ms=638
+2026-11-04T00:48:44Z INFO req=9e7a7f19 user=u26 path=/api/cart status=201 ms=458
+2026-11-04T00:49:03Z INFO req=60c84cc6 user=u18 path=/api/profile status=200 ms=146
+2026-11-04T00:49:04Z INFO req=4ff5cb67 user=u08 path=/api/cart status=404 ms=73
+2026-11-04T00:49:09Z INFO req=347a92ab user=u14 path=/api/search status=200 ms=809
+2026-11-04T00:49:20Z INFO req=895ac1b2 user=- path=/api/cart status=200 ms=833
+2026-11-04T00:49:29Z INFO req=7da60931 user=u26 path=/api/orders status=200 ms=60
+2026-11-04T00:49:52Z INFO req=8467f0b5 user=u28 path=/api/search status=201 ms=5
+2026-11-04T00:49:54Z INFO req=4a86e334 user=u01 path=/api/profile status=404 ms=380
+2026-11-04T00:50:05Z INFO req=1afa621f user=u40 path=/api/cart status=304 ms=619
+2026-11-04T00:50:21Z INFO req=cc4881c5 user=u29 path=/api/login status=304 ms=889
+2026-11-04T00:50:22Z INFO req=a4a0fce1 user=u30 path=/api/cart status=304 ms=131
+2026-11-04T00:50:33Z INFO req=932e9d1a user=u06 path=/api/cart status=201 ms=424
+2026-11-04T00:50:33Z WARN pool size low (2 free)
+2026-11-04T00:50:53Z INFO req=e18ba6ae user=u36 path=/api/search status=404 ms=482
+2026-11-04T00:50:58Z INFO req=98f9b792 user=u23 path=/api/profile status=304 ms=45
+2026-11-04T00:51:23Z INFO req=e6ef512c user=u09 path=/api/orders status=200 ms=886
+2026-11-04T00:51:45Z ERROR req=68c77a88 user=- path=/api/search status=503 ms=486
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 328, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:51:57Z INFO req=9014044e user=u24 path=/api/search status=200 ms=551
+2026-11-04T00:52:09Z INFO req=a89cf36e user=u07 path=/api/search status=200 ms=720
+2026-11-04T00:52:20Z INFO req=8abd3bd2 user=u19 path=/api/cart status=200 ms=529
+2026-11-04T00:52:27Z INFO req=2a616969 user=u29 path=/api/cart status=200 ms=557
+2026-11-04T00:52:29Z INFO req=ac837077 user=u35 path=/api/login status=404 ms=93
+2026-11-04T00:52:41Z INFO req=87063be4 user=u05 path=/api/cart status=304 ms=416
+2026-11-04T00:52:59Z INFO req=43ce55f9 user=u37 path=/api/profile status=201 ms=291
+2026-11-04T00:53:06Z INFO req=49877265 user=u21 path=/api/profile status=200 ms=775
+2026-11-04T00:53:11Z INFO req=2f627891 user=u17 path=/api/orders status=200 ms=526
+2026-11-04T00:53:14Z INFO req=cd6bcfd7 user=u07 path=/api/orders status=200 ms=333
+2026-11-04T00:53:33Z INFO req=342ecb86 user=- path=/api/login status=200 ms=570
+2026-11-04T00:53:58Z INFO req=a9336562 user=u27 path=/api/login status=201 ms=128
+2026-11-04T00:54:23Z INFO req=8ce7a56f user=u21 path=/api/orders status=304 ms=373
+2026-11-04T00:54:46Z INFO req=8c4a3c21 user=u33 path=/api/cart status=200 ms=550
+2026-11-04T00:54:47Z INFO req=167ed0dc user=- path=/api/profile status=404 ms=477
+2026-11-04T00:55:09Z INFO req=b791a4a5 user=u04 path=/api/orders status=201 ms=791
+2026-11-04T00:55:24Z INFO req=88913604 user=u35 path=/api/orders status=201 ms=870
+2026-11-04T00:55:24Z WARN pool size low (3 free)
+2026-11-04T00:55:26Z INFO req=ea589b61 user=u10 path=/api/search status=200 ms=778
+2026-11-04T00:55:37Z INFO req=590afa51 user=u25 path=/api/orders status=304 ms=41
+2026-11-04T00:55:39Z INFO req=ff51031c user=u37 path=/api/profile status=404 ms=22
+2026-11-04T00:55:46Z ERROR req=81227596 user=u09 path=/api/profile status=502 ms=511
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 309, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:56:08Z INFO req=a4686f13 user=u04 path=/api/search status=200 ms=232
+2026-11-04T00:56:26Z ERROR req=09354f2f user=u25 path=/api/login status=502 ms=89
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 175, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T00:56:49Z INFO req=79441fb2 user=u32 path=/api/search status=200 ms=714
+2026-11-04T00:57:14Z INFO req=9e4889d7 user=- path=/api/login status=200 ms=633
+2026-11-04T00:57:28Z INFO req=15aaffb9 user=u08 path=/api/orders status=201 ms=276
+2026-11-04T00:57:53Z INFO req=ba2d5bdb user=u29 path=/api/search status=200 ms=764
+2026-11-04T00:58:18Z INFO req=e21430f0 user=u25 path=/api/profile status=404 ms=119
+2026-11-04T00:58:36Z INFO req=913b9dae user=u25 path=/api/cart status=200 ms=714
+2026-11-04T00:58:57Z INFO req=25a75e87 user=u35 path=/api/login status=404 ms=16
+2026-11-04T00:59:00Z INFO req=2a5f5f0d user=u23 path=/api/orders status=404 ms=122
+2026-11-04T00:59:05Z INFO req=fec609df user=u33 path=/api/profile status=200 ms=434
+2026-11-04T00:59:14Z INFO req=6d53acbc user=u19 path=/api/orders status=304 ms=114
+2026-11-04T00:59:35Z INFO req=cb95bbb8 user=u16 path=/api/profile status=304 ms=351
+2026-11-04T00:59:50Z INFO req=e482dd30 user=u12 path=/api/cart status=200 ms=472
+2026-11-04T00:59:54Z INFO req=a2e5016b user=u13 path=/api/search status=404 ms=545
+2026-11-04T01:00:18Z INFO req=680ca445 user=u04 path=/api/profile status=304 ms=610
+2026-11-04T01:00:36Z INFO req=a9555d1c user=u13 path=/api/cart status=200 ms=559
+2026-11-04T01:00:57Z INFO req=b8f7bdd0 user=- path=/api/search status=404 ms=477
+2026-11-04T01:01:07Z INFO req=2f7eca9e user=u01 path=/api/search status=404 ms=223
+2026-11-04T01:01:07Z WARN pool size low (1 free)
+2026-11-04T01:01:19Z INFO req=2f795e24 user=u40 path=/api/login status=200 ms=771
+2026-11-04T01:01:30Z ERROR req=e2c21dce user=u07 path=/api/profile status=502 ms=851
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 78, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:01:44Z INFO req=230530a7 user=u31 path=/api/login status=200 ms=140
+2026-11-04T01:01:57Z INFO req=063b9fd9 user=u35 path=/api/login status=201 ms=877
+2026-11-04T01:02:20Z ERROR req=bd1aeaed user=u18 path=/api/profile status=502 ms=753
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 277, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:02:26Z INFO req=bcdc07a9 user=u40 path=/api/orders status=200 ms=363
+2026-11-04T01:02:33Z INFO req=688e209f user=u32 path=/api/search status=304 ms=32
+2026-11-04T01:02:36Z INFO req=f301486c user=u06 path=/api/cart status=200 ms=714
+2026-11-04T01:02:36Z WARN pool size low (1 free)
+2026-11-04T01:02:42Z INFO req=d61f899a user=u14 path=/api/cart status=304 ms=711
+2026-11-04T01:03:00Z ERROR req=94900e44 user=u27 path=/api/profile status=502 ms=427
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 94, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:03:07Z ERROR req=b445eb7b user=- path=/api/profile status=503 ms=45
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 221, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:03:16Z INFO req=e2590c67 user=u27 path=/api/profile status=200 ms=220
+2026-11-04T01:03:18Z INFO req=b2e151b2 user=u04 path=/api/cart status=304 ms=66
+2026-11-04T01:03:42Z INFO req=59125b43 user=u22 path=/api/orders status=304 ms=631
+2026-11-04T01:03:43Z ERROR req=c6db55c3 user=u07 path=/api/cart status=502 ms=837
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 77, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:03:53Z INFO req=86f41b59 user=u31 path=/api/search status=200 ms=330
+2026-11-04T01:04:00Z INFO req=424377f0 user=u27 path=/api/cart status=200 ms=752
+2026-11-04T01:04:06Z INFO req=ba49dacc user=u08 path=/api/orders status=200 ms=872
+2026-11-04T01:04:20Z INFO req=2cbbe2a6 user=u18 path=/api/profile status=200 ms=422
+2026-11-04T01:04:26Z INFO req=b99f1831 user=u30 path=/api/cart status=304 ms=707
+2026-11-04T01:04:42Z ERROR req=0179d754 user=u07 path=/api/cart status=503 ms=729
+2026-11-04T01:04:46Z INFO req=a078f53d user=u08 path=/api/cart status=304 ms=391
+2026-11-04T01:05:03Z INFO req=4eb15d01 user=u02 path=/api/login status=304 ms=128
+2026-11-04T01:05:12Z INFO req=3679837d user=u22 path=/api/orders status=304 ms=63
+2026-11-04T01:05:25Z INFO req=d6b9c641 user=u36 path=/api/orders status=304 ms=50
+2026-11-04T01:05:31Z INFO req=8c9f0aec user=u40 path=/api/orders status=200 ms=743
+2026-11-04T01:05:41Z INFO req=463fbd59 user=u01 path=/api/login status=201 ms=523
+2026-11-04T01:05:59Z INFO req=9f93bdca user=u13 path=/api/login status=201 ms=12
+2026-11-04T01:06:17Z INFO req=c48636a3 user=u02 path=/api/search status=201 ms=616
+2026-11-04T01:06:19Z INFO req=1b4a8585 user=- path=/api/login status=304 ms=602
+2026-11-04T01:06:39Z INFO req=bdb4d3ce user=u32 path=/api/login status=404 ms=639
+2026-11-04T01:06:48Z INFO req=8ad440ec user=- path=/api/cart status=200 ms=434
+2026-11-04T01:07:12Z INFO req=dd38d269 user=u12 path=/api/search status=304 ms=749
+2026-11-04T01:07:12Z WARN pool size low (3 free)
+2026-11-04T01:07:35Z INFO req=1ae0a463 user=u04 path=/api/profile status=200 ms=245
+2026-11-04T01:07:54Z INFO req=1784539b user=u06 path=/api/orders status=200 ms=59
+2026-11-04T01:08:07Z INFO req=0c917bb3 user=- path=/api/search status=200 ms=804
+2026-11-04T01:08:32Z INFO req=3166206d user=u09 path=/api/login status=200 ms=507
+2026-11-04T01:08:54Z INFO req=27bdafc1 user=u10 path=/api/cart status=304 ms=306
+2026-11-04T01:09:03Z INFO req=020c9ef1 user=u17 path=/api/profile status=200 ms=405
+2026-11-04T01:09:05Z ERROR req=cbda3a13 user=u21 path=/api/profile status=503 ms=45
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 294, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:09:28Z INFO req=9a4346cb user=u12 path=/api/orders status=200 ms=375
+2026-11-04T01:09:29Z INFO req=3daef490 user=u11 path=/api/profile status=200 ms=144
+2026-11-04T01:09:54Z INFO req=f502c630 user=u35 path=/api/orders status=304 ms=232
+2026-11-04T01:10:07Z INFO req=2b80155a user=u39 path=/api/profile status=201 ms=311
+2026-11-04T01:10:30Z INFO req=b14be4a3 user=u20 path=/api/search status=200 ms=199
+2026-11-04T01:10:42Z INFO req=806a2d49 user=- path=/api/cart status=200 ms=285
+2026-11-04T01:10:54Z INFO req=3880c96a user=u16 path=/api/profile status=404 ms=740
+2026-11-04T01:10:56Z INFO req=ceb7c20e user=u28 path=/api/login status=201 ms=592
+2026-11-04T01:11:05Z INFO req=e30199b3 user=u21 path=/api/profile status=200 ms=343
+2026-11-04T01:11:07Z INFO req=0f70e487 user=u23 path=/api/profile status=304 ms=863
+2026-11-04T01:11:10Z INFO req=48df0b20 user=u26 path=/api/orders status=200 ms=41
+2026-11-04T01:11:16Z INFO req=d7aa6f95 user=u23 path=/api/profile status=200 ms=480
+2026-11-04T01:11:29Z INFO req=a9c98ffa user=u22 path=/api/cart status=200 ms=778
+2026-11-04T01:11:46Z INFO req=deb3ce1b user=u37 path=/api/orders status=304 ms=244
+2026-11-04T01:12:03Z INFO req=d9feb181 user=u26 path=/api/orders status=200 ms=425
+2026-11-04T01:12:20Z INFO req=80f0d3ba user=u38 path=/api/search status=201 ms=388
+2026-11-04T01:12:41Z ERROR req=993ad730 user=u07 path=/api/cart status=503 ms=704
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 297, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:12:46Z ERROR req=098c8140 user=u07 path=/api/cart status=503 ms=633
+2026-11-04T01:12:49Z INFO req=fddb5199 user=u23 path=/api/profile status=200 ms=885
+2026-11-04T01:13:02Z INFO req=1ca50b6b user=u33 path=/api/cart status=200 ms=275
+2026-11-04T01:13:07Z INFO req=0f33c838 user=u09 path=/api/search status=200 ms=270
+2026-11-04T01:13:32Z INFO req=d1628224 user=u01 path=/api/profile status=200 ms=842
+2026-11-04T01:13:47Z INFO req=a3d94227 user=u12 path=/api/login status=200 ms=453
+2026-11-04T01:13:49Z INFO req=6a6de1c5 user=u21 path=/api/cart status=404 ms=30
+2026-11-04T01:14:06Z INFO req=9ef72d8e user=u17 path=/api/orders status=200 ms=864
+2026-11-04T01:14:12Z INFO req=ed0552bf user=u32 path=/api/login status=200 ms=348
+2026-11-04T01:14:34Z INFO req=e0971d4b user=u10 path=/api/profile status=200 ms=498
+2026-11-04T01:14:56Z INFO req=bfc22100 user=u05 path=/api/orders status=200 ms=637
+2026-11-04T01:15:09Z INFO req=a9dc7a52 user=u30 path=/api/profile status=200 ms=756
+2026-11-04T01:15:11Z INFO req=f13cb800 user=u08 path=/api/login status=201 ms=186
+2026-11-04T01:15:14Z INFO req=58d593f4 user=u30 path=/api/profile status=304 ms=602
+2026-11-04T01:15:25Z INFO req=b52071e2 user=u12 path=/api/login status=404 ms=110
+2026-11-04T01:15:34Z INFO req=cd2b580e user=u01 path=/api/profile status=304 ms=79
+2026-11-04T01:15:58Z INFO req=eba899f8 user=u11 path=/api/search status=200 ms=551
+2026-11-04T01:16:22Z INFO req=dda65547 user=u05 path=/api/profile status=200 ms=130
+2026-11-04T01:16:44Z INFO req=503df6c0 user=- path=/api/search status=200 ms=708
+2026-11-04T01:17:04Z INFO req=075ceed7 user=u28 path=/api/orders status=304 ms=238
+2026-11-04T01:17:05Z INFO req=9e6297ac user=u25 path=/api/cart status=404 ms=477
+2026-11-04T01:17:11Z INFO req=b30782d8 user=u23 path=/api/profile status=200 ms=543
+2026-11-04T01:17:28Z INFO req=606675ef user=u27 path=/api/profile status=304 ms=127
+2026-11-04T01:17:40Z INFO req=d7803f2f user=u09 path=/api/login status=404 ms=700
+2026-11-04T01:17:49Z INFO req=436fe9bb user=u36 path=/api/profile status=404 ms=725
+2026-11-04T01:17:50Z INFO req=f99517ce user=u16 path=/api/search status=304 ms=831
+2026-11-04T01:18:13Z INFO req=aaa6e05f user=u09 path=/api/login status=200 ms=362
+2026-11-04T01:18:33Z INFO req=bd2e7a8e user=u40 path=/api/login status=200 ms=148
+2026-11-04T01:18:47Z INFO req=d5264411 user=u03 path=/api/login status=201 ms=625
+2026-11-04T01:19:04Z INFO req=ac7d6378 user=u36 path=/api/search status=404 ms=505
+2026-11-04T01:19:17Z INFO req=c87d25f2 user=u27 path=/api/search status=201 ms=115
+2026-11-04T01:19:25Z INFO req=64eca9cf user=u18 path=/api/cart status=200 ms=318
+2026-11-04T01:19:40Z INFO req=634d09fe user=u18 path=/api/search status=200 ms=421
+2026-11-04T01:19:44Z ERROR req=d5bffe0f user=u23 path=/api/profile status=503 ms=827
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 128, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:19:51Z INFO req=3fff2030 user=u08 path=/api/profile status=200 ms=274
+2026-11-04T01:19:56Z INFO req=8d738e38 user=u35 path=/api/search status=200 ms=534
+2026-11-04T01:20:04Z INFO req=05dcb92a user=u14 path=/api/login status=200 ms=320
+2026-11-04T01:20:17Z INFO req=396f293e user=u07 path=/api/search status=201 ms=376
+2026-11-04T01:20:18Z INFO req=7ef3785c user=u08 path=/api/search status=304 ms=206
+2026-11-04T01:20:26Z INFO req=2ab2ca5a user=u27 path=/api/orders status=304 ms=64
+2026-11-04T01:20:46Z INFO req=2ae54f76 user=u39 path=/api/login status=200 ms=534
+2026-11-04T01:21:09Z INFO req=993532de user=u12 path=/api/profile status=200 ms=761
+2026-11-04T01:21:33Z INFO req=11cec2ba user=u14 path=/api/orders status=404 ms=135
+2026-11-04T01:21:52Z INFO req=ec3ce65c user=u16 path=/api/search status=200 ms=185
+2026-11-04T01:22:01Z INFO req=3f768e9a user=u40 path=/api/search status=200 ms=328
+2026-11-04T01:22:23Z INFO req=06db1a86 user=u11 path=/api/search status=201 ms=602
+2026-11-04T01:22:34Z INFO req=afe5efef user=u30 path=/api/profile status=200 ms=271
+2026-11-04T01:22:53Z INFO req=dc1974fd user=u09 path=/api/search status=200 ms=835
+2026-11-04T01:23:17Z INFO req=e9f42891 user=- path=/api/login status=304 ms=5
+2026-11-04T01:23:18Z INFO req=6eeb4f15 user=u30 path=/api/profile status=200 ms=487
+2026-11-04T01:23:39Z INFO req=a4e30f19 user=u19 path=/api/search status=200 ms=198
+2026-11-04T01:23:49Z INFO req=626aa530 user=u27 path=/api/profile status=304 ms=279
+2026-11-04T01:23:49Z WARN pool size low (1 free)
+2026-11-04T01:23:58Z INFO req=fe34259f user=u37 path=/api/cart status=200 ms=47
+2026-11-04T01:24:21Z INFO req=8f5d5912 user=u18 path=/api/cart status=201 ms=483
+2026-11-04T01:24:33Z INFO req=1390c83d user=u23 path=/api/orders status=200 ms=8
+2026-11-04T01:24:36Z INFO req=53253a07 user=u03 path=/api/orders status=404 ms=336
+2026-11-04T01:24:49Z INFO req=3a0af3fb user=u16 path=/api/orders status=200 ms=182
+2026-11-04T01:25:05Z INFO req=a77532a0 user=- path=/api/orders status=304 ms=289
+2026-11-04T01:25:15Z INFO req=430eeed1 user=u19 path=/api/cart status=200 ms=606
+2026-11-04T01:25:36Z INFO req=f47ae433 user=u29 path=/api/search status=201 ms=152
+2026-11-04T01:25:57Z INFO req=d3191111 user=u30 path=/api/search status=200 ms=614
+2026-11-04T01:26:02Z INFO req=53727c35 user=u32 path=/api/profile status=304 ms=43
+2026-11-04T01:26:03Z INFO req=48dd8dc1 user=u06 path=/api/orders status=201 ms=827
+2026-11-04T01:26:04Z INFO req=872839d3 user=u15 path=/api/orders status=404 ms=492
+2026-11-04T01:26:15Z INFO req=bb16ea21 user=u31 path=/api/orders status=200 ms=129
+2026-11-04T01:26:36Z INFO req=9cbf1d03 user=u07 path=/api/search status=200 ms=16
+2026-11-04T01:26:53Z INFO req=4061bad2 user=u22 path=/api/login status=201 ms=795
+2026-11-04T01:27:12Z INFO req=ea6b6aae user=u09 path=/api/profile status=200 ms=743
+2026-11-04T01:27:37Z INFO req=3f6fdcd3 user=u02 path=/api/cart status=304 ms=475
+2026-11-04T01:27:46Z INFO req=2a82f5ee user=u07 path=/api/login status=200 ms=595
+2026-11-04T01:28:08Z INFO req=d63caa6c user=u34 path=/api/login status=200 ms=162
+2026-11-04T01:28:23Z INFO req=732ca56d user=u27 path=/api/profile status=200 ms=770
+2026-11-04T01:28:23Z WARN pool size low (1 free)
+2026-11-04T01:28:36Z INFO req=bd715bb9 user=u28 path=/api/search status=201 ms=530
+2026-11-04T01:28:45Z INFO req=4318a8af user=u05 path=/api/cart status=200 ms=864
+2026-11-04T01:29:05Z INFO req=a4bec73d user=u09 path=/api/orders status=200 ms=379
+2026-11-04T01:29:20Z INFO req=d65a4db7 user=u23 path=/api/login status=200 ms=826
+2026-11-04T01:29:26Z INFO req=b93b4d31 user=u36 path=/api/cart status=304 ms=525
+2026-11-04T01:29:26Z WARN pool size low (1 free)
+2026-11-04T01:29:50Z INFO req=55252eb3 user=u35 path=/api/cart status=200 ms=123
+2026-11-04T01:29:51Z INFO req=2fefcd4d user=u27 path=/api/orders status=200 ms=631
+2026-11-04T01:30:10Z INFO req=668af186 user=u15 path=/api/orders status=404 ms=362
+2026-11-04T01:30:34Z INFO req=2215a89c user=- path=/api/cart status=200 ms=704
+2026-11-04T01:30:41Z INFO req=a6db4c6e user=u32 path=/api/cart status=201 ms=684
+2026-11-04T01:30:59Z INFO req=a1139474 user=u39 path=/api/orders status=404 ms=82
+2026-11-04T01:31:00Z INFO req=4ea288d3 user=u01 path=/api/profile status=200 ms=196
+2026-11-04T01:31:18Z INFO req=159cf3cc user=u17 path=/api/login status=200 ms=156
+2026-11-04T01:31:30Z INFO req=21728c60 user=u09 path=/api/search status=200 ms=450
+2026-11-04T01:31:34Z INFO req=42af30dc user=u12 path=/api/cart status=200 ms=831
+2026-11-04T01:31:51Z INFO req=61d9f0c5 user=u12 path=/api/profile status=200 ms=628
+2026-11-04T01:32:05Z INFO req=f74c8e16 user=u08 path=/api/login status=200 ms=351
+2026-11-04T01:32:05Z WARN pool size low (3 free)
+2026-11-04T01:32:07Z ERROR req=2954741c user=u35 path=/api/cart status=500 ms=174
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 284, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:32:13Z INFO req=c404b478 user=u19 path=/api/cart status=200 ms=412
+2026-11-04T01:32:36Z INFO req=4a6bda84 user=u10 path=/api/login status=200 ms=171
+2026-11-04T01:32:38Z INFO req=f5cb50c1 user=u02 path=/api/orders status=200 ms=817
+2026-11-04T01:32:58Z INFO req=007d1c5f user=u12 path=/api/orders status=201 ms=234
+2026-11-04T01:32:58Z WARN pool size low (3 free)
+2026-11-04T01:33:02Z INFO req=49f8d641 user=u09 path=/api/search status=304 ms=783
+2026-11-04T01:33:21Z INFO req=c83d5eb5 user=u04 path=/api/cart status=201 ms=356
+2026-11-04T01:33:33Z ERROR req=647cfff5 user=u09 path=/api/profile status=502 ms=404
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 382, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:33:46Z INFO req=c79bf800 user=u23 path=/api/orders status=201 ms=762
+2026-11-04T01:33:52Z INFO req=5592a2ff user=u37 path=/api/orders status=404 ms=548
+2026-11-04T01:34:11Z INFO req=856e6d60 user=u18 path=/api/cart status=200 ms=596
+2026-11-04T01:34:31Z INFO req=b26d635b user=u23 path=/api/search status=304 ms=715
+2026-11-04T01:34:55Z INFO req=254a55f7 user=u21 path=/api/login status=404 ms=440
+2026-11-04T01:35:02Z INFO req=2011c5bf user=u30 path=/api/orders status=404 ms=48
+2026-11-04T01:35:21Z INFO req=ace2fe60 user=u21 path=/api/profile status=200 ms=842
+2026-11-04T01:35:31Z INFO req=745951ed user=u31 path=/api/cart status=200 ms=543
+2026-11-04T01:35:38Z INFO req=654a5f41 user=u10 path=/api/search status=404 ms=301
+2026-11-04T01:35:58Z INFO req=b7e85e03 user=- path=/api/profile status=404 ms=74
+2026-11-04T01:36:15Z INFO req=5e118cd4 user=- path=/api/profile status=200 ms=71
+2026-11-04T01:36:32Z ERROR req=cfba8840 user=u38 path=/api/login status=503 ms=24
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 132, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:36:45Z INFO req=14b197e2 user=u01 path=/api/cart status=304 ms=484
+2026-11-04T01:37:01Z INFO req=021381f3 user=- path=/api/search status=304 ms=397
+2026-11-04T01:37:14Z INFO req=e8196d66 user=u35 path=/api/login status=304 ms=470
+2026-11-04T01:37:17Z INFO req=52f7b975 user=u38 path=/api/login status=200 ms=294
+2026-11-04T01:37:28Z INFO req=109ced6f user=u31 path=/api/profile status=200 ms=224
+2026-11-04T01:37:28Z WARN pool size low (2 free)
+2026-11-04T01:37:42Z INFO req=ae3b53c8 user=u38 path=/api/cart status=200 ms=816
+2026-11-04T01:37:54Z INFO req=25e0b371 user=u06 path=/api/search status=200 ms=481
+2026-11-04T01:37:58Z INFO req=018f6257 user=- path=/api/cart status=200 ms=137
+2026-11-04T01:38:20Z INFO req=2d804d79 user=- path=/api/orders status=404 ms=26
+2026-11-04T01:38:33Z INFO req=b9f1a9fe user=u17 path=/api/login status=304 ms=272
+2026-11-04T01:38:44Z INFO req=69b9b057 user=u27 path=/api/search status=200 ms=560
+2026-11-04T01:38:56Z INFO req=08ce52cb user=u33 path=/api/profile status=201 ms=807
+2026-11-04T01:39:18Z ERROR req=bfb7d1ea user=- path=/api/login status=503 ms=861
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 148, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:39:20Z INFO req=4639fb8c user=u36 path=/api/login status=304 ms=874
+2026-11-04T01:39:29Z INFO req=60fe6657 user=u03 path=/api/login status=200 ms=473
+2026-11-04T01:39:41Z ERROR req=4d817bae user=u11 path=/api/profile status=500 ms=302
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 341, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:39:45Z INFO req=678603fb user=u13 path=/api/cart status=404 ms=377
+2026-11-04T01:39:46Z INFO req=a936e128 user=u11 path=/api/login status=200 ms=226
+2026-11-04T01:40:05Z INFO req=12ea5b1b user=u12 path=/api/profile status=200 ms=847
+2026-11-04T01:40:11Z INFO req=ea71a27a user=u01 path=/api/login status=304 ms=869
+2026-11-04T01:40:32Z INFO req=d2c826a8 user=- path=/api/login status=200 ms=175
+2026-11-04T01:40:46Z INFO req=2914f2f7 user=u24 path=/api/cart status=404 ms=368
+2026-11-04T01:40:51Z ERROR req=6a87a627 user=u04 path=/api/cart status=500 ms=477
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 136, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:41:12Z INFO req=b545a682 user=- path=/api/profile status=404 ms=260
+2026-11-04T01:41:18Z INFO req=dcf8fa75 user=u22 path=/api/search status=200 ms=733
+2026-11-04T01:41:29Z INFO req=287287dc user=u32 path=/api/orders status=404 ms=29
+2026-11-04T01:41:37Z INFO req=6ee0ad54 user=u19 path=/api/orders status=200 ms=737
+2026-11-04T01:41:51Z INFO req=be9c7c01 user=u04 path=/api/cart status=200 ms=704
+2026-11-04T01:41:55Z INFO req=202afe4f user=- path=/api/profile status=200 ms=861
+2026-11-04T01:42:18Z INFO req=da6311bf user=u11 path=/api/orders status=201 ms=820
+2026-11-04T01:42:38Z INFO req=11305f08 user=u13 path=/api/cart status=200 ms=651
+2026-11-04T01:42:59Z INFO req=b7792622 user=u37 path=/api/search status=404 ms=132
+2026-11-04T01:43:20Z INFO req=0f91bf3d user=u39 path=/api/orders status=200 ms=82
+2026-11-04T01:43:33Z ERROR req=9899d443 user=u20 path=/api/login status=502 ms=423
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 389, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:43:51Z INFO req=928067ba user=u31 path=/api/login status=200 ms=743
+2026-11-04T01:43:55Z INFO req=fea56b60 user=u17 path=/api/profile status=404 ms=434
+2026-11-04T01:44:07Z INFO req=3a3d8118 user=u19 path=/api/orders status=200 ms=850
+2026-11-04T01:44:18Z INFO req=1bc274fc user=u20 path=/api/login status=200 ms=129
+2026-11-04T01:44:28Z INFO req=a100f6ed user=u01 path=/api/orders status=200 ms=214
+2026-11-04T01:44:45Z ERROR req=c70fde30 user=u37 path=/api/profile status=503 ms=105
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 156, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:44:47Z INFO req=a45f0f6a user=u09 path=/api/profile status=200 ms=875
+2026-11-04T01:45:05Z ERROR req=a0874652 user=u37 path=/api/profile status=503 ms=682
+2026-11-04T01:45:06Z INFO req=8cfd34cf user=u13 path=/api/cart status=201 ms=179
+2026-11-04T01:45:17Z INFO req=0761e59a user=u40 path=/api/profile status=404 ms=779
+2026-11-04T01:45:28Z INFO req=c2ee3e0a user=u31 path=/api/orders status=201 ms=568
+2026-11-04T01:45:47Z INFO req=6d9c2b34 user=u12 path=/api/login status=304 ms=492
+2026-11-04T01:45:54Z INFO req=1b032b43 user=u23 path=/api/profile status=200 ms=870
+2026-11-04T01:45:55Z INFO req=b768e0e9 user=u03 path=/api/search status=304 ms=498
+2026-11-04T01:46:03Z INFO req=b8e12642 user=u12 path=/api/profile status=200 ms=560
+2026-11-04T01:46:20Z INFO req=40a29305 user=- path=/api/search status=404 ms=609
+2026-11-04T01:46:29Z INFO req=9f801c4f user=u32 path=/api/profile status=200 ms=289
+2026-11-04T01:46:37Z INFO req=7e3eaf69 user=u40 path=/api/profile status=200 ms=48
+2026-11-04T01:46:53Z INFO req=3c9fa2d2 user=- path=/api/search status=200 ms=452
+2026-11-04T01:47:10Z INFO req=f6f22af3 user=u29 path=/api/orders status=200 ms=421
+2026-11-04T01:47:30Z INFO req=df36a7bc user=u17 path=/api/orders status=200 ms=765
+2026-11-04T01:47:55Z INFO req=26126181 user=u30 path=/api/orders status=201 ms=671
+2026-11-04T01:48:02Z INFO req=592a06d3 user=u11 path=/api/profile status=304 ms=18
+2026-11-04T01:48:18Z INFO req=0c7ce495 user=u35 path=/api/cart status=404 ms=426
+2026-11-04T01:48:42Z INFO req=30b18892 user=u28 path=/api/cart status=404 ms=493
+2026-11-04T01:48:58Z INFO req=b9679a5c user=u38 path=/api/orders status=404 ms=852
+2026-11-04T01:49:19Z INFO req=ae15451f user=u23 path=/api/orders status=200 ms=766
+2026-11-04T01:49:23Z INFO req=d4f3e39e user=u10 path=/api/orders status=200 ms=184
+2026-11-04T01:49:35Z INFO req=03f0a648 user=u20 path=/api/orders status=404 ms=374
+2026-11-04T01:49:44Z INFO req=ee9c84c4 user=u22 path=/api/cart status=200 ms=890
+2026-11-04T01:49:49Z INFO req=da02e7ce user=u19 path=/api/login status=201 ms=162
+2026-11-04T01:50:03Z INFO req=0b7978a4 user=u23 path=/api/search status=200 ms=732
+2026-11-04T01:50:23Z INFO req=d6ad3628 user=u02 path=/api/orders status=200 ms=271
+2026-11-04T01:50:36Z INFO req=429ae4be user=u30 path=/api/orders status=200 ms=732
+2026-11-04T01:50:54Z INFO req=f221c121 user=u20 path=/api/search status=200 ms=250
+2026-11-04T01:51:19Z ERROR req=01afc562 user=u05 path=/api/search status=500 ms=779
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 198, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:51:23Z INFO req=a388c8c5 user=u26 path=/api/login status=404 ms=195
+2026-11-04T01:51:47Z INFO req=e5af408e user=- path=/api/profile status=201 ms=390
+2026-11-04T01:51:55Z INFO req=5f341d05 user=u34 path=/api/orders status=404 ms=862
+2026-11-04T01:51:57Z INFO req=aeeda9b6 user=u39 path=/api/orders status=200 ms=883
+2026-11-04T01:52:00Z INFO req=4396c731 user=u28 path=/api/orders status=304 ms=58
+2026-11-04T01:52:05Z ERROR req=6dd7a415 user=u08 path=/api/cart status=502 ms=272
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 351, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:52:18Z INFO req=c6395b55 user=u35 path=/api/orders status=200 ms=132
+2026-11-04T01:52:19Z INFO req=e2a26549 user=u05 path=/api/login status=200 ms=246
+2026-11-04T01:52:30Z INFO req=972cc689 user=u19 path=/api/orders status=404 ms=62
+2026-11-04T01:52:48Z INFO req=a1d8e2a4 user=u08 path=/api/login status=200 ms=479
+2026-11-04T01:53:04Z INFO req=969543bf user=u08 path=/api/cart status=200 ms=667
+2026-11-04T01:53:11Z INFO req=cec9a801 user=u05 path=/api/profile status=200 ms=170
+2026-11-04T01:53:33Z INFO req=37d0252b user=u17 path=/api/orders status=404 ms=809
+2026-11-04T01:53:49Z INFO req=93711fd5 user=u30 path=/api/login status=200 ms=835
+2026-11-04T01:53:50Z INFO req=06a45453 user=u22 path=/api/login status=304 ms=45
+2026-11-04T01:54:15Z INFO req=e82ea82c user=u35 path=/api/search status=304 ms=841
+2026-11-04T01:54:38Z INFO req=146c7c1c user=u02 path=/api/profile status=200 ms=510
+2026-11-04T01:54:53Z ERROR req=69141b43 user=u21 path=/api/orders status=502 ms=841
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 339, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:54:58Z INFO req=60542570 user=u21 path=/api/orders status=200 ms=831
+2026-11-04T01:55:08Z INFO req=5af5c453 user=u03 path=/api/search status=404 ms=395
+2026-11-04T01:55:27Z INFO req=29714c1d user=u20 path=/api/login status=201 ms=485
+2026-11-04T01:55:36Z INFO req=359ac4bf user=u35 path=/api/cart status=304 ms=644
+2026-11-04T01:55:42Z INFO req=d934c664 user=u03 path=/api/cart status=200 ms=291
+2026-11-04T01:56:06Z INFO req=5b7cd66f user=u01 path=/api/login status=201 ms=462
+2026-11-04T01:56:28Z INFO req=cc042525 user=u26 path=/api/profile status=304 ms=667
+2026-11-04T01:56:28Z WARN pool size low (1 free)
+2026-11-04T01:56:39Z INFO req=8b6ddd6d user=u25 path=/api/orders status=201 ms=893
+2026-11-04T01:56:52Z INFO req=8f84bdfc user=u28 path=/api/profile status=404 ms=721
+2026-11-04T01:57:09Z INFO req=db073c3a user=u23 path=/api/login status=200 ms=846
+2026-11-04T01:57:11Z INFO req=ab142332 user=u02 path=/api/orders status=200 ms=462
+2026-11-04T01:57:34Z INFO req=915eda1d user=u02 path=/api/search status=200 ms=399
+2026-11-04T01:57:45Z INFO req=fd9d6691 user=u08 path=/api/login status=201 ms=223
+2026-11-04T01:58:00Z INFO req=1a2a9d55 user=u35 path=/api/orders status=201 ms=553
+2026-11-04T01:58:05Z INFO req=e2a06561 user=u36 path=/api/orders status=200 ms=528
+2026-11-04T01:58:30Z INFO req=e882cfc3 user=u25 path=/api/login status=200 ms=400
+2026-11-04T01:58:54Z INFO req=b3c40cb5 user=u07 path=/api/login status=200 ms=501
+2026-11-04T01:59:06Z INFO req=2593edb3 user=u13 path=/api/profile status=200 ms=361
+2026-11-04T01:59:11Z ERROR req=2f04f7e5 user=u07 path=/api/cart status=503 ms=329
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 214, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T01:59:30Z INFO req=6a79cfae user=u10 path=/api/orders status=201 ms=770
+2026-11-04T01:59:36Z INFO req=981c0cbe user=u17 path=/api/cart status=200 ms=469
+2026-11-04T01:59:45Z INFO req=ea554465 user=u22 path=/api/cart status=200 ms=567
+2026-11-04T01:59:51Z INFO req=f9191353 user=- path=/api/search status=304 ms=614
+2026-11-04T01:59:57Z INFO req=48526d36 user=u29 path=/api/login status=200 ms=214
+2026-11-04T02:00:15Z INFO req=65ef9b72 user=u25 path=/api/cart status=201 ms=470
+2026-11-04T02:00:20Z INFO req=8f70b7df user=u39 path=/api/orders status=200 ms=28
+2026-11-04T02:00:32Z INFO req=ca5b83a6 user=u08 path=/api/login status=200 ms=129
+2026-11-04T02:00:35Z INFO req=f9521311 user=u40 path=/api/login status=304 ms=652
+2026-11-04T02:00:51Z INFO req=25842bf7 user=u24 path=/api/cart status=304 ms=65
+2026-11-04T02:00:59Z INFO req=05470c8a user=u10 path=/api/cart status=200 ms=442
+2026-11-04T02:01:21Z INFO req=a621cb89 user=u03 path=/api/profile status=200 ms=256
+2026-11-04T02:01:25Z INFO req=c16dbaf4 user=u21 path=/api/orders status=200 ms=294
+2026-11-04T02:01:42Z INFO req=e59b9b60 user=u21 path=/api/orders status=304 ms=869
+2026-11-04T02:02:05Z INFO req=5f9d9931 user=u04 path=/api/login status=200 ms=293
+2026-11-04T02:02:18Z INFO req=2a7ce382 user=u40 path=/api/profile status=200 ms=513
+2026-11-04T02:02:33Z INFO req=d5b0e162 user=u28 path=/api/login status=200 ms=195
+2026-11-04T02:02:40Z INFO req=e398d92d user=u16 path=/api/orders status=304 ms=81
+2026-11-04T02:02:50Z ERROR req=7745448a user=u30 path=/api/search status=502 ms=456
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 301, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:02:55Z INFO req=cb908796 user=u30 path=/api/search status=200 ms=199
+2026-11-04T02:03:01Z INFO req=9581fcc3 user=u17 path=/api/search status=200 ms=796
+2026-11-04T02:03:22Z INFO req=2dce9c35 user=u03 path=/api/search status=200 ms=269
+2026-11-04T02:03:30Z INFO req=f27ec238 user=u40 path=/api/login status=200 ms=105
+2026-11-04T02:03:45Z ERROR req=8b0b0259 user=u07 path=/api/orders status=500 ms=47
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 154, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:04:06Z INFO req=6da66d21 user=u03 path=/api/cart status=404 ms=379
+2026-11-04T02:04:30Z INFO req=1ea10e52 user=u03 path=/api/search status=404 ms=688
+2026-11-04T02:04:45Z INFO req=102ce839 user=u07 path=/api/orders status=200 ms=167
+2026-11-04T02:04:45Z INFO req=c5ef0f0f user=u40 path=/api/login status=404 ms=626
+2026-11-04T02:04:52Z ERROR req=e19a9ebb user=u08 path=/api/profile status=503 ms=612
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 265, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:05:12Z INFO req=4f46ccc2 user=u38 path=/api/search status=200 ms=66
+2026-11-04T02:05:30Z INFO req=6eab5a96 user=u25 path=/api/profile status=201 ms=179
+2026-11-04T02:05:36Z INFO req=ac45335c user=u04 path=/api/profile status=304 ms=483
+2026-11-04T02:05:56Z INFO req=e624d2be user=u05 path=/api/orders status=201 ms=157
+2026-11-04T02:06:09Z INFO req=482aa28f user=u25 path=/api/profile status=200 ms=874
+2026-11-04T02:06:30Z INFO req=4faa2be9 user=u05 path=/api/login status=200 ms=521
+2026-11-04T02:06:51Z INFO req=61366e2f user=u02 path=/api/login status=404 ms=222
+2026-11-04T02:06:55Z INFO req=f66ede2c user=- path=/api/orders status=201 ms=831
+2026-11-04T02:07:08Z INFO req=b15f6a5b user=u18 path=/api/search status=200 ms=480
+2026-11-04T02:07:31Z INFO req=2905f593 user=u05 path=/api/orders status=201 ms=602
+2026-11-04T02:07:49Z INFO req=b4e9da61 user=- path=/api/search status=200 ms=28
+2026-11-04T02:08:07Z INFO req=a7c1f0fd user=- path=/api/cart status=200 ms=821
+2026-11-04T02:08:10Z ERROR req=dbe1b34b user=u03 path=/api/login status=503 ms=278
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 219, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:08:15Z INFO req=5f1d1e6c user=u03 path=/api/login status=200 ms=193
+2026-11-04T02:08:26Z INFO req=89deb0d4 user=- path=/api/login status=200 ms=390
+2026-11-04T02:08:26Z WARN pool size low (1 free)
+2026-11-04T02:08:51Z INFO req=8e0c129f user=u39 path=/api/orders status=304 ms=404
+2026-11-04T02:08:54Z INFO req=5855f83f user=u12 path=/api/cart status=200 ms=295
+2026-11-04T02:08:58Z INFO req=355fa040 user=u20 path=/api/profile status=200 ms=789
+2026-11-04T02:09:20Z INFO req=10ba012a user=u34 path=/api/orders status=304 ms=762
+2026-11-04T02:09:45Z INFO req=057d97b0 user=u36 path=/api/profile status=404 ms=208
+2026-11-04T02:10:09Z ERROR req=cb90f403 user=u14 path=/api/orders status=500 ms=229
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 63, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:10:11Z INFO req=276320df user=u02 path=/api/profile status=404 ms=228
+2026-11-04T02:10:30Z INFO req=c31de504 user=u37 path=/api/login status=201 ms=452
+2026-11-04T02:10:51Z INFO req=d2caf7c7 user=u04 path=/api/profile status=201 ms=735
+2026-11-04T02:11:12Z INFO req=22da3430 user=u38 path=/api/cart status=404 ms=475
+2026-11-04T02:11:24Z INFO req=91c85cb0 user=u14 path=/api/orders status=200 ms=492
+2026-11-04T02:11:26Z INFO req=3e58e93a user=u09 path=/api/search status=200 ms=865
+2026-11-04T02:11:41Z INFO req=9b90ed93 user=u14 path=/api/login status=200 ms=452
+2026-11-04T02:11:42Z INFO req=82e5270e user=- path=/api/search status=200 ms=224
+2026-11-04T02:11:45Z INFO req=fa60bf8d user=u03 path=/api/search status=304 ms=879
+2026-11-04T02:12:08Z INFO req=339bdee5 user=u35 path=/api/profile status=200 ms=567
+2026-11-04T02:12:13Z INFO req=c67286c3 user=- path=/api/orders status=404 ms=10
+2026-11-04T02:12:15Z INFO req=7aef089d user=u09 path=/api/orders status=304 ms=260
+2026-11-04T02:12:19Z INFO req=ca479524 user=u32 path=/api/cart status=200 ms=248
+2026-11-04T02:12:38Z INFO req=875068df user=u05 path=/api/orders status=200 ms=525
+2026-11-04T02:12:56Z INFO req=bbd4da6b user=u08 path=/api/orders status=200 ms=690
+2026-11-04T02:13:15Z INFO req=33463f53 user=u18 path=/api/cart status=200 ms=255
+2026-11-04T02:13:31Z INFO req=881ac8dc user=u17 path=/api/profile status=200 ms=654
+2026-11-04T02:13:48Z INFO req=14921510 user=u05 path=/api/search status=304 ms=98
+2026-11-04T02:14:07Z INFO req=4d2d05fa user=u33 path=/api/cart status=404 ms=857
+2026-11-04T02:14:12Z INFO req=205e2239 user=u19 path=/api/search status=201 ms=115
+2026-11-04T02:14:27Z INFO req=19a81a5e user=u32 path=/api/profile status=200 ms=719
+2026-11-04T02:14:38Z INFO req=01bba3a6 user=u40 path=/api/login status=201 ms=365
+2026-11-04T02:14:57Z INFO req=346468aa user=u31 path=/api/search status=200 ms=277
+2026-11-04T02:15:14Z INFO req=f780e75a user=u39 path=/api/search status=304 ms=308
+2026-11-04T02:15:34Z INFO req=75383da6 user=u39 path=/api/login status=304 ms=307
+2026-11-04T02:15:35Z INFO req=59226b8d user=u29 path=/api/search status=201 ms=647
+2026-11-04T02:15:36Z INFO req=42b7ad24 user=u38 path=/api/cart status=404 ms=867
+2026-11-04T02:15:52Z INFO req=42285396 user=u40 path=/api/login status=201 ms=334
+2026-11-04T02:16:07Z INFO req=0699d82a user=u15 path=/api/search status=404 ms=669
+2026-11-04T02:16:24Z INFO req=493a0914 user=u36 path=/api/profile status=200 ms=414
+2026-11-04T02:16:39Z INFO req=0d90d250 user=u10 path=/api/search status=200 ms=248
+2026-11-04T02:16:41Z INFO req=73e8cb3f user=u13 path=/api/profile status=200 ms=793
+2026-11-04T02:16:45Z INFO req=10a8c4d3 user=u08 path=/api/orders status=200 ms=7
+2026-11-04T02:16:45Z WARN pool size low (2 free)
+2026-11-04T02:17:00Z INFO req=407add70 user=u23 path=/api/login status=304 ms=198
+2026-11-04T02:17:02Z INFO req=7a646e5e user=u23 path=/api/cart status=200 ms=667
+2026-11-04T02:17:18Z INFO req=dd06e5e4 user=u39 path=/api/orders status=404 ms=205
+2026-11-04T02:17:36Z INFO req=e2f2571a user=u22 path=/api/cart status=200 ms=358
+2026-11-04T02:17:49Z INFO req=8076149e user=u09 path=/api/profile status=200 ms=527
+2026-11-04T02:18:03Z INFO req=01b27e50 user=u35 path=/api/cart status=200 ms=616
+2026-11-04T02:18:15Z INFO req=fce2fd7a user=- path=/api/search status=404 ms=453
+2026-11-04T02:18:28Z INFO req=1564847a user=u05 path=/api/orders status=200 ms=100
+2026-11-04T02:18:36Z INFO req=c53e874d user=u18 path=/api/search status=404 ms=763
+2026-11-04T02:18:58Z INFO req=b725b9d1 user=u12 path=/api/cart status=304 ms=190
+2026-11-04T02:19:14Z INFO req=8e653b03 user=u40 path=/api/search status=201 ms=304
+2026-11-04T02:19:27Z INFO req=4701d3b9 user=u39 path=/api/search status=201 ms=322
+2026-11-04T02:19:44Z ERROR req=633a0b54 user=u38 path=/api/cart status=502 ms=355
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 339, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:20:09Z INFO req=24442e84 user=u11 path=/api/login status=200 ms=851
+2026-11-04T02:20:34Z INFO req=66484db9 user=u21 path=/api/search status=200 ms=883
+2026-11-04T02:20:35Z INFO req=3631b58d user=u08 path=/api/cart status=200 ms=303
+2026-11-04T02:20:45Z INFO req=f89efc1a user=u38 path=/api/cart status=200 ms=445
+2026-11-04T02:20:55Z INFO req=f2f74099 user=u21 path=/api/profile status=200 ms=845
+2026-11-04T02:20:55Z WARN pool size low (1 free)
+2026-11-04T02:21:11Z INFO req=119ad81b user=u13 path=/api/cart status=304 ms=847
+2026-11-04T02:21:26Z ERROR req=476b850e user=u39 path=/api/cart status=502 ms=423
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 254, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:21:30Z INFO req=972a1e45 user=u38 path=/api/orders status=200 ms=772
+2026-11-04T02:21:43Z INFO req=6dde89de user=u28 path=/api/profile status=200 ms=672
+2026-11-04T02:21:59Z INFO req=a4e0732f user=u16 path=/api/profile status=201 ms=97
+2026-11-04T02:22:01Z INFO req=8fdad7b6 user=- path=/api/cart status=200 ms=492
+2026-11-04T02:22:10Z INFO req=d8fd0917 user=u01 path=/api/login status=201 ms=94
+2026-11-04T02:22:25Z INFO req=23223fe0 user=- path=/api/orders status=200 ms=393
+2026-11-04T02:22:27Z INFO req=d78ffa45 user=u39 path=/api/cart status=200 ms=24
+2026-11-04T02:22:46Z INFO req=8c197e53 user=u10 path=/api/cart status=404 ms=485
+2026-11-04T02:23:02Z INFO req=9acb2715 user=- path=/api/login status=201 ms=470
+2026-11-04T02:23:21Z INFO req=d28407ed user=u34 path=/api/cart status=200 ms=223
+2026-11-04T02:23:29Z INFO req=a7e2aae0 user=u07 path=/api/profile status=404 ms=699
+2026-11-04T02:23:50Z INFO req=a4e0a688 user=u10 path=/api/search status=404 ms=596
+2026-11-04T02:23:51Z INFO req=1814cbdc user=u20 path=/api/cart status=304 ms=157
+2026-11-04T02:24:09Z INFO req=8e7e5def user=u08 path=/api/orders status=200 ms=661
+2026-11-04T02:24:21Z INFO req=e3e9b0c0 user=u12 path=/api/search status=404 ms=36
+2026-11-04T02:24:36Z INFO req=18b64c3b user=- path=/api/login status=200 ms=303
+2026-11-04T02:24:37Z INFO req=9459c7e1 user=u26 path=/api/orders status=404 ms=186
+2026-11-04T02:24:46Z INFO req=a697a8c1 user=u22 path=/api/profile status=201 ms=690
+2026-11-04T02:25:06Z INFO req=1afb3153 user=u04 path=/api/cart status=404 ms=92
+2026-11-04T02:25:10Z INFO req=cb99ae58 user=u12 path=/api/search status=201 ms=155
+2026-11-04T02:25:21Z INFO req=fc06568d user=u37 path=/api/search status=404 ms=241
+2026-11-04T02:25:38Z INFO req=6a7444f3 user=u25 path=/api/search status=200 ms=874
+2026-11-04T02:25:51Z INFO req=1df99404 user=u04 path=/api/orders status=404 ms=590
+2026-11-04T02:26:12Z INFO req=9e7bd9d1 user=u07 path=/api/orders status=200 ms=718
+2026-11-04T02:26:17Z INFO req=4aabebec user=u35 path=/api/cart status=304 ms=80
+2026-11-04T02:26:34Z INFO req=a5940afd user=u30 path=/api/profile status=200 ms=498
+2026-11-04T02:26:50Z INFO req=7f183d10 user=u24 path=/api/orders status=200 ms=4
+2026-11-04T02:27:05Z INFO req=044ce5b1 user=u10 path=/api/cart status=200 ms=569
+2026-11-04T02:27:16Z INFO req=de71e459 user=- path=/api/orders status=200 ms=330
+2026-11-04T02:27:16Z WARN pool size low (1 free)
+2026-11-04T02:27:19Z INFO req=fd52fd53 user=u28 path=/api/search status=201 ms=368
+2026-11-04T02:27:38Z ERROR req=ea761b30 user=u05 path=/api/search status=500 ms=810
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 149, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:27:58Z INFO req=84867f1e user=u39 path=/api/search status=200 ms=131
+2026-11-04T02:28:21Z INFO req=45b26691 user=u11 path=/api/orders status=304 ms=59
+2026-11-04T02:28:43Z INFO req=c4a78390 user=u34 path=/api/search status=201 ms=55
+2026-11-04T02:29:01Z INFO req=368e3501 user=u37 path=/api/login status=200 ms=158
+2026-11-04T02:29:23Z INFO req=6dee66b1 user=u02 path=/api/search status=200 ms=244
+2026-11-04T02:29:29Z INFO req=54d02105 user=u11 path=/api/cart status=200 ms=497
+2026-11-04T02:29:50Z INFO req=0748f2ea user=u10 path=/api/cart status=200 ms=221
+2026-11-04T02:29:55Z ERROR req=b39cf42f user=u31 path=/api/profile status=503 ms=882
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 25, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:29:59Z INFO req=45992e33 user=u37 path=/api/search status=200 ms=361
+2026-11-04T02:30:00Z INFO req=a18f95a0 user=u02 path=/api/profile status=200 ms=100
+2026-11-04T02:30:07Z INFO req=bf0f6bcb user=u04 path=/api/cart status=404 ms=651
+2026-11-04T02:30:15Z INFO req=d386dc1c user=u31 path=/api/profile status=200 ms=300
+2026-11-04T02:30:28Z INFO req=7e5de19d user=u23 path=/api/profile status=200 ms=874
+2026-11-04T02:30:49Z INFO req=8a0ce8c9 user=u05 path=/api/profile status=200 ms=492
+2026-11-04T02:30:56Z INFO req=96d9ae70 user=u13 path=/api/profile status=304 ms=729
+2026-11-04T02:31:04Z INFO req=5650c5a1 user=u17 path=/api/cart status=304 ms=793
+2026-11-04T02:31:23Z INFO req=4c61b2bb user=u03 path=/api/search status=201 ms=832
+2026-11-04T02:31:34Z INFO req=e592f7c4 user=u14 path=/api/search status=200 ms=90
+2026-11-04T02:31:56Z INFO req=776d2a1c user=u37 path=/api/cart status=200 ms=35
+2026-11-04T02:31:56Z WARN pool size low (2 free)
+2026-11-04T02:31:57Z INFO req=acd63b07 user=u26 path=/api/orders status=404 ms=742
+2026-11-04T02:32:18Z INFO req=228fa1f0 user=u20 path=/api/login status=200 ms=164
+2026-11-04T02:32:33Z INFO req=0755ec1c user=u38 path=/api/profile status=200 ms=363
+2026-11-04T02:32:46Z INFO req=9eb0af90 user=u25 path=/api/orders status=201 ms=856
+2026-11-04T02:32:55Z INFO req=c69aafc8 user=u14 path=/api/search status=200 ms=265
+2026-11-04T02:32:55Z WARN pool size low (3 free)
+2026-11-04T02:33:09Z INFO req=4f9c3228 user=u10 path=/api/profile status=404 ms=880
+2026-11-04T02:33:12Z ERROR req=35df5efc user=u40 path=/api/cart status=502 ms=567
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 129, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:33:35Z INFO req=aa933d40 user=u32 path=/api/orders status=200 ms=399
+2026-11-04T02:33:45Z ERROR req=4f236aa0 user=u01 path=/api/orders status=500 ms=288
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 231, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:33:57Z INFO req=cc452a8a user=u40 path=/api/cart status=200 ms=615
+2026-11-04T02:34:05Z INFO req=16e1a781 user=u01 path=/api/orders status=200 ms=155
+2026-11-04T02:34:05Z INFO req=57b59860 user=u22 path=/api/profile status=200 ms=777
+2026-11-04T02:34:25Z INFO req=6e0597b6 user=u39 path=/api/profile status=200 ms=5
+2026-11-04T02:34:41Z INFO req=c6f1a1a1 user=u18 path=/api/search status=304 ms=866
+2026-11-04T02:34:42Z ERROR req=5a688061 user=- path=/api/profile status=500 ms=242
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 47, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:34:52Z INFO req=2d228ef2 user=u39 path=/api/search status=201 ms=659
+2026-11-04T02:35:16Z INFO req=322fcd0b user=u01 path=/api/profile status=201 ms=475
+2026-11-04T02:35:18Z INFO req=7a0860e0 user=u06 path=/api/profile status=200 ms=187
+2026-11-04T02:35:35Z INFO req=c5e844ea user=u13 path=/api/search status=304 ms=74
+2026-11-04T02:35:56Z INFO req=83cbd040 user=u37 path=/api/orders status=200 ms=898
+2026-11-04T02:36:20Z INFO req=770fcbd7 user=u12 path=/api/cart status=200 ms=850
+2026-11-04T02:36:31Z INFO req=6bffad6a user=u17 path=/api/orders status=404 ms=437
+2026-11-04T02:36:35Z INFO req=127b4d1d user=u13 path=/api/login status=200 ms=395
+2026-11-04T02:36:46Z INFO req=daf566f3 user=u15 path=/api/search status=200 ms=455
+2026-11-04T02:37:00Z ERROR req=038b41a3 user=u37 path=/api/orders status=500 ms=320
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 260, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:37:02Z INFO req=735ce8d3 user=u02 path=/api/orders status=200 ms=73
+2026-11-04T02:37:02Z WARN pool size low (2 free)
+2026-11-04T02:37:08Z INFO req=2d29ef4e user=u23 path=/api/profile status=304 ms=841
+2026-11-04T02:37:24Z INFO req=91607490 user=u01 path=/api/login status=200 ms=670
+2026-11-04T02:37:43Z INFO req=cf71a971 user=u09 path=/api/cart status=200 ms=773
+2026-11-04T02:37:49Z INFO req=e88f362c user=u10 path=/api/profile status=200 ms=802
+2026-11-04T02:38:09Z INFO req=d13429c9 user=u37 path=/api/orders status=200 ms=456
+2026-11-04T02:38:29Z INFO req=9e7c8d84 user=u32 path=/api/cart status=201 ms=333
+2026-11-04T02:38:51Z INFO req=a51d8812 user=u10 path=/api/orders status=200 ms=198
+2026-11-04T02:39:03Z INFO req=cf57bea8 user=- path=/api/orders status=200 ms=507
+2026-11-04T02:39:28Z INFO req=ef6f2962 user=u30 path=/api/profile status=404 ms=687
+2026-11-04T02:39:53Z ERROR req=787de82f user=u27 path=/api/login status=502 ms=160
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 330, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:39:57Z INFO req=c39351d2 user=u35 path=/api/orders status=304 ms=181
+2026-11-04T02:40:11Z INFO req=974f0c62 user=u36 path=/api/login status=200 ms=788
+2026-11-04T02:40:23Z INFO req=c873f076 user=u08 path=/api/search status=200 ms=831
+2026-11-04T02:40:33Z INFO req=40f0d245 user=u08 path=/api/login status=404 ms=660
+2026-11-04T02:40:36Z INFO req=92754b72 user=u18 path=/api/search status=304 ms=249
+2026-11-04T02:40:38Z INFO req=d8026d99 user=u27 path=/api/login status=200 ms=623
+2026-11-04T02:40:51Z INFO req=b4321f3c user=u01 path=/api/profile status=200 ms=16
+2026-11-04T02:40:59Z INFO req=c73c463b user=u08 path=/api/login status=200 ms=365
+2026-11-04T02:41:10Z INFO req=5bda3640 user=u24 path=/api/cart status=201 ms=318
+2026-11-04T02:41:31Z INFO req=3f3bac32 user=u03 path=/api/search status=404 ms=572
+2026-11-04T02:41:37Z INFO req=f70dd49b user=u31 path=/api/login status=200 ms=3
+2026-11-04T02:41:41Z INFO req=a513751e user=u34 path=/api/profile status=200 ms=148
+2026-11-04T02:41:43Z INFO req=ef8c9dcf user=u39 path=/api/search status=201 ms=890
+2026-11-04T02:41:48Z INFO req=30c647f1 user=u02 path=/api/orders status=200 ms=33
+2026-11-04T02:41:50Z INFO req=dfc9ff61 user=u33 path=/api/cart status=201 ms=783
+2026-11-04T02:41:51Z INFO req=5be2c220 user=u18 path=/api/cart status=200 ms=368
+2026-11-04T02:41:56Z ERROR req=2b06a1dc user=u20 path=/api/login status=502 ms=135
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 197, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:42:01Z INFO req=b273d6ff user=u18 path=/api/profile status=304 ms=734
+2026-11-04T02:42:23Z INFO req=a6996b3d user=u40 path=/api/search status=304 ms=531
+2026-11-04T02:42:38Z INFO req=237a46cf user=u34 path=/api/profile status=200 ms=178
+2026-11-04T02:42:41Z INFO req=1d759af0 user=u20 path=/api/login status=200 ms=704
+2026-11-04T02:42:58Z INFO req=6250d206 user=u16 path=/api/profile status=200 ms=634
+2026-11-04T02:43:17Z INFO req=945625ba user=u02 path=/api/search status=200 ms=477
+2026-11-04T02:43:40Z INFO req=fc1af59a user=u39 path=/api/login status=404 ms=758
+2026-11-04T02:43:42Z INFO req=e2725e32 user=u24 path=/api/profile status=200 ms=454
+2026-11-04T02:43:44Z INFO req=71a9f8f5 user=u17 path=/api/orders status=404 ms=878
+2026-11-04T02:44:05Z INFO req=0cc6ff96 user=u06 path=/api/profile status=404 ms=627
+2026-11-04T02:44:28Z INFO req=c69d5018 user=u37 path=/api/login status=200 ms=325
+2026-11-04T02:44:37Z INFO req=b85dda3b user=u36 path=/api/orders status=200 ms=690
+2026-11-04T02:44:37Z WARN pool size low (3 free)
+2026-11-04T02:44:51Z INFO req=06ed4b39 user=u26 path=/api/cart status=200 ms=811
+2026-11-04T02:44:55Z INFO req=86d25f89 user=- path=/api/orders status=200 ms=324
+2026-11-04T02:45:06Z INFO req=f84e3c19 user=u33 path=/api/search status=304 ms=33
+2026-11-04T02:45:29Z INFO req=1702492d user=u11 path=/api/search status=200 ms=335
+2026-11-04T02:45:38Z ERROR req=cacefb0f user=u01 path=/api/orders status=500 ms=4
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 335, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:45:55Z INFO req=19098280 user=u10 path=/api/login status=304 ms=301
+2026-11-04T02:46:02Z INFO req=33d18793 user=u11 path=/api/cart status=200 ms=134
+2026-11-04T02:46:03Z INFO req=9d33eb41 user=u01 path=/api/cart status=200 ms=345
+2026-11-04T02:46:19Z ERROR req=e066de36 user=u38 path=/api/orders status=500 ms=258
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 336, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:46:31Z INFO req=44c00619 user=u38 path=/api/orders status=200 ms=368
+2026-11-04T02:46:38Z INFO req=b350ff91 user=u01 path=/api/orders status=200 ms=308
+2026-11-04T02:46:43Z INFO req=c8da4d74 user=u38 path=/api/orders status=404 ms=807
+2026-11-04T02:46:47Z INFO req=a84bc000 user=u32 path=/api/profile status=200 ms=829
+2026-11-04T02:46:47Z WARN pool size low (1 free)
+2026-11-04T02:47:10Z INFO req=5c3b9b06 user=u13 path=/api/login status=200 ms=823
+2026-11-04T02:47:26Z INFO req=38f22ae3 user=u39 path=/api/cart status=200 ms=617
+2026-11-04T02:47:40Z INFO req=6e23d5a3 user=u19 path=/api/login status=200 ms=611
+2026-11-04T02:48:01Z INFO req=1ca262fe user=u32 path=/api/login status=200 ms=855
+2026-11-04T02:48:22Z INFO req=f4da21c9 user=u12 path=/api/search status=200 ms=478
+2026-11-04T02:48:23Z ERROR req=a58bce39 user=u27 path=/api/cart status=502 ms=512
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 14, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:48:43Z INFO req=9b64ef03 user=u27 path=/api/profile status=200 ms=480
+2026-11-04T02:48:47Z INFO req=c28b87b8 user=u02 path=/api/profile status=201 ms=513
+2026-11-04T02:48:48Z INFO req=d48c8a0a user=u06 path=/api/cart status=200 ms=881
+2026-11-04T02:49:06Z INFO req=6a12f8eb user=u21 path=/api/search status=200 ms=611
+2026-11-04T02:49:18Z INFO req=e73de365 user=u26 path=/api/orders status=200 ms=329
+2026-11-04T02:49:38Z INFO req=9b654fed user=u17 path=/api/search status=201 ms=76
+2026-11-04T02:49:51Z INFO req=51a3312e user=u34 path=/api/cart status=200 ms=311
+2026-11-04T02:50:15Z INFO req=ad9b3e7d user=u01 path=/api/cart status=201 ms=233
+2026-11-04T02:50:29Z INFO req=83ba4f76 user=u18 path=/api/cart status=201 ms=717
+2026-11-04T02:50:45Z INFO req=49c8294c user=- path=/api/search status=200 ms=826
+2026-11-04T02:50:46Z INFO req=f2af2fa0 user=u14 path=/api/profile status=200 ms=234
+2026-11-04T02:51:10Z INFO req=8093fe20 user=- path=/api/search status=200 ms=817
+2026-11-04T02:51:17Z INFO req=538348f6 user=- path=/api/login status=404 ms=418
+2026-11-04T02:51:41Z INFO req=b6d1fac7 user=u38 path=/api/cart status=404 ms=415
+2026-11-04T02:51:58Z INFO req=cff8659a user=u37 path=/api/orders status=200 ms=215
+2026-11-04T02:52:02Z INFO req=b1b94ee2 user=u36 path=/api/login status=304 ms=591
+2026-11-04T02:52:11Z INFO req=1df44604 user=u39 path=/api/search status=200 ms=189
+2026-11-04T02:52:19Z INFO req=bc93c5c1 user=- path=/api/orders status=200 ms=609
+2026-11-04T02:52:24Z INFO req=07a169e3 user=u11 path=/api/profile status=304 ms=483
+2026-11-04T02:52:34Z INFO req=0a7758bf user=u07 path=/api/login status=304 ms=442
+2026-11-04T02:52:43Z INFO req=e2c3fdcc user=u17 path=/api/cart status=404 ms=848
+2026-11-04T02:52:58Z INFO req=f054ab20 user=u06 path=/api/profile status=200 ms=15
+2026-11-04T02:53:01Z INFO req=6655bb3f user=u38 path=/api/orders status=200 ms=565
+2026-11-04T02:53:21Z INFO req=8ede7398 user=- path=/api/login status=200 ms=34
+2026-11-04T02:53:29Z INFO req=45fca91f user=u10 path=/api/orders status=404 ms=809
+2026-11-04T02:53:49Z INFO req=79b8fa3a user=u08 path=/api/orders status=304 ms=725
+2026-11-04T02:54:00Z INFO req=c4872882 user=- path=/api/profile status=200 ms=204
+2026-11-04T02:54:06Z INFO req=cfefcfa4 user=u29 path=/api/orders status=200 ms=201
+2026-11-04T02:54:30Z INFO req=de8fd756 user=u13 path=/api/orders status=200 ms=601
+2026-11-04T02:54:35Z ERROR req=4d69a6fc user=u40 path=/api/orders status=502 ms=17
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 124, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:54:42Z INFO req=726c778e user=u06 path=/api/cart status=200 ms=871
+2026-11-04T02:54:45Z INFO req=c8fde23b user=u37 path=/api/profile status=304 ms=418
+2026-11-04T02:55:00Z INFO req=4a81dac4 user=u30 path=/api/orders status=304 ms=854
+2026-11-04T02:55:05Z INFO req=ad28456a user=u35 path=/api/cart status=200 ms=677
+2026-11-04T02:55:11Z INFO req=657fce97 user=u40 path=/api/profile status=200 ms=753
+2026-11-04T02:55:27Z INFO req=6bab5b9b user=u37 path=/api/login status=404 ms=517
+2026-11-04T02:55:35Z INFO req=cb214a78 user=u40 path=/api/profile status=201 ms=884
+2026-11-04T02:55:45Z INFO req=f8dba507 user=u08 path=/api/login status=200 ms=226
+2026-11-04T02:55:50Z ERROR req=6b6af379 user=u40 path=/api/orders status=503 ms=430
+2026-11-04T02:55:59Z INFO req=af435463 user=u13 path=/api/search status=201 ms=162
+2026-11-04T02:56:02Z INFO req=b0d09e3d user=u35 path=/api/login status=200 ms=115
+2026-11-04T02:56:20Z INFO req=f54e78a3 user=- path=/api/login status=200 ms=545
+2026-11-04T02:56:23Z INFO req=9fbe2d5b user=u15 path=/api/orders status=304 ms=420
+2026-11-04T02:56:26Z INFO req=199b6e85 user=u31 path=/api/profile status=200 ms=5
+2026-11-04T02:56:40Z INFO req=9115e361 user=u39 path=/api/login status=200 ms=616
+2026-11-04T02:57:01Z INFO req=9f995eb8 user=u23 path=/api/profile status=404 ms=515
+2026-11-04T02:57:10Z INFO req=7ba30c21 user=- path=/api/orders status=200 ms=123
+2026-11-04T02:57:10Z WARN pool size low (3 free)
+2026-11-04T02:57:26Z ERROR req=75270ac3 user=u04 path=/api/cart status=503 ms=425
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 357, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:57:42Z INFO req=bc966319 user=u18 path=/api/cart status=304 ms=555
+2026-11-04T02:58:05Z INFO req=d9398e50 user=u40 path=/api/profile status=201 ms=490
+2026-11-04T02:58:10Z INFO req=0d013193 user=u23 path=/api/search status=201 ms=395
+2026-11-04T02:58:25Z INFO req=b998036a user=u39 path=/api/login status=201 ms=610
+2026-11-04T02:58:37Z INFO req=d2d694f4 user=u25 path=/api/login status=200 ms=693
+2026-11-04T02:58:41Z ERROR req=3500e69f user=u04 path=/api/cart status=503 ms=581
+2026-11-04T02:59:01Z INFO req=98eae5d8 user=u24 path=/api/cart status=200 ms=748
+2026-11-04T02:59:09Z INFO req=1e89ecb0 user=u04 path=/api/login status=404 ms=432
+2026-11-04T02:59:29Z INFO req=1bfa69dd user=- path=/api/login status=404 ms=555
+2026-11-04T02:59:31Z INFO req=9160cd9b user=u29 path=/api/search status=404 ms=440
+2026-11-04T02:59:45Z ERROR req=10039397 user=u27 path=/api/search status=502 ms=603
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 329, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T02:59:45Z WARN pool size low (2 free)
+2026-11-04T02:59:48Z INFO req=9bfd1ba4 user=- path=/api/search status=201 ms=723
+2026-11-04T02:59:54Z INFO req=bc59ff61 user=- path=/api/profile status=404 ms=268
+2026-11-04T02:59:59Z INFO req=5c4f8349 user=u24 path=/api/profile status=404 ms=145
+2026-11-04T03:00:24Z INFO req=2a80a3df user=u37 path=/api/login status=200 ms=186
+2026-11-04T03:00:34Z INFO req=8a28cbbe user=u06 path=/api/login status=201 ms=624
+2026-11-04T03:00:51Z INFO req=686cabde user=u21 path=/api/search status=200 ms=774
+2026-11-04T03:01:06Z INFO req=82c27325 user=u35 path=/api/profile status=200 ms=60
+2026-11-04T03:01:18Z INFO req=728b80d2 user=u27 path=/api/cart status=200 ms=590
+2026-11-04T03:01:41Z INFO req=7b70d1bf user=- path=/api/login status=200 ms=241
+2026-11-04T03:01:51Z INFO req=92933cda user=u27 path=/api/cart status=200 ms=239
+2026-11-04T03:01:53Z INFO req=ac70f4f5 user=u17 path=/api/search status=201 ms=42
+2026-11-04T03:02:18Z ERROR req=b365b440 user=- path=/api/cart status=503 ms=676
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 381, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:02:34Z INFO req=48cd1b32 user=u17 path=/api/cart status=200 ms=669
+2026-11-04T03:02:55Z INFO req=017dea86 user=u11 path=/api/login status=404 ms=260
+2026-11-04T03:03:01Z INFO req=afd16456 user=u15 path=/api/search status=404 ms=842
+2026-11-04T03:03:17Z INFO req=b53a987e user=u18 path=/api/login status=404 ms=235
+2026-11-04T03:03:24Z INFO req=9364b280 user=u05 path=/api/orders status=200 ms=160
+2026-11-04T03:03:26Z ERROR req=874626e6 user=- path=/api/login status=502 ms=506
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 257, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:03:37Z INFO req=32c011c5 user=u05 path=/api/search status=200 ms=301
+2026-11-04T03:03:59Z INFO req=ac76646c user=u28 path=/api/profile status=200 ms=790
+2026-11-04T03:04:21Z INFO req=16b23cfa user=- path=/api/profile status=200 ms=135
+2026-11-04T03:04:46Z INFO req=b744117a user=u35 path=/api/orders status=200 ms=336
+2026-11-04T03:05:02Z INFO req=33bc922d user=u18 path=/api/search status=304 ms=897
+2026-11-04T03:05:17Z INFO req=ee803510 user=u05 path=/api/search status=200 ms=135
+2026-11-04T03:05:19Z INFO req=f1b42283 user=u06 path=/api/cart status=200 ms=279
+2026-11-04T03:05:37Z INFO req=c428bf8a user=u21 path=/api/cart status=304 ms=155
+2026-11-04T03:05:42Z INFO req=ed3995de user=u33 path=/api/orders status=304 ms=702
+2026-11-04T03:05:55Z ERROR req=85afa1e7 user=u13 path=/api/orders status=503 ms=628
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 196, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:06:19Z INFO req=802b4c95 user=u11 path=/api/search status=200 ms=574
+2026-11-04T03:06:35Z INFO req=189c1bc7 user=u28 path=/api/login status=200 ms=715
+2026-11-04T03:06:52Z INFO req=f9942a1e user=u16 path=/api/login status=304 ms=452
+2026-11-04T03:06:53Z INFO req=aa2f07ac user=u09 path=/api/login status=200 ms=772
+2026-11-04T03:06:54Z INFO req=618dd3a5 user=u13 path=/api/orders status=200 ms=632
+2026-11-04T03:06:56Z INFO req=177c8019 user=u10 path=/api/login status=304 ms=133
+2026-11-04T03:07:12Z INFO req=5277032c user=u19 path=/api/orders status=304 ms=830
+2026-11-04T03:07:35Z INFO req=41988986 user=u23 path=/api/profile status=200 ms=73
+2026-11-04T03:07:54Z INFO req=c9ee945e user=- path=/api/login status=201 ms=852
+2026-11-04T03:08:07Z INFO req=7a4bd5e2 user=u21 path=/api/cart status=201 ms=727
+2026-11-04T03:08:28Z INFO req=ede09d60 user=u25 path=/api/profile status=200 ms=617
+2026-11-04T03:08:46Z ERROR req=392901f4 user=u35 path=/api/profile status=502 ms=205
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 232, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:09:08Z INFO req=e085bafa user=u12 path=/api/cart status=200 ms=852
+2026-11-04T03:09:28Z INFO req=6da8cc54 user=u15 path=/api/cart status=200 ms=407
+2026-11-04T03:09:31Z INFO req=9b317f08 user=u06 path=/api/orders status=404 ms=99
+2026-11-04T03:09:34Z INFO req=3cc0d39d user=u21 path=/api/orders status=200 ms=647
+2026-11-04T03:09:42Z INFO req=98a86836 user=u31 path=/api/cart status=201 ms=339
+2026-11-04T03:09:47Z INFO req=3da7cebb user=u35 path=/api/profile status=200 ms=91
+2026-11-04T03:09:57Z INFO req=cd23d191 user=u17 path=/api/profile status=304 ms=34
+2026-11-04T03:10:17Z INFO req=d2505f5f user=u16 path=/api/search status=201 ms=207
+2026-11-04T03:10:40Z INFO req=1b20b151 user=u20 path=/api/profile status=200 ms=445
+2026-11-04T03:10:45Z INFO req=28e9d06e user=- path=/api/search status=200 ms=30
+2026-11-04T03:10:57Z INFO req=1f8af3d7 user=u08 path=/api/cart status=200 ms=571
+2026-11-04T03:11:21Z INFO req=6f9644a1 user=u05 path=/api/orders status=200 ms=521
+2026-11-04T03:11:36Z INFO req=b0c708df user=u22 path=/api/cart status=201 ms=685
+2026-11-04T03:11:54Z INFO req=aec9089e user=u15 path=/api/profile status=200 ms=599
+2026-11-04T03:11:55Z INFO req=a8d22b39 user=u14 path=/api/orders status=200 ms=860
+2026-11-04T03:12:12Z INFO req=b43003fe user=u01 path=/api/login status=304 ms=598
+2026-11-04T03:12:30Z INFO req=d8e75c24 user=u08 path=/api/orders status=200 ms=736
+2026-11-04T03:12:46Z INFO req=cdc6f500 user=u09 path=/api/profile status=201 ms=89
+2026-11-04T03:12:49Z INFO req=40a8f19c user=u23 path=/api/login status=304 ms=125
+2026-11-04T03:12:52Z ERROR req=c5ae7c06 user=u33 path=/api/search status=503 ms=596
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 39, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:13:16Z INFO req=d5fac6de user=u23 path=/api/orders status=200 ms=660
+2026-11-04T03:13:37Z INFO req=ef445436 user=u33 path=/api/search status=200 ms=235
+2026-11-04T03:13:40Z INFO req=43a6e841 user=u29 path=/api/search status=304 ms=589
+2026-11-04T03:13:57Z INFO req=24b84625 user=u19 path=/api/cart status=200 ms=588
+2026-11-04T03:14:01Z INFO req=0c20cf46 user=u15 path=/api/search status=201 ms=567
+2026-11-04T03:14:02Z INFO req=27fe7e08 user=u18 path=/api/login status=200 ms=773
+2026-11-04T03:14:05Z INFO req=76ec389a user=u19 path=/api/login status=304 ms=10
+2026-11-04T03:14:07Z INFO req=a2e0faed user=u27 path=/api/profile status=304 ms=886
+2026-11-04T03:14:14Z INFO req=a4a0695a user=u26 path=/api/search status=200 ms=373
+2026-11-04T03:14:16Z INFO req=bc16e0af user=- path=/api/cart status=201 ms=258
+2026-11-04T03:14:38Z INFO req=1062d6b0 user=u04 path=/api/search status=304 ms=162
+2026-11-04T03:14:42Z INFO req=1dc51c55 user=u08 path=/api/cart status=404 ms=131
+2026-11-04T03:14:42Z WARN pool size low (1 free)
+2026-11-04T03:14:48Z INFO req=23021bec user=- path=/api/search status=200 ms=52
+2026-11-04T03:15:09Z INFO req=ceec1527 user=u39 path=/api/cart status=200 ms=573
+2026-11-04T03:15:20Z INFO req=476f787a user=u15 path=/api/search status=200 ms=279
+2026-11-04T03:15:43Z ERROR req=f7cc0ccc user=u03 path=/api/login status=502 ms=198
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 265, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:15:44Z INFO req=015c2021 user=- path=/api/cart status=200 ms=657
+2026-11-04T03:16:05Z INFO req=16022a89 user=u03 path=/api/cart status=200 ms=879
+2026-11-04T03:16:08Z INFO req=ee807ec3 user=- path=/api/login status=404 ms=864
+2026-11-04T03:16:15Z INFO req=03a9f7c3 user=- path=/api/profile status=200 ms=159
+2026-11-04T03:16:25Z INFO req=3d72bfc4 user=- path=/api/profile status=200 ms=34
+2026-11-04T03:16:25Z WARN pool size low (3 free)
+2026-11-04T03:16:33Z INFO req=358d57dd user=u11 path=/api/cart status=304 ms=499
+2026-11-04T03:16:42Z INFO req=e1ff66af user=u03 path=/api/login status=200 ms=139
+2026-11-04T03:16:46Z INFO req=06bd3ad8 user=- path=/api/profile status=200 ms=780
+2026-11-04T03:17:07Z INFO req=da823519 user=u29 path=/api/profile status=201 ms=3
+2026-11-04T03:17:32Z INFO req=a8a435b0 user=u28 path=/api/login status=201 ms=103
+2026-11-04T03:17:40Z INFO req=ee2a322f user=- path=/api/cart status=404 ms=232
+2026-11-04T03:17:58Z INFO req=fe995bb5 user=u19 path=/api/orders status=200 ms=341
+2026-11-04T03:18:18Z INFO req=d4a0ce22 user=u16 path=/api/cart status=200 ms=395
+2026-11-04T03:18:39Z INFO req=4ad8bfaa user=u29 path=/api/cart status=200 ms=320
+2026-11-04T03:18:56Z INFO req=b52c76f3 user=- path=/api/profile status=200 ms=737
+2026-11-04T03:19:15Z INFO req=d044465f user=- path=/api/profile status=201 ms=56
+2026-11-04T03:19:19Z INFO req=1d0f90a9 user=u29 path=/api/cart status=200 ms=425
+2026-11-04T03:19:35Z ERROR req=2b711397 user=u14 path=/api/login status=500 ms=848
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 358, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:19:49Z ERROR req=5b780ada user=u20 path=/api/search status=503 ms=533
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 133, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:20:10Z INFO req=2351eb25 user=u28 path=/api/search status=200 ms=280
+2026-11-04T03:20:10Z WARN pool size low (2 free)
+2026-11-04T03:20:11Z INFO req=ed30779f user=- path=/api/search status=304 ms=86
+2026-11-04T03:20:28Z INFO req=c3d4aef2 user=u22 path=/api/cart status=200 ms=842
+2026-11-04T03:20:47Z INFO req=93bf7202 user=u05 path=/api/cart status=201 ms=565
+2026-11-04T03:20:50Z INFO req=58368cfb user=u14 path=/api/search status=200 ms=340
+2026-11-04T03:21:03Z INFO req=437b445f user=u24 path=/api/cart status=200 ms=363
+2026-11-04T03:21:16Z INFO req=f1bf31c5 user=u13 path=/api/search status=200 ms=509
+2026-11-04T03:21:30Z INFO req=5736f5d6 user=u02 path=/api/orders status=200 ms=185
+2026-11-04T03:21:49Z INFO req=bfb5177f user=u22 path=/api/search status=200 ms=271
+2026-11-04T03:21:53Z INFO req=fbb0a052 user=- path=/api/cart status=200 ms=779
+2026-11-04T03:22:13Z INFO req=53572b93 user=u31 path=/api/search status=404 ms=12
+2026-11-04T03:22:23Z INFO req=b87c531d user=u16 path=/api/search status=200 ms=409
+2026-11-04T03:22:33Z INFO req=b8b67f2e user=u08 path=/api/search status=200 ms=631
+2026-11-04T03:22:37Z INFO req=b795356b user=u12 path=/api/login status=200 ms=49
+2026-11-04T03:22:53Z INFO req=b712f8f0 user=u21 path=/api/orders status=404 ms=195
+2026-11-04T03:23:11Z ERROR req=42fdb671 user=u09 path=/api/orders status=502 ms=409
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 43, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:23:21Z INFO req=2d74c84b user=u20 path=/api/profile status=404 ms=758
+2026-11-04T03:23:27Z INFO req=5a5ddbc0 user=u16 path=/api/profile status=200 ms=137
+2026-11-04T03:23:40Z INFO req=dc0fa7cb user=u09 path=/api/orders status=404 ms=286
+2026-11-04T03:23:50Z INFO req=a7c68fca user=u27 path=/api/search status=200 ms=606
+2026-11-04T03:23:56Z INFO req=3af1d518 user=u09 path=/api/orders status=200 ms=667
+2026-11-04T03:24:12Z INFO req=95ebd78b user=u17 path=/api/cart status=404 ms=620
+2026-11-04T03:24:15Z INFO req=cab0b84f user=u13 path=/api/login status=200 ms=624
+2026-11-04T03:24:36Z INFO req=f2f963a7 user=u12 path=/api/search status=201 ms=341
+2026-11-04T03:24:49Z INFO req=7922c1a8 user=u40 path=/api/cart status=200 ms=230
+2026-11-04T03:24:57Z INFO req=abe64390 user=u29 path=/api/profile status=200 ms=710
+2026-11-04T03:25:19Z INFO req=08adc458 user=u14 path=/api/search status=201 ms=692
+2026-11-04T03:25:30Z INFO req=56937412 user=u07 path=/api/profile status=201 ms=8
+2026-11-04T03:25:52Z INFO req=1c45405f user=u04 path=/api/orders status=201 ms=512
+2026-11-04T03:25:56Z INFO req=7fbdf01f user=u13 path=/api/profile status=201 ms=104
+2026-11-04T03:26:20Z ERROR req=42a4d0fe user=u20 path=/api/profile status=500 ms=285
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 141, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:26:34Z INFO req=33dad8f1 user=u11 path=/api/profile status=304 ms=100
+2026-11-04T03:26:54Z INFO req=e34e39ee user=u30 path=/api/login status=201 ms=334
+2026-11-04T03:27:10Z INFO req=712f4032 user=u18 path=/api/search status=304 ms=201
+2026-11-04T03:27:23Z INFO req=0f946f69 user=- path=/api/login status=304 ms=116
+2026-11-04T03:27:47Z INFO req=63f86771 user=u40 path=/api/profile status=200 ms=36
+2026-11-04T03:28:09Z INFO req=8ca7f894 user=u05 path=/api/search status=200 ms=826
+2026-11-04T03:28:25Z INFO req=00c7e963 user=u04 path=/api/search status=404 ms=293
+2026-11-04T03:28:29Z INFO req=945861e9 user=u07 path=/api/cart status=200 ms=552
+2026-11-04T03:28:33Z INFO req=19f65b39 user=u07 path=/api/orders status=200 ms=381
+2026-11-04T03:28:42Z INFO req=be5ae92e user=u26 path=/api/orders status=200 ms=537
+2026-11-04T03:28:44Z INFO req=2291136f user=u15 path=/api/login status=200 ms=836
+2026-11-04T03:29:01Z INFO req=419202cc user=- path=/api/login status=404 ms=417
+2026-11-04T03:29:26Z INFO req=ee253586 user=u17 path=/api/orders status=201 ms=648
+2026-11-04T03:29:30Z INFO req=fa325828 user=u40 path=/api/profile status=404 ms=509
+2026-11-04T03:29:49Z INFO req=04ff9549 user=u37 path=/api/profile status=200 ms=697
+2026-11-04T03:30:02Z INFO req=a14b21a0 user=u10 path=/api/profile status=200 ms=747
+2026-11-04T03:30:20Z INFO req=0120929d user=- path=/api/profile status=404 ms=283
+2026-11-04T03:30:40Z INFO req=354bf247 user=- path=/api/search status=200 ms=545
+2026-11-04T03:31:04Z INFO req=9a1bb42e user=u17 path=/api/search status=200 ms=126
+2026-11-04T03:31:29Z INFO req=24996229 user=u13 path=/api/profile status=404 ms=774
+2026-11-04T03:31:32Z INFO req=13d14c6e user=u11 path=/api/login status=200 ms=221
+2026-11-04T03:31:44Z INFO req=8c8d1fec user=u21 path=/api/orders status=304 ms=151
+2026-11-04T03:32:05Z INFO req=7b6111d8 user=u34 path=/api/cart status=201 ms=103
+2026-11-04T03:32:16Z ERROR req=c0b830a7 user=u12 path=/api/profile status=502 ms=334
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 49, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:32:26Z INFO req=e36d2d67 user=u39 path=/api/cart status=200 ms=614
+2026-11-04T03:32:42Z INFO req=b38be1fe user=u12 path=/api/orders status=200 ms=763
+2026-11-04T03:32:49Z INFO req=11919737 user=u31 path=/api/orders status=200 ms=745
+2026-11-04T03:32:54Z INFO req=4c9bed7d user=u25 path=/api/orders status=200 ms=67
+2026-11-04T03:32:57Z INFO req=f11e253e user=u05 path=/api/orders status=200 ms=769
+2026-11-04T03:33:00Z INFO req=5f9423fe user=u15 path=/api/orders status=404 ms=16
+2026-11-04T03:33:24Z INFO req=938352f6 user=u06 path=/api/login status=200 ms=168
+2026-11-04T03:33:31Z ERROR req=e135fbca user=u12 path=/api/profile status=503 ms=476
+2026-11-04T03:33:40Z INFO req=327fc4c4 user=u17 path=/api/search status=200 ms=307
+2026-11-04T03:33:46Z INFO req=e2ab8edc user=u04 path=/api/search status=200 ms=20
+2026-11-04T03:33:51Z INFO req=70b9f7dc user=- path=/api/orders status=200 ms=750
+2026-11-04T03:34:04Z INFO req=2250eed6 user=u40 path=/api/profile status=404 ms=181
+2026-11-04T03:34:19Z INFO req=2c52f98d user=- path=/api/search status=404 ms=741
+2026-11-04T03:34:39Z INFO req=614b6cf8 user=u25 path=/api/search status=200 ms=708
+2026-11-04T03:34:46Z INFO req=460fa2a3 user=u13 path=/api/search status=200 ms=252
+2026-11-04T03:34:52Z INFO req=094f1c6e user=u32 path=/api/cart status=200 ms=54
+2026-11-04T03:35:10Z ERROR req=efda524e user=u35 path=/api/login status=500 ms=323
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 172, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:35:32Z INFO req=2ca231ce user=u07 path=/api/orders status=200 ms=531
+2026-11-04T03:35:36Z INFO req=d0e82e87 user=u24 path=/api/profile status=201 ms=651
+2026-11-04T03:35:42Z INFO req=2e6d3204 user=u33 path=/api/search status=200 ms=693
+2026-11-04T03:35:56Z INFO req=26d280de user=u09 path=/api/cart status=200 ms=10
+2026-11-04T03:35:59Z INFO req=939eaf98 user=u26 path=/api/cart status=201 ms=890
+2026-11-04T03:36:02Z INFO req=ea5898ed user=u11 path=/api/login status=200 ms=198
+2026-11-04T03:36:06Z INFO req=f34751b5 user=u40 path=/api/orders status=200 ms=340
+2026-11-04T03:36:31Z INFO req=4e4a731d user=u39 path=/api/cart status=404 ms=243
+2026-11-04T03:36:40Z INFO req=b81a005e user=u21 path=/api/search status=304 ms=647
+2026-11-04T03:37:01Z INFO req=dc7366c4 user=- path=/api/cart status=200 ms=387
+2026-11-04T03:37:05Z INFO req=960a10ee user=- path=/api/search status=404 ms=177
+2026-11-04T03:37:10Z INFO req=ce9f7b40 user=u35 path=/api/login status=200 ms=471
+2026-11-04T03:37:30Z INFO req=afc54397 user=u03 path=/api/cart status=200 ms=665
+2026-11-04T03:37:33Z ERROR req=de88969f user=u32 path=/api/orders status=503 ms=401
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 344, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:37:45Z INFO req=fdaa55f7 user=u14 path=/api/cart status=201 ms=63
+2026-11-04T03:38:02Z ERROR req=e4c63b39 user=u02 path=/api/search status=502 ms=827
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 372, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:38:22Z INFO req=9ef69ffe user=u02 path=/api/search status=200 ms=836
+2026-11-04T03:38:23Z INFO req=c7186ed2 user=u32 path=/api/orders status=404 ms=547
+2026-11-04T03:38:25Z INFO req=9a7e68c1 user=u28 path=/api/cart status=200 ms=322
+2026-11-04T03:38:29Z INFO req=81d81e1a user=u21 path=/api/login status=200 ms=408
+2026-11-04T03:38:34Z ERROR req=445b300f user=u32 path=/api/orders status=503 ms=537
+2026-11-04T03:38:40Z INFO req=2f6439f1 user=u06 path=/api/orders status=304 ms=4
+2026-11-04T03:39:03Z INFO req=d3d7a4c6 user=u11 path=/api/profile status=304 ms=331
+2026-11-04T03:39:11Z INFO req=20e12662 user=u20 path=/api/orders status=200 ms=104
+2026-11-04T03:39:29Z INFO req=020fa537 user=u04 path=/api/profile status=200 ms=93
+2026-11-04T03:39:44Z ERROR req=4dc8662a user=u09 path=/api/profile status=500 ms=358
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 365, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:40:07Z ERROR req=1ec2d663 user=u26 path=/api/profile status=500 ms=572
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 117, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:40:32Z INFO req=5346f6c2 user=u28 path=/api/profile status=404 ms=329
+2026-11-04T03:40:33Z INFO req=72d74b97 user=u13 path=/api/cart status=201 ms=183
+2026-11-04T03:40:46Z INFO req=487f197e user=u25 path=/api/profile status=200 ms=429
+2026-11-04T03:40:59Z INFO req=e4f5a878 user=u09 path=/api/profile status=200 ms=214
+2026-11-04T03:41:08Z INFO req=58538921 user=u16 path=/api/login status=200 ms=299
+2026-11-04T03:41:27Z INFO req=b02b61e9 user=u16 path=/api/login status=404 ms=655
+2026-11-04T03:41:33Z INFO req=56093a6a user=u33 path=/api/profile status=200 ms=792
+2026-11-04T03:41:40Z INFO req=a2f17144 user=u10 path=/api/orders status=404 ms=591
+2026-11-04T03:41:55Z INFO req=4a890a56 user=u05 path=/api/search status=304 ms=206
+2026-11-04T03:42:07Z INFO req=36f202e9 user=u26 path=/api/cart status=200 ms=301
+2026-11-04T03:42:12Z INFO req=3999896f user=u12 path=/api/orders status=200 ms=480
+2026-11-04T03:42:18Z INFO req=ceb30a73 user=u06 path=/api/profile status=404 ms=154
+2026-11-04T03:42:24Z INFO req=329ffac6 user=u04 path=/api/profile status=201 ms=789
+2026-11-04T03:42:24Z WARN pool size low (3 free)
+2026-11-04T03:42:49Z INFO req=036e8b20 user=u32 path=/api/cart status=200 ms=221
+2026-11-04T03:42:54Z INFO req=58a22893 user=u17 path=/api/cart status=200 ms=429
+2026-11-04T03:43:11Z INFO req=d9d0344b user=u22 path=/api/orders status=404 ms=538
+2026-11-04T03:43:17Z INFO req=45ca9c17 user=u17 path=/api/cart status=200 ms=409
+2026-11-04T03:43:20Z INFO req=68eaef8c user=u02 path=/api/profile status=200 ms=731
+2026-11-04T03:43:39Z INFO req=46a269da user=u22 path=/api/login status=200 ms=342
+2026-11-04T03:43:53Z INFO req=d6bf3e7b user=u23 path=/api/profile status=200 ms=509
+2026-11-04T03:44:01Z INFO req=fbf75b07 user=u09 path=/api/search status=201 ms=83
+2026-11-04T03:44:18Z INFO req=f0c677eb user=u18 path=/api/profile status=200 ms=362
+2026-11-04T03:44:31Z ERROR req=c9c50719 user=u40 path=/api/login status=503 ms=49
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 48, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:44:34Z INFO req=d16193c7 user=u28 path=/api/orders status=404 ms=572
+2026-11-04T03:44:50Z INFO req=cf886f92 user=u09 path=/api/orders status=201 ms=191
+2026-11-04T03:44:55Z INFO req=feca6de9 user=u07 path=/api/profile status=200 ms=249
+2026-11-04T03:45:16Z INFO req=fdd6f0ca user=u10 path=/api/profile status=304 ms=672
+2026-11-04T03:45:20Z INFO req=917392ff user=u36 path=/api/orders status=201 ms=874
+2026-11-04T03:45:32Z INFO req=59d09310 user=u40 path=/api/login status=200 ms=782
+2026-11-04T03:45:45Z INFO req=5961ea37 user=u15 path=/api/orders status=404 ms=809
+2026-11-04T03:46:02Z INFO req=a3ece0c6 user=u11 path=/api/cart status=304 ms=422
+2026-11-04T03:46:18Z ERROR req=9cd6cc9e user=u02 path=/api/search status=503 ms=753
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 88, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:46:26Z INFO req=25b87d3e user=u33 path=/api/orders status=200 ms=449
+2026-11-04T03:46:30Z INFO req=843110f2 user=u34 path=/api/profile status=200 ms=138
+2026-11-04T03:46:30Z WARN pool size low (2 free)
+2026-11-04T03:46:53Z INFO req=e519abb4 user=u11 path=/api/orders status=304 ms=503
+2026-11-04T03:47:17Z INFO req=d3888477 user=u07 path=/api/login status=200 ms=526
+2026-11-04T03:47:27Z INFO req=0ad762bb user=u17 path=/api/orders status=304 ms=210
+2026-11-04T03:47:33Z INFO req=3bbbbcd6 user=- path=/api/search status=200 ms=375
+2026-11-04T03:47:45Z INFO req=09f7247f user=u27 path=/api/login status=304 ms=449
+2026-11-04T03:48:10Z INFO req=230f080f user=u09 path=/api/profile status=200 ms=287
+2026-11-04T03:48:13Z INFO req=3bd6c8b8 user=- path=/api/orders status=200 ms=510
+2026-11-04T03:48:21Z INFO req=e92a8d5c user=u21 path=/api/search status=200 ms=532
+2026-11-04T03:48:45Z INFO req=c5d33c34 user=u15 path=/api/profile status=200 ms=266
+2026-11-04T03:49:07Z INFO req=76dc93de user=u30 path=/api/cart status=200 ms=4
+2026-11-04T03:49:22Z INFO req=107790e7 user=u08 path=/api/orders status=304 ms=781
+2026-11-04T03:49:32Z INFO req=e301c26e user=u07 path=/api/login status=404 ms=567
+2026-11-04T03:49:57Z INFO req=45ad1cca user=u17 path=/api/search status=201 ms=750
+2026-11-04T03:50:07Z INFO req=35ad9a48 user=u36 path=/api/profile status=404 ms=694
+2026-11-04T03:50:31Z INFO req=31a96df9 user=u03 path=/api/orders status=304 ms=606
+2026-11-04T03:50:44Z INFO req=0abe3a6b user=u18 path=/api/search status=201 ms=306
+2026-11-04T03:50:57Z INFO req=0cacfd3c user=u40 path=/api/login status=201 ms=662
+2026-11-04T03:51:06Z INFO req=7f3ce4e4 user=u33 path=/api/profile status=404 ms=839
+2026-11-04T03:51:28Z INFO req=a33a2fe5 user=u39 path=/api/profile status=304 ms=160
+2026-11-04T03:51:47Z INFO req=84b8b6d8 user=u16 path=/api/cart status=200 ms=621
+2026-11-04T03:52:00Z INFO req=103d1320 user=u12 path=/api/orders status=201 ms=392
+2026-11-04T03:52:01Z INFO req=ee8959dd user=u13 path=/api/orders status=201 ms=430
+2026-11-04T03:52:17Z INFO req=2a14fa74 user=u36 path=/api/login status=201 ms=503
+2026-11-04T03:52:33Z INFO req=5cc92bb8 user=- path=/api/login status=304 ms=335
+2026-11-04T03:52:36Z ERROR req=cc0258ca user=u30 path=/api/login status=502 ms=274
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 298, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:52:42Z INFO req=da487c38 user=u01 path=/api/login status=304 ms=145
+2026-11-04T03:52:43Z INFO req=e38b28e3 user=u26 path=/api/orders status=200 ms=516
+2026-11-04T03:52:57Z INFO req=31766eae user=u28 path=/api/cart status=304 ms=850
+2026-11-04T03:53:18Z INFO req=68e36def user=u01 path=/api/cart status=200 ms=60
+2026-11-04T03:53:23Z INFO req=15c8dce7 user=u29 path=/api/orders status=404 ms=292
+2026-11-04T03:53:32Z INFO req=9412dc3a user=u10 path=/api/search status=200 ms=579
+2026-11-04T03:53:49Z INFO req=85086ae3 user=u26 path=/api/profile status=404 ms=875
+2026-11-04T03:53:50Z INFO req=9dc8b3b3 user=u36 path=/api/login status=200 ms=269
+2026-11-04T03:53:51Z INFO req=dd9e9d27 user=u30 path=/api/login status=200 ms=22
+2026-11-04T03:54:15Z INFO req=6a69cc39 user=u05 path=/api/orders status=201 ms=745
+2026-11-04T03:54:40Z ERROR req=8040f10f user=u38 path=/api/profile status=503 ms=584
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 291, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:55:02Z INFO req=8b412d65 user=u03 path=/api/orders status=200 ms=492
+2026-11-04T03:55:22Z INFO req=409b01e9 user=u09 path=/api/orders status=200 ms=202
+2026-11-04T03:55:36Z INFO req=b132e2a1 user=u21 path=/api/orders status=200 ms=514
+2026-11-04T03:55:47Z INFO req=19767f01 user=u11 path=/api/cart status=200 ms=883
+2026-11-04T03:56:07Z INFO req=6b9637b9 user=u04 path=/api/cart status=201 ms=62
+2026-11-04T03:56:07Z WARN pool size low (3 free)
+2026-11-04T03:56:19Z INFO req=d11275da user=u10 path=/api/cart status=200 ms=541
+2026-11-04T03:56:29Z INFO req=e4315ef6 user=u33 path=/api/login status=404 ms=403
+2026-11-04T03:56:43Z INFO req=c3615391 user=u16 path=/api/search status=404 ms=433
+2026-11-04T03:57:06Z INFO req=2aa23c7b user=u37 path=/api/profile status=200 ms=600
+2026-11-04T03:57:07Z INFO req=34c8f80c user=- path=/api/orders status=404 ms=7
+2026-11-04T03:57:13Z INFO req=4751776d user=u04 path=/api/profile status=404 ms=688
+2026-11-04T03:57:28Z INFO req=3bf8359b user=u21 path=/api/cart status=201 ms=485
+2026-11-04T03:57:53Z INFO req=56f3548c user=u35 path=/api/orders status=201 ms=592
+2026-11-04T03:57:55Z INFO req=a44e78c7 user=u12 path=/api/login status=200 ms=578
+2026-11-04T03:58:06Z INFO req=9c2b0d7b user=u18 path=/api/profile status=200 ms=851
+2026-11-04T03:58:27Z INFO req=50f311df user=u03 path=/api/login status=404 ms=583
+2026-11-04T03:58:28Z INFO req=a56c24a4 user=u26 path=/api/cart status=200 ms=632
+2026-11-04T03:58:37Z INFO req=baccad81 user=u31 path=/api/orders status=200 ms=780
+2026-11-04T03:58:40Z INFO req=8b4a4683 user=u15 path=/api/login status=201 ms=730
+2026-11-04T03:58:55Z ERROR req=b98c7407 user=u23 path=/api/profile status=500 ms=237
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 292, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T03:58:55Z WARN pool size low (3 free)
+2026-11-04T03:59:15Z INFO req=04766c34 user=u11 path=/api/orders status=200 ms=433
+2026-11-04T03:59:31Z INFO req=13e21bd4 user=u06 path=/api/cart status=200 ms=398
+2026-11-04T03:59:40Z INFO req=cb6203fd user=u37 path=/api/profile status=200 ms=755
+2026-11-04T03:59:50Z INFO req=cd17da7c user=- path=/api/profile status=200 ms=238
+2026-11-04T04:00:15Z INFO req=ea8d0ee3 user=- path=/api/profile status=201 ms=760
+2026-11-04T04:00:39Z INFO req=520478ec user=- path=/api/login status=201 ms=810
+2026-11-04T04:00:42Z INFO req=eff76db7 user=u06 path=/api/search status=200 ms=204
+2026-11-04T04:01:00Z INFO req=6b7a513a user=u39 path=/api/cart status=304 ms=689
+2026-11-04T04:01:12Z INFO req=741c4733 user=u17 path=/api/login status=200 ms=523
+2026-11-04T04:01:32Z INFO req=23e9729c user=u21 path=/api/orders status=200 ms=752
+2026-11-04T04:01:42Z ERROR req=382177cf user=u34 path=/api/login status=503 ms=863
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 136, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:02:05Z INFO req=bb741450 user=u08 path=/api/orders status=201 ms=848
+2026-11-04T04:02:20Z INFO req=934966f2 user=u40 path=/api/login status=304 ms=359
+2026-11-04T04:02:33Z ERROR req=654151ab user=u33 path=/api/cart status=500 ms=399
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 175, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:02:58Z INFO req=dfd1f915 user=- path=/api/orders status=200 ms=251
+2026-11-04T04:03:12Z INFO req=fd5aebe8 user=u12 path=/api/login status=404 ms=124
+2026-11-04T04:03:33Z INFO req=0ae918d6 user=u19 path=/api/cart status=200 ms=562
+2026-11-04T04:03:36Z INFO req=e0683eb6 user=- path=/api/login status=304 ms=228
+2026-11-04T04:03:42Z INFO req=154b4770 user=u34 path=/api/orders status=200 ms=732
+2026-11-04T04:03:52Z INFO req=d1ba2191 user=- path=/api/profile status=200 ms=777
+2026-11-04T04:04:12Z INFO req=7d285679 user=u26 path=/api/cart status=200 ms=500
+2026-11-04T04:04:21Z INFO req=2ddc0852 user=u33 path=/api/search status=200 ms=416
+2026-11-04T04:04:36Z INFO req=d7287a80 user=u40 path=/api/orders status=404 ms=405
+2026-11-04T04:04:51Z INFO req=88e65edf user=u36 path=/api/search status=304 ms=323
+2026-11-04T04:05:14Z INFO req=0828f092 user=u26 path=/api/cart status=200 ms=203
+2026-11-04T04:05:34Z INFO req=1e5857b1 user=u06 path=/api/search status=304 ms=894
+2026-11-04T04:05:53Z INFO req=ec64fd04 user=u03 path=/api/search status=404 ms=357
+2026-11-04T04:06:02Z INFO req=dc48c847 user=u07 path=/api/orders status=200 ms=398
+2026-11-04T04:06:11Z INFO req=23537e18 user=u01 path=/api/search status=201 ms=65
+2026-11-04T04:06:26Z INFO req=96b2ea56 user=u12 path=/api/orders status=404 ms=427
+2026-11-04T04:06:33Z INFO req=de2e38a6 user=u13 path=/api/search status=201 ms=413
+2026-11-04T04:06:42Z INFO req=215408a6 user=u20 path=/api/cart status=200 ms=446
+2026-11-04T04:06:44Z INFO req=f6211e8d user=u02 path=/api/orders status=200 ms=336
+2026-11-04T04:06:49Z INFO req=b2445132 user=u30 path=/api/search status=304 ms=537
+2026-11-04T04:07:11Z INFO req=8fba8a47 user=u25 path=/api/search status=200 ms=452
+2026-11-04T04:07:33Z INFO req=8043e84d user=u25 path=/api/login status=200 ms=407
+2026-11-04T04:07:48Z INFO req=058b612e user=u14 path=/api/profile status=200 ms=797
+2026-11-04T04:08:13Z INFO req=d368cf52 user=u15 path=/api/login status=304 ms=631
+2026-11-04T04:08:19Z INFO req=78247954 user=u06 path=/api/login status=200 ms=543
+2026-11-04T04:08:30Z INFO req=4874c0bb user=u35 path=/api/search status=304 ms=243
+2026-11-04T04:08:51Z INFO req=4ebbf87d user=u13 path=/api/profile status=404 ms=251
+2026-11-04T04:08:51Z WARN pool size low (1 free)
+2026-11-04T04:08:53Z ERROR req=c5607203 user=u35 path=/api/search status=503 ms=734
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 387, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:09:03Z INFO req=58623104 user=u31 path=/api/profile status=200 ms=222
+2026-11-04T04:09:09Z INFO req=cd4c5fd2 user=u14 path=/api/cart status=200 ms=677
+2026-11-04T04:09:21Z INFO req=4de3d941 user=u15 path=/api/cart status=201 ms=477
+2026-11-04T04:09:26Z INFO req=ee3414af user=u22 path=/api/search status=201 ms=271
+2026-11-04T04:09:32Z INFO req=c6bbf5b2 user=u19 path=/api/cart status=404 ms=85
+2026-11-04T04:09:51Z INFO req=f2be4232 user=u12 path=/api/cart status=200 ms=183
+2026-11-04T04:09:52Z ERROR req=6ef56c91 user=u35 path=/api/search status=503 ms=580
+2026-11-04T04:09:53Z INFO req=94ce5e78 user=u32 path=/api/orders status=304 ms=378
+2026-11-04T04:10:13Z INFO req=4c4d61c6 user=u23 path=/api/cart status=200 ms=898
+2026-11-04T04:10:23Z INFO req=ca656d22 user=u13 path=/api/search status=304 ms=106
+2026-11-04T04:10:46Z INFO req=9fc16d1d user=u10 path=/api/cart status=304 ms=611
+2026-11-04T04:10:46Z WARN pool size low (2 free)
+2026-11-04T04:10:47Z INFO req=f7d2b208 user=u35 path=/api/orders status=200 ms=675
+2026-11-04T04:10:53Z INFO req=5238b17f user=u26 path=/api/search status=200 ms=118
+2026-11-04T04:11:02Z INFO req=88188cd2 user=u16 path=/api/profile status=200 ms=151
+2026-11-04T04:11:12Z INFO req=c1764270 user=u05 path=/api/login status=200 ms=674
+2026-11-04T04:11:28Z INFO req=588e55c1 user=- path=/api/orders status=201 ms=785
+2026-11-04T04:11:49Z ERROR req=328b9750 user=u22 path=/api/search status=502 ms=813
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 246, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:11:50Z INFO req=f9beadde user=- path=/api/login status=200 ms=709
+2026-11-04T04:12:12Z INFO req=6188e246 user=u03 path=/api/login status=201 ms=342
+2026-11-04T04:12:28Z INFO req=b290c139 user=- path=/api/profile status=404 ms=311
+2026-11-04T04:12:35Z INFO req=65fc86d8 user=u10 path=/api/search status=201 ms=844
+2026-11-04T04:12:40Z INFO req=c577b527 user=- path=/api/login status=200 ms=39
+2026-11-04T04:12:50Z ERROR req=a39eee38 user=u22 path=/api/search status=503 ms=622
+2026-11-04T04:13:00Z INFO req=775022f0 user=- path=/api/orders status=200 ms=454
+2026-11-04T04:13:20Z INFO req=1667d1b0 user=u27 path=/api/login status=200 ms=843
+2026-11-04T04:13:32Z INFO req=ee846ef9 user=u37 path=/api/search status=201 ms=165
+2026-11-04T04:13:49Z INFO req=2be7a717 user=u20 path=/api/cart status=200 ms=428
+2026-11-04T04:14:02Z INFO req=7acd2f37 user=u25 path=/api/profile status=200 ms=446
+2026-11-04T04:14:12Z INFO req=c29cb542 user=- path=/api/login status=200 ms=380
+2026-11-04T04:14:21Z INFO req=84c6e0a2 user=u24 path=/api/login status=200 ms=75
+2026-11-04T04:14:32Z INFO req=48a6ff83 user=u38 path=/api/login status=404 ms=427
+2026-11-04T04:14:46Z INFO req=bcc050ee user=u23 path=/api/cart status=404 ms=803
+2026-11-04T04:14:55Z INFO req=1419c1b3 user=u09 path=/api/login status=200 ms=870
+2026-11-04T04:15:17Z INFO req=ade74bf2 user=u07 path=/api/orders status=200 ms=373
+2026-11-04T04:15:25Z INFO req=f61c5460 user=u39 path=/api/profile status=404 ms=49
+2026-11-04T04:15:33Z INFO req=4dd78b3e user=u15 path=/api/login status=200 ms=214
+2026-11-04T04:15:37Z INFO req=1923dc7b user=u35 path=/api/login status=200 ms=562
+2026-11-04T04:15:42Z INFO req=bfa2441a user=u23 path=/api/login status=200 ms=200
+2026-11-04T04:15:57Z ERROR req=ba469756 user=u16 path=/api/profile status=503 ms=874
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 116, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:16:13Z INFO req=59cf72a0 user=u16 path=/api/login status=200 ms=589
+2026-11-04T04:16:25Z INFO req=da4f5152 user=u12 path=/api/search status=201 ms=156
+2026-11-04T04:16:32Z INFO req=481c0029 user=u07 path=/api/login status=304 ms=891
+2026-11-04T04:16:39Z INFO req=a7239bb9 user=u15 path=/api/cart status=200 ms=232
+2026-11-04T04:16:45Z INFO req=e183da38 user=u29 path=/api/search status=404 ms=738
+2026-11-04T04:16:46Z INFO req=948e957b user=u33 path=/api/login status=200 ms=348
+2026-11-04T04:16:57Z INFO req=42fd416c user=u16 path=/api/profile status=200 ms=21
+2026-11-04T04:17:07Z INFO req=bd198860 user=u20 path=/api/search status=304 ms=227
+2026-11-04T04:17:19Z INFO req=78b7a8be user=u06 path=/api/profile status=201 ms=476
+2026-11-04T04:17:28Z INFO req=cb0e34ab user=u19 path=/api/search status=304 ms=129
+2026-11-04T04:17:45Z INFO req=3dd76aa3 user=u24 path=/api/login status=200 ms=551
+2026-11-04T04:18:03Z INFO req=ec2a8587 user=u23 path=/api/search status=404 ms=799
+2026-11-04T04:18:05Z ERROR req=6fa04e01 user=u28 path=/api/search status=503 ms=362
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 54, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:18:05Z WARN pool size low (1 free)
+2026-11-04T04:18:07Z INFO req=fc7b8045 user=u12 path=/api/orders status=200 ms=700
+2026-11-04T04:18:25Z INFO req=67aed414 user=u09 path=/api/profile status=200 ms=378
+2026-11-04T04:18:36Z ERROR req=0c84537b user=u11 path=/api/cart status=502 ms=437
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 13, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:18:41Z INFO req=24a74f96 user=u23 path=/api/profile status=200 ms=840
+2026-11-04T04:18:50Z INFO req=dfb11adf user=u28 path=/api/search status=200 ms=802
+2026-11-04T04:18:56Z INFO req=020fd785 user=u11 path=/api/cart status=200 ms=36
+2026-11-04T04:18:56Z INFO req=a283640a user=u05 path=/api/orders status=200 ms=201
+2026-11-04T04:19:11Z ERROR req=5bf30300 user=u24 path=/api/cart status=503 ms=661
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 244, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:19:33Z INFO req=a1174f3e user=u21 path=/api/login status=404 ms=539
+2026-11-04T04:19:49Z INFO req=3fb6b237 user=u34 path=/api/search status=201 ms=748
+2026-11-04T04:20:05Z INFO req=5dabf25d user=- path=/api/cart status=200 ms=684
+2026-11-04T04:20:16Z INFO req=dd60c116 user=u10 path=/api/login status=304 ms=745
+2026-11-04T04:20:36Z INFO req=89517ddf user=u06 path=/api/search status=200 ms=522
+2026-11-04T04:20:37Z INFO req=02122868 user=u01 path=/api/search status=200 ms=827
+2026-11-04T04:20:45Z INFO req=2563467f user=u15 path=/api/login status=201 ms=694
+2026-11-04T04:21:10Z INFO req=aa7c92b6 user=u23 path=/api/cart status=201 ms=230
+2026-11-04T04:21:34Z INFO req=3420733f user=u22 path=/api/login status=304 ms=766
+2026-11-04T04:21:39Z INFO req=928fd82b user=u22 path=/api/profile status=304 ms=744
+2026-11-04T04:21:54Z INFO req=fe6ead43 user=u06 path=/api/login status=200 ms=366
+2026-11-04T04:22:15Z INFO req=29d7d2a7 user=u02 path=/api/orders status=200 ms=95
+2026-11-04T04:22:17Z INFO req=b42ce020 user=- path=/api/login status=200 ms=540
+2026-11-04T04:22:25Z INFO req=16b8223a user=u12 path=/api/cart status=304 ms=124
+2026-11-04T04:22:30Z INFO req=3fa2bdd5 user=u31 path=/api/search status=201 ms=297
+2026-11-04T04:22:41Z INFO req=641de10f user=u03 path=/api/login status=200 ms=220
+2026-11-04T04:23:01Z INFO req=06f68ecb user=u14 path=/api/login status=304 ms=216
+2026-11-04T04:23:25Z INFO req=d470580f user=u09 path=/api/login status=200 ms=26
+2026-11-04T04:23:33Z INFO req=04bcbb87 user=u20 path=/api/login status=201 ms=496
+2026-11-04T04:23:35Z INFO req=fa3d240f user=u26 path=/api/login status=404 ms=102
+2026-11-04T04:23:50Z INFO req=0f55f3d4 user=u32 path=/api/orders status=200 ms=763
+2026-11-04T04:24:11Z INFO req=4d4732d6 user=u01 path=/api/search status=200 ms=858
+2026-11-04T04:24:15Z ERROR req=52890448 user=- path=/api/search status=500 ms=367
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 99, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:24:21Z INFO req=dc9d11c5 user=u05 path=/api/search status=200 ms=680
+2026-11-04T04:24:30Z INFO req=38be2460 user=u01 path=/api/profile status=200 ms=726
+2026-11-04T04:24:45Z INFO req=85d664bf user=u10 path=/api/orders status=304 ms=287
+2026-11-04T04:25:00Z INFO req=adcae82c user=u14 path=/api/search status=201 ms=469
+2026-11-04T04:25:25Z INFO req=2b094602 user=u09 path=/api/search status=200 ms=511
+2026-11-04T04:25:43Z INFO req=e2da9024 user=u29 path=/api/orders status=200 ms=384
+2026-11-04T04:26:02Z INFO req=695d7f5a user=u14 path=/api/login status=200 ms=41
+2026-11-04T04:26:21Z INFO req=39de95d9 user=u22 path=/api/profile status=200 ms=831
+2026-11-04T04:26:31Z INFO req=452f5044 user=u02 path=/api/profile status=201 ms=73
+2026-11-04T04:26:44Z INFO req=4e727ea0 user=u36 path=/api/login status=404 ms=106
+2026-11-04T04:26:50Z INFO req=b4d6972e user=u10 path=/api/orders status=200 ms=740
+2026-11-04T04:26:59Z INFO req=49631b23 user=u11 path=/api/cart status=404 ms=202
+2026-11-04T04:27:16Z INFO req=bc1eb409 user=u24 path=/api/orders status=200 ms=149
+2026-11-04T04:27:24Z INFO req=9759cb92 user=- path=/api/orders status=404 ms=836
+2026-11-04T04:27:25Z INFO req=867bb5e1 user=u01 path=/api/orders status=201 ms=722
+2026-11-04T04:27:35Z INFO req=ff07ba3a user=u30 path=/api/orders status=200 ms=167
+2026-11-04T04:27:50Z INFO req=8854116e user=u14 path=/api/search status=404 ms=212
+2026-11-04T04:28:02Z INFO req=851f313e user=u20 path=/api/login status=200 ms=900
+2026-11-04T04:28:25Z INFO req=6c4023e0 user=u31 path=/api/profile status=200 ms=391
+2026-11-04T04:28:49Z INFO req=6c34ada1 user=u09 path=/api/search status=200 ms=71
+2026-11-04T04:29:11Z INFO req=baa531b6 user=u31 path=/api/profile status=200 ms=71
+2026-11-04T04:29:26Z INFO req=b6a96aa4 user=u12 path=/api/login status=200 ms=96
+2026-11-04T04:29:28Z INFO req=d0defcc8 user=- path=/api/cart status=200 ms=742
+2026-11-04T04:29:48Z INFO req=6c227b73 user=u25 path=/api/profile status=201 ms=134
+2026-11-04T04:29:56Z INFO req=ddedd8ce user=u18 path=/api/login status=201 ms=584
+2026-11-04T04:30:21Z INFO req=df46342c user=u39 path=/api/search status=404 ms=654
+2026-11-04T04:30:24Z INFO req=6cb7f181 user=- path=/api/search status=200 ms=30
+2026-11-04T04:30:29Z INFO req=ecb42f92 user=u21 path=/api/search status=200 ms=812
+2026-11-04T04:30:38Z INFO req=960e64ba user=u24 path=/api/login status=404 ms=844
+2026-11-04T04:30:50Z INFO req=871d2ef3 user=u19 path=/api/orders status=304 ms=525
+2026-11-04T04:31:04Z INFO req=3ae82595 user=u21 path=/api/search status=201 ms=703
+2026-11-04T04:31:11Z INFO req=9148cacf user=u06 path=/api/search status=404 ms=99
+2026-11-04T04:31:29Z INFO req=ad43fbed user=u27 path=/api/profile status=200 ms=774
+2026-11-04T04:31:42Z INFO req=beb65233 user=u08 path=/api/profile status=200 ms=331
+2026-11-04T04:32:03Z INFO req=e5c2e5a9 user=u31 path=/api/orders status=404 ms=624
+2026-11-04T04:32:18Z INFO req=1d7c53de user=- path=/api/login status=404 ms=222
+2026-11-04T04:32:29Z INFO req=a76d9b4d user=u29 path=/api/cart status=404 ms=164
+2026-11-04T04:32:44Z INFO req=48f39b80 user=u29 path=/api/login status=304 ms=455
+2026-11-04T04:33:03Z INFO req=dc207f8b user=u32 path=/api/login status=201 ms=343
+2026-11-04T04:33:05Z INFO req=eb67b456 user=- path=/api/search status=200 ms=692
+2026-11-04T04:33:23Z INFO req=11549275 user=u29 path=/api/orders status=200 ms=617
+2026-11-04T04:33:47Z ERROR req=f9430e80 user=u37 path=/api/orders status=500 ms=867
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 312, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:34:04Z INFO req=cfe1687a user=u20 path=/api/search status=200 ms=169
+2026-11-04T04:34:06Z INFO req=e19dba6b user=u07 path=/api/login status=404 ms=439
+2026-11-04T04:34:07Z INFO req=1fa70c18 user=u37 path=/api/profile status=200 ms=404
+2026-11-04T04:34:09Z INFO req=eec3180b user=- path=/api/orders status=200 ms=188
+2026-11-04T04:34:18Z INFO req=3cc6c5a6 user=u14 path=/api/login status=201 ms=160
+2026-11-04T04:34:42Z INFO req=972139e5 user=u04 path=/api/profile status=304 ms=684
+2026-11-04T04:34:55Z INFO req=0b0f0838 user=u15 path=/api/orders status=201 ms=143
+2026-11-04T04:35:06Z INFO req=71aebe58 user=u09 path=/api/search status=200 ms=55
+2026-11-04T04:35:06Z WARN pool size low (1 free)
+2026-11-04T04:35:26Z INFO req=40af29e0 user=- path=/api/search status=304 ms=752
+2026-11-04T04:35:29Z INFO req=6d74920b user=u24 path=/api/search status=200 ms=835
+2026-11-04T04:35:45Z INFO req=8452c179 user=u34 path=/api/search status=200 ms=279
+2026-11-04T04:36:06Z INFO req=16a68b17 user=u05 path=/api/profile status=200 ms=607
+2026-11-04T04:36:27Z INFO req=535eae3b user=- path=/api/cart status=200 ms=357
+2026-11-04T04:36:42Z INFO req=65ac415f user=u04 path=/api/orders status=304 ms=108
+2026-11-04T04:37:02Z INFO req=7134c434 user=u01 path=/api/cart status=304 ms=856
+2026-11-04T04:37:05Z INFO req=f387f74b user=u39 path=/api/profile status=200 ms=23
+2026-11-04T04:37:14Z INFO req=fe03506f user=u08 path=/api/search status=200 ms=522
+2026-11-04T04:37:27Z INFO req=1aa72cf0 user=u10 path=/api/cart status=200 ms=408
+2026-11-04T04:37:51Z INFO req=f241f302 user=u10 path=/api/profile status=404 ms=43
+2026-11-04T04:37:59Z INFO req=17f39fcd user=u32 path=/api/orders status=304 ms=503
+2026-11-04T04:38:11Z INFO req=c39993d7 user=u26 path=/api/login status=200 ms=730
+2026-11-04T04:38:16Z INFO req=968bbfdf user=u40 path=/api/profile status=201 ms=173
+2026-11-04T04:38:38Z INFO req=aea6d5b7 user=u33 path=/api/login status=201 ms=500
+2026-11-04T04:38:54Z INFO req=d15c8542 user=u11 path=/api/cart status=404 ms=823
+2026-11-04T04:39:14Z INFO req=37c34b6d user=u25 path=/api/login status=404 ms=205
+2026-11-04T04:39:20Z INFO req=93508ba9 user=- path=/api/search status=200 ms=690
+2026-11-04T04:39:25Z INFO req=de81fdf0 user=u31 path=/api/profile status=200 ms=702
+2026-11-04T04:39:30Z INFO req=5b437428 user=- path=/api/cart status=304 ms=775
+2026-11-04T04:39:51Z INFO req=9e2bfae4 user=u29 path=/api/orders status=201 ms=246
+2026-11-04T04:39:57Z INFO req=add5639b user=u34 path=/api/login status=200 ms=833
+2026-11-04T04:40:07Z INFO req=9727fe35 user=u12 path=/api/login status=200 ms=225
+2026-11-04T04:40:22Z INFO req=05310e82 user=u09 path=/api/orders status=201 ms=810
+2026-11-04T04:40:30Z INFO req=f0bd5c13 user=u01 path=/api/login status=404 ms=834
+2026-11-04T04:40:50Z INFO req=7d254f75 user=u26 path=/api/login status=304 ms=778
+2026-11-04T04:40:50Z WARN pool size low (2 free)
+2026-11-04T04:40:59Z INFO req=84eb45f0 user=u11 path=/api/search status=200 ms=12
+2026-11-04T04:41:09Z INFO req=ff238c62 user=u20 path=/api/orders status=304 ms=860
+2026-11-04T04:41:17Z INFO req=eb3d4203 user=u40 path=/api/search status=200 ms=815
+2026-11-04T04:41:17Z WARN pool size low (1 free)
+2026-11-04T04:41:26Z INFO req=bfe3190d user=u34 path=/api/orders status=200 ms=856
+2026-11-04T04:41:33Z ERROR req=e3085831 user=u28 path=/api/profile status=503 ms=203
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 324, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:41:49Z INFO req=b8e4c5c0 user=u31 path=/api/login status=200 ms=609
+2026-11-04T04:41:58Z INFO req=06c8e6d1 user=u05 path=/api/orders status=200 ms=296
+2026-11-04T04:42:15Z INFO req=f87bf5a9 user=u03 path=/api/orders status=200 ms=79
+2026-11-04T04:42:20Z INFO req=dcf79554 user=u27 path=/api/orders status=304 ms=431
+2026-11-04T04:42:37Z INFO req=03d73c2b user=- path=/api/orders status=200 ms=713
+2026-11-04T04:42:48Z ERROR req=61eae478 user=u28 path=/api/profile status=503 ms=116
+2026-11-04T04:42:54Z INFO req=edf3ff96 user=u38 path=/api/orders status=304 ms=802
+2026-11-04T04:43:03Z INFO req=c2f47558 user=u04 path=/api/cart status=200 ms=869
+2026-11-04T04:43:18Z INFO req=3295fa57 user=- path=/api/search status=201 ms=494
+2026-11-04T04:43:38Z INFO req=2c7791eb user=u33 path=/api/cart status=200 ms=247
+2026-11-04T04:43:52Z INFO req=1ee760cd user=- path=/api/profile status=200 ms=488
+2026-11-04T04:43:53Z INFO req=3709ff8d user=u06 path=/api/login status=404 ms=185
+2026-11-04T04:43:56Z INFO req=198207bb user=u07 path=/api/profile status=200 ms=731
+2026-11-04T04:44:00Z INFO req=82825190 user=- path=/api/orders status=304 ms=669
+2026-11-04T04:44:23Z INFO req=62883ad3 user=u19 path=/api/login status=200 ms=591
+2026-11-04T04:44:32Z INFO req=c0351c52 user=u26 path=/api/search status=200 ms=456
+2026-11-04T04:44:56Z INFO req=23f96730 user=u15 path=/api/search status=404 ms=836
+2026-11-04T04:45:14Z INFO req=3416b340 user=u24 path=/api/search status=200 ms=898
+2026-11-04T04:45:32Z INFO req=f7ffc332 user=u40 path=/api/orders status=200 ms=804
+2026-11-04T04:45:50Z INFO req=299b9cfd user=u36 path=/api/search status=200 ms=172
+2026-11-04T04:45:55Z INFO req=eed3afae user=u09 path=/api/orders status=201 ms=409
+2026-11-04T04:46:10Z INFO req=4272216a user=u34 path=/api/profile status=200 ms=640
+2026-11-04T04:46:20Z INFO req=8d464e0a user=u23 path=/api/orders status=404 ms=134
+2026-11-04T04:46:42Z INFO req=287193b1 user=u08 path=/api/profile status=200 ms=637
+2026-11-04T04:46:45Z INFO req=cb6b3d62 user=u18 path=/api/orders status=200 ms=621
+2026-11-04T04:47:09Z INFO req=16ad36ae user=u28 path=/api/search status=200 ms=411
+2026-11-04T04:47:21Z INFO req=8f8e95c8 user=u17 path=/api/login status=304 ms=886
+2026-11-04T04:47:37Z INFO req=454b1ec7 user=u11 path=/api/search status=200 ms=614
+2026-11-04T04:47:44Z INFO req=d86e5e5b user=u37 path=/api/cart status=304 ms=702
+2026-11-04T04:47:52Z INFO req=ed121979 user=u31 path=/api/login status=200 ms=221
+2026-11-04T04:48:14Z INFO req=9990f5e9 user=u36 path=/api/cart status=404 ms=854
+2026-11-04T04:48:29Z INFO req=9b570468 user=u36 path=/api/cart status=304 ms=97
+2026-11-04T04:48:48Z INFO req=694c935f user=u16 path=/api/cart status=200 ms=69
+2026-11-04T04:49:01Z INFO req=e117b3f0 user=u32 path=/api/orders status=200 ms=138
+2026-11-04T04:49:20Z INFO req=b5caa9c9 user=u29 path=/api/search status=201 ms=899
+2026-11-04T04:49:22Z INFO req=dd1d5239 user=u36 path=/api/orders status=200 ms=640
+2026-11-04T04:49:43Z INFO req=203b751a user=- path=/api/search status=200 ms=362
+2026-11-04T04:50:02Z INFO req=293e3a33 user=u19 path=/api/orders status=200 ms=342
+2026-11-04T04:50:07Z INFO req=dd82e42c user=u16 path=/api/profile status=201 ms=826
+2026-11-04T04:50:19Z INFO req=6b6a9779 user=u07 path=/api/search status=201 ms=818
+2026-11-04T04:50:36Z INFO req=1c425f54 user=u33 path=/api/cart status=200 ms=656
+2026-11-04T04:50:55Z INFO req=a1f06937 user=u08 path=/api/profile status=304 ms=755
+2026-11-04T04:51:17Z INFO req=f91e20a7 user=- path=/api/cart status=304 ms=551
+2026-11-04T04:51:31Z ERROR req=8c1965cd user=u21 path=/api/search status=500 ms=113
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 293, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:51:33Z INFO req=e75cf9a2 user=u05 path=/api/search status=404 ms=454
+2026-11-04T04:51:33Z WARN pool size low (2 free)
+2026-11-04T04:51:58Z INFO req=ba6ac63d user=u09 path=/api/login status=304 ms=534
+2026-11-04T04:52:09Z INFO req=18002a88 user=u36 path=/api/orders status=200 ms=21
+2026-11-04T04:52:20Z INFO req=6f1cffc4 user=u20 path=/api/orders status=200 ms=866
+2026-11-04T04:52:34Z INFO req=17c18d26 user=u26 path=/api/login status=200 ms=773
+2026-11-04T04:52:48Z INFO req=b33e8547 user=u27 path=/api/orders status=200 ms=285
+2026-11-04T04:52:56Z INFO req=4f03b800 user=u27 path=/api/profile status=404 ms=606
+2026-11-04T04:53:10Z INFO req=7f161ec3 user=u38 path=/api/profile status=200 ms=779
+2026-11-04T04:53:18Z INFO req=fe68e798 user=u13 path=/api/orders status=200 ms=271
+2026-11-04T04:53:32Z INFO req=af038004 user=u28 path=/api/profile status=404 ms=529
+2026-11-04T04:53:44Z INFO req=86cdd9e5 user=u23 path=/api/login status=200 ms=498
+2026-11-04T04:54:00Z INFO req=f90bfaf4 user=u30 path=/api/search status=304 ms=330
+2026-11-04T04:54:01Z ERROR req=1370a28b user=u29 path=/api/orders status=500 ms=98
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 273, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:54:15Z INFO req=017a6578 user=- path=/api/profile status=200 ms=466
+2026-11-04T04:54:30Z INFO req=81cac301 user=u19 path=/api/login status=200 ms=636
+2026-11-04T04:54:33Z INFO req=7e08f6ef user=u08 path=/api/login status=404 ms=894
+2026-11-04T04:54:51Z INFO req=0c153416 user=u05 path=/api/cart status=304 ms=456
+2026-11-04T04:55:00Z INFO req=8e8b206c user=u29 path=/api/orders status=200 ms=795
+2026-11-04T04:55:11Z INFO req=2d027fdc user=u27 path=/api/profile status=304 ms=533
+2026-11-04T04:55:31Z INFO req=4422eb2c user=u08 path=/api/cart status=201 ms=822
+2026-11-04T04:55:31Z WARN pool size low (1 free)
+2026-11-04T04:55:52Z INFO req=4fa9c0a7 user=u26 path=/api/profile status=200 ms=381
+2026-11-04T04:55:59Z INFO req=57d97fe3 user=u28 path=/api/cart status=404 ms=122
+2026-11-04T04:56:08Z INFO req=ef1b20ea user=u37 path=/api/cart status=201 ms=135
+2026-11-04T04:56:26Z INFO req=7dcb3c3a user=u33 path=/api/search status=200 ms=474
+2026-11-04T04:56:36Z INFO req=5273e81f user=u22 path=/api/orders status=200 ms=606
+2026-11-04T04:57:01Z ERROR req=8f03ca26 user=u15 path=/api/cart status=500 ms=237
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 363, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T04:57:15Z INFO req=a5bebdc4 user=u04 path=/api/profile status=201 ms=634
+2026-11-04T04:57:36Z INFO req=0cd796e8 user=u31 path=/api/profile status=200 ms=759
+2026-11-04T04:57:57Z INFO req=6555be4d user=u20 path=/api/search status=200 ms=549
+2026-11-04T04:58:16Z INFO req=1b5eb50f user=u15 path=/api/cart status=200 ms=458
+2026-11-04T04:58:19Z INFO req=8fca7e3c user=u30 path=/api/orders status=304 ms=451
+2026-11-04T04:58:38Z INFO req=e7f7884b user=u05 path=/api/orders status=304 ms=309
+2026-11-04T04:58:57Z INFO req=640df7b4 user=- path=/api/cart status=200 ms=872
+2026-11-04T04:59:03Z INFO req=e7090a42 user=u35 path=/api/profile status=200 ms=774
+2026-11-04T04:59:12Z INFO req=886a009b user=u37 path=/api/profile status=200 ms=830
+2026-11-04T04:59:12Z WARN pool size low (1 free)
+2026-11-04T04:59:34Z INFO req=ea29d776 user=u06 path=/api/cart status=200 ms=737
+2026-11-04T04:59:56Z INFO req=d8701f44 user=u27 path=/api/search status=200 ms=115
+2026-11-04T04:59:57Z INFO req=4460e67b user=- path=/api/orders status=404 ms=288
+2026-11-04T05:00:17Z INFO req=be3e47a7 user=- path=/api/orders status=200 ms=865
+2026-11-04T05:00:19Z INFO req=e2989747 user=u22 path=/api/search status=200 ms=230
+2026-11-04T05:00:27Z INFO req=fc6e1677 user=u13 path=/api/cart status=200 ms=840
+2026-11-04T05:00:28Z INFO req=d9723dde user=u19 path=/api/login status=200 ms=760
+2026-11-04T05:00:52Z INFO req=9f52fadb user=u12 path=/api/cart status=200 ms=611
+2026-11-04T05:01:02Z INFO req=07ce5a37 user=u18 path=/api/login status=200 ms=378
+2026-11-04T05:01:24Z INFO req=90b7c0f3 user=- path=/api/login status=404 ms=475
+2026-11-04T05:01:27Z INFO req=8dee8c70 user=u29 path=/api/profile status=200 ms=353
+2026-11-04T05:01:39Z INFO req=6ba1080f user=u10 path=/api/login status=404 ms=601
+2026-11-04T05:01:54Z INFO req=84f2f864 user=u22 path=/api/profile status=200 ms=353
+2026-11-04T05:02:18Z INFO req=29b172bb user=u36 path=/api/search status=304 ms=127
+2026-11-04T05:02:35Z INFO req=0a0875d1 user=u28 path=/api/search status=201 ms=283
+2026-11-04T05:02:54Z INFO req=f55182f3 user=u21 path=/api/profile status=404 ms=841
+2026-11-04T05:03:03Z INFO req=844ff829 user=u24 path=/api/search status=200 ms=759
+2026-11-04T05:03:04Z INFO req=956f7e03 user=u38 path=/api/profile status=404 ms=255
+2026-11-04T05:03:23Z INFO req=b818cbc5 user=u03 path=/api/search status=200 ms=157
+2026-11-04T05:03:45Z INFO req=e01769d2 user=- path=/api/profile status=200 ms=721
+2026-11-04T05:04:05Z INFO req=136eb25b user=u22 path=/api/search status=304 ms=668
+2026-11-04T05:04:07Z INFO req=35169be5 user=u26 path=/api/orders status=200 ms=790
+2026-11-04T05:04:07Z WARN pool size low (3 free)
+2026-11-04T05:04:20Z INFO req=a42fe1f5 user=u40 path=/api/login status=201 ms=846
+2026-11-04T05:04:28Z INFO req=0e3f192c user=- path=/api/orders status=200 ms=537
+2026-11-04T05:04:33Z INFO req=58252853 user=u08 path=/api/search status=200 ms=260
+2026-11-04T05:04:47Z INFO req=c47a62c0 user=- path=/api/search status=404 ms=259
+2026-11-04T05:04:56Z INFO req=ca34d903 user=u32 path=/api/search status=201 ms=865
+2026-11-04T05:05:11Z INFO req=88a9ae80 user=u22 path=/api/search status=304 ms=382
+2026-11-04T05:05:28Z INFO req=c09ac8a7 user=u04 path=/api/profile status=200 ms=506
+2026-11-04T05:05:52Z INFO req=cf19b388 user=u01 path=/api/profile status=201 ms=165
+2026-11-04T05:06:07Z INFO req=ad022915 user=- path=/api/profile status=200 ms=384
+2026-11-04T05:06:29Z INFO req=7a2c82ca user=u33 path=/api/orders status=200 ms=810
+2026-11-04T05:06:47Z INFO req=e18d50f1 user=u19 path=/api/profile status=304 ms=378
+2026-11-04T05:06:56Z INFO req=2e2eef5d user=u16 path=/api/login status=200 ms=637
+2026-11-04T05:07:05Z INFO req=dc0066ff user=u37 path=/api/cart status=201 ms=740
+2026-11-04T05:07:27Z INFO req=11864d56 user=u22 path=/api/login status=201 ms=10
+2026-11-04T05:07:41Z INFO req=0c648c2e user=u17 path=/api/orders status=404 ms=392
+2026-11-04T05:08:03Z ERROR req=6b661f2a user=u02 path=/api/search status=502 ms=859
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 376, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:08:14Z INFO req=b62360cf user=u04 path=/api/login status=200 ms=127
+2026-11-04T05:08:16Z INFO req=cacc0b8a user=u20 path=/api/profile status=200 ms=448
+2026-11-04T05:08:27Z INFO req=171a740d user=u34 path=/api/login status=304 ms=237
+2026-11-04T05:08:48Z INFO req=45e63cb7 user=u15 path=/api/search status=200 ms=523
+2026-11-04T05:09:05Z INFO req=e94799c5 user=u22 path=/api/cart status=304 ms=725
+2026-11-04T05:09:27Z INFO req=99e525c8 user=u16 path=/api/search status=304 ms=797
+2026-11-04T05:09:29Z INFO req=6fc37fb6 user=u40 path=/api/search status=200 ms=695
+2026-11-04T05:09:33Z INFO req=91daddee user=u18 path=/api/login status=200 ms=825
+2026-11-04T05:09:54Z INFO req=d39e7ba0 user=u01 path=/api/cart status=200 ms=103
+2026-11-04T05:09:56Z INFO req=0f9e59ad user=u01 path=/api/search status=200 ms=126
+2026-11-04T05:10:09Z INFO req=3a755b83 user=u24 path=/api/search status=201 ms=679
+2026-11-04T05:10:09Z WARN pool size low (1 free)
+2026-11-04T05:10:30Z INFO req=aa257268 user=- path=/api/orders status=304 ms=168
+2026-11-04T05:10:35Z ERROR req=ea56ecd1 user=u25 path=/api/login status=502 ms=329
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 256, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:10:41Z INFO req=ba8400d4 user=- path=/api/login status=304 ms=595
+2026-11-04T05:11:06Z ERROR req=eeeaa83c user=u35 path=/api/login status=502 ms=52
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 181, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:11:10Z INFO req=1540648f user=u22 path=/api/profile status=304 ms=828
+2026-11-04T05:11:31Z INFO req=fd262d53 user=u21 path=/api/profile status=304 ms=509
+2026-11-04T05:11:33Z INFO req=b53d4696 user=u20 path=/api/orders status=200 ms=143
+2026-11-04T05:11:35Z INFO req=b6b7effd user=u31 path=/api/profile status=200 ms=653
+2026-11-04T05:11:35Z WARN pool size low (3 free)
+2026-11-04T05:11:36Z INFO req=6f85c3ea user=u25 path=/api/login status=200 ms=421
+2026-11-04T05:11:50Z INFO req=069f1f8e user=u04 path=/api/orders status=201 ms=386
+2026-11-04T05:12:00Z INFO req=30258727 user=u15 path=/api/profile status=200 ms=84
+2026-11-04T05:12:07Z INFO req=8dfc90fe user=u35 path=/api/login status=200 ms=797
+2026-11-04T05:12:13Z INFO req=0f4fbedf user=u14 path=/api/search status=404 ms=644
+2026-11-04T05:12:21Z INFO req=8c005eec user=u14 path=/api/login status=404 ms=333
+2026-11-04T05:12:28Z INFO req=57cdc9f3 user=u31 path=/api/search status=404 ms=768
+2026-11-04T05:12:35Z INFO req=e8669e09 user=u36 path=/api/search status=404 ms=340
+2026-11-04T05:12:35Z WARN pool size low (2 free)
+2026-11-04T05:12:49Z INFO req=311bd86d user=u38 path=/api/search status=200 ms=793
+2026-11-04T05:12:55Z INFO req=bd502199 user=u07 path=/api/orders status=201 ms=621
+2026-11-04T05:13:04Z INFO req=d0643459 user=u36 path=/api/profile status=200 ms=572
+2026-11-04T05:13:09Z INFO req=ce306055 user=u05 path=/api/search status=404 ms=702
+2026-11-04T05:13:26Z INFO req=9a6f0564 user=u26 path=/api/orders status=200 ms=772
+2026-11-04T05:13:50Z INFO req=1a91f3b3 user=u18 path=/api/profile status=304 ms=880
+2026-11-04T05:14:01Z INFO req=ab5a958f user=u08 path=/api/search status=304 ms=841
+2026-11-04T05:14:23Z INFO req=1c9372ee user=- path=/api/cart status=404 ms=244
+2026-11-04T05:14:47Z INFO req=54ed8d2f user=u35 path=/api/login status=200 ms=504
+2026-11-04T05:15:03Z INFO req=4828cd6a user=u30 path=/api/cart status=200 ms=82
+2026-11-04T05:15:08Z INFO req=8cebf25a user=u01 path=/api/cart status=201 ms=832
+2026-11-04T05:15:19Z INFO req=56362e3d user=u13 path=/api/search status=200 ms=49
+2026-11-04T05:15:39Z INFO req=50a0a50e user=u34 path=/api/login status=304 ms=667
+2026-11-04T05:15:40Z INFO req=8993a55d user=u22 path=/api/orders status=304 ms=511
+2026-11-04T05:15:40Z WARN pool size low (3 free)
+2026-11-04T05:15:54Z INFO req=9b42b879 user=u35 path=/api/cart status=200 ms=296
+2026-11-04T05:16:10Z INFO req=3abe290d user=u08 path=/api/orders status=200 ms=752
+2026-11-04T05:16:22Z INFO req=19051c38 user=- path=/api/profile status=201 ms=23
+2026-11-04T05:16:25Z INFO req=c0415953 user=u07 path=/api/login status=201 ms=767
+2026-11-04T05:16:42Z INFO req=d355839f user=u16 path=/api/orders status=201 ms=839
+2026-11-04T05:17:05Z INFO req=417641d0 user=u38 path=/api/login status=404 ms=700
+2026-11-04T05:17:27Z INFO req=6ae17465 user=u23 path=/api/orders status=200 ms=309
+2026-11-04T05:17:42Z INFO req=dfd7a66b user=u17 path=/api/orders status=201 ms=459
+2026-11-04T05:17:52Z INFO req=654c0ea9 user=u34 path=/api/search status=201 ms=535
+2026-11-04T05:18:15Z INFO req=575a51e2 user=u19 path=/api/cart status=200 ms=749
+2026-11-04T05:18:27Z INFO req=3f71589b user=u27 path=/api/cart status=200 ms=232
+2026-11-04T05:18:28Z ERROR req=0739cbdb user=u35 path=/api/login status=502 ms=49
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 321, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:18:35Z INFO req=9d05a2aa user=u33 path=/api/cart status=200 ms=668
+2026-11-04T05:18:41Z INFO req=cf62a0f6 user=u06 path=/api/cart status=404 ms=126
+2026-11-04T05:18:42Z INFO req=8cc2b897 user=u08 path=/api/search status=200 ms=197
+2026-11-04T05:18:50Z INFO req=00da13ed user=u01 path=/api/profile status=200 ms=894
+2026-11-04T05:19:08Z INFO req=23f9bfe6 user=- path=/api/cart status=200 ms=900
+2026-11-04T05:19:29Z INFO req=648d4d81 user=u35 path=/api/profile status=200 ms=64
+2026-11-04T05:19:30Z INFO req=2ca7a2dd user=u13 path=/api/orders status=201 ms=624
+2026-11-04T05:19:34Z INFO req=321aa961 user=u16 path=/api/login status=201 ms=138
+2026-11-04T05:19:38Z INFO req=e38bf81e user=u27 path=/api/profile status=200 ms=814
+2026-11-04T05:19:59Z INFO req=731d2c61 user=u22 path=/api/profile status=304 ms=290
+2026-11-04T05:20:20Z ERROR req=a3e4785d user=u07 path=/api/cart status=500 ms=516
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 334, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:20:41Z INFO req=1e3eb516 user=u27 path=/api/profile status=201 ms=457
+2026-11-04T05:20:56Z INFO req=4760b07f user=u16 path=/api/search status=200 ms=421
+2026-11-04T05:21:08Z ERROR req=cc4888e9 user=u23 path=/api/search status=500 ms=91
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 350, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:21:21Z INFO req=7958b673 user=u32 path=/api/cart status=200 ms=867
+2026-11-04T05:21:45Z INFO req=5ba88b67 user=u08 path=/api/search status=304 ms=467
+2026-11-04T05:21:50Z INFO req=985e9efc user=u18 path=/api/profile status=200 ms=493
+2026-11-04T05:22:01Z INFO req=e538e2d1 user=u05 path=/api/search status=304 ms=629
+2026-11-04T05:22:09Z INFO req=26a908ff user=u23 path=/api/search status=200 ms=774
+2026-11-04T05:22:22Z INFO req=6211b6f2 user=- path=/api/profile status=304 ms=482
+2026-11-04T05:22:34Z INFO req=0e2ccbfa user=u06 path=/api/login status=201 ms=613
+2026-11-04T05:22:48Z INFO req=b78495ce user=u14 path=/api/orders status=201 ms=157
+2026-11-04T05:22:59Z INFO req=321fcd87 user=- path=/api/cart status=404 ms=900
+2026-11-04T05:23:21Z INFO req=abac5fd3 user=u20 path=/api/orders status=404 ms=58
+2026-11-04T05:23:25Z INFO req=a374b9ff user=u22 path=/api/search status=304 ms=853
+2026-11-04T05:23:26Z INFO req=cd83de30 user=u30 path=/api/profile status=200 ms=281
+2026-11-04T05:23:45Z INFO req=1861c06f user=u31 path=/api/profile status=200 ms=894
+2026-11-04T05:24:04Z INFO req=cf88801b user=u04 path=/api/orders status=304 ms=347
+2026-11-04T05:24:27Z INFO req=e7a9d042 user=u01 path=/api/search status=200 ms=449
+2026-11-04T05:24:49Z INFO req=5dc8de72 user=u28 path=/api/search status=304 ms=503
+2026-11-04T05:25:12Z ERROR req=09ea23ee user=u06 path=/api/profile status=503 ms=299
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 278, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:25:14Z INFO req=30a80d7c user=u14 path=/api/login status=200 ms=635
+2026-11-04T05:25:17Z ERROR req=d510dfd9 user=u06 path=/api/profile status=503 ms=16
+2026-11-04T05:25:25Z ERROR req=7a18e475 user=u17 path=/api/login status=500 ms=611
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 48, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:25:37Z INFO req=d0ba2ad1 user=u28 path=/api/profile status=304 ms=502
+2026-11-04T05:25:44Z INFO req=0395d7d7 user=- path=/api/cart status=200 ms=686
+2026-11-04T05:26:01Z INFO req=66b1839b user=- path=/api/search status=201 ms=457
+2026-11-04T05:26:26Z INFO req=98ada815 user=u34 path=/api/cart status=201 ms=730
+2026-11-04T05:26:45Z INFO req=2bdfe1ab user=u03 path=/api/orders status=200 ms=472
+2026-11-04T05:26:59Z INFO req=a4d4f29a user=- path=/api/search status=200 ms=268
+2026-11-04T05:27:01Z ERROR req=f0d5aafe user=u33 path=/api/profile status=503 ms=620
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 161, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:27:26Z INFO req=0285e3e2 user=u09 path=/api/profile status=200 ms=345
+2026-11-04T05:27:29Z INFO req=20de99d4 user=u35 path=/api/cart status=404 ms=822
+2026-11-04T05:27:42Z INFO req=ddd0b94e user=u07 path=/api/search status=200 ms=412
+2026-11-04T05:27:45Z INFO req=e008c8a2 user=u03 path=/api/login status=201 ms=403
+2026-11-04T05:27:55Z INFO req=989535da user=u07 path=/api/login status=404 ms=886
+2026-11-04T05:28:00Z INFO req=af515702 user=u33 path=/api/profile status=200 ms=118
+2026-11-04T05:28:07Z INFO req=002ac5c0 user=u14 path=/api/orders status=200 ms=499
+2026-11-04T05:28:16Z INFO req=76c86af5 user=u17 path=/api/search status=200 ms=767
+2026-11-04T05:28:19Z INFO req=603c44d3 user=u01 path=/api/search status=201 ms=792
+2026-11-04T05:28:39Z INFO req=04ccfdf0 user=- path=/api/search status=200 ms=575
+2026-11-04T05:28:42Z INFO req=c3f53648 user=u05 path=/api/profile status=304 ms=53
+2026-11-04T05:28:54Z INFO req=eddfaa3a user=u18 path=/api/login status=200 ms=857
+2026-11-04T05:29:10Z INFO req=a2675571 user=u23 path=/api/profile status=200 ms=880
+2026-11-04T05:29:25Z INFO req=c2007b38 user=u30 path=/api/cart status=200 ms=221
+2026-11-04T05:29:33Z INFO req=23789ee6 user=u37 path=/api/profile status=200 ms=225
+2026-11-04T05:29:52Z INFO req=85296378 user=u04 path=/api/orders status=200 ms=897
+2026-11-04T05:30:09Z INFO req=5e19dc33 user=u16 path=/api/orders status=201 ms=592
+2026-11-04T05:30:16Z INFO req=e28ea093 user=u02 path=/api/orders status=404 ms=153
+2026-11-04T05:30:30Z INFO req=f1df6d79 user=u36 path=/api/orders status=404 ms=67
+2026-11-04T05:30:52Z INFO req=1535f5f8 user=u38 path=/api/cart status=200 ms=810
+2026-11-04T05:31:08Z INFO req=a57702ad user=u06 path=/api/orders status=200 ms=676
+2026-11-04T05:31:12Z INFO req=41c9ae57 user=u04 path=/api/profile status=200 ms=157
+2026-11-04T05:31:31Z INFO req=ee93a678 user=u24 path=/api/profile status=200 ms=7
+2026-11-04T05:31:34Z INFO req=c09d2be5 user=u25 path=/api/search status=200 ms=83
+2026-11-04T05:31:38Z INFO req=6b1f8f6e user=- path=/api/profile status=404 ms=528
+2026-11-04T05:31:41Z INFO req=3ffbc4c4 user=u35 path=/api/search status=200 ms=608
+2026-11-04T05:31:50Z INFO req=3bef4974 user=- path=/api/login status=200 ms=535
+2026-11-04T05:31:51Z INFO req=78c29191 user=- path=/api/search status=404 ms=896
+2026-11-04T05:32:15Z INFO req=d903d035 user=u37 path=/api/orders status=304 ms=686
+2026-11-04T05:32:24Z INFO req=347480b3 user=u30 path=/api/search status=200 ms=624
+2026-11-04T05:32:46Z INFO req=b9920f25 user=u26 path=/api/profile status=201 ms=340
+2026-11-04T05:33:01Z INFO req=955df157 user=u38 path=/api/orders status=304 ms=168
+2026-11-04T05:33:24Z INFO req=9ec68df4 user=u30 path=/api/profile status=200 ms=411
+2026-11-04T05:33:36Z INFO req=e55d6469 user=u40 path=/api/login status=304 ms=239
+2026-11-04T05:33:56Z INFO req=217ce936 user=u33 path=/api/orders status=200 ms=503
+2026-11-04T05:34:14Z INFO req=9a0f5062 user=- path=/api/search status=404 ms=616
+2026-11-04T05:34:34Z INFO req=03e42a14 user=u21 path=/api/login status=200 ms=474
+2026-11-04T05:34:48Z INFO req=fd250b17 user=u13 path=/api/profile status=200 ms=667
+2026-11-04T05:35:00Z INFO req=564c1688 user=u15 path=/api/orders status=404 ms=565
+2026-11-04T05:35:09Z INFO req=5c24ad6e user=u04 path=/api/search status=200 ms=674
+2026-11-04T05:35:34Z INFO req=59056fd8 user=u25 path=/api/search status=200 ms=387
+2026-11-04T05:35:56Z INFO req=0b7fd533 user=u28 path=/api/profile status=201 ms=684
+2026-11-04T05:36:04Z INFO req=99415ad9 user=u20 path=/api/search status=304 ms=301
+2026-11-04T05:36:15Z INFO req=f6e72fde user=u37 path=/api/search status=304 ms=286
+2026-11-04T05:36:37Z INFO req=7d2eaab3 user=u04 path=/api/login status=304 ms=702
+2026-11-04T05:36:46Z INFO req=fbd80059 user=- path=/api/search status=404 ms=576
+2026-11-04T05:37:06Z ERROR req=5639e5b2 user=u14 path=/api/orders status=500 ms=153
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 142, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:37:28Z INFO req=b9a3dd99 user=u10 path=/api/profile status=404 ms=221
+2026-11-04T05:37:42Z INFO req=96f12cc1 user=u01 path=/api/orders status=304 ms=461
+2026-11-04T05:38:02Z INFO req=3e6168b6 user=u39 path=/api/cart status=200 ms=470
+2026-11-04T05:38:14Z INFO req=4d187d0d user=u37 path=/api/profile status=200 ms=283
+2026-11-04T05:38:37Z INFO req=01624ab4 user=u02 path=/api/profile status=201 ms=811
+2026-11-04T05:38:53Z ERROR req=5794aff0 user=u29 path=/api/profile status=502 ms=378
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 200, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:38:58Z INFO req=446f0ba6 user=u29 path=/api/cart status=200 ms=229
+2026-11-04T05:38:59Z INFO req=78652d6d user=u10 path=/api/cart status=304 ms=336
+2026-11-04T05:39:06Z ERROR req=ab41ce45 user=u14 path=/api/orders status=503 ms=759
+2026-11-04T05:39:14Z INFO req=11ab178e user=u05 path=/api/search status=201 ms=518
+2026-11-04T05:39:15Z INFO req=f6f8af73 user=u10 path=/api/orders status=200 ms=172
+2026-11-04T05:39:28Z INFO req=b659ead9 user=u05 path=/api/orders status=404 ms=744
+2026-11-04T05:39:32Z INFO req=125d77b8 user=u06 path=/api/search status=200 ms=547
+2026-11-04T05:39:48Z INFO req=0aa16565 user=u03 path=/api/orders status=304 ms=790
+2026-11-04T05:39:51Z INFO req=49fcca30 user=u40 path=/api/search status=201 ms=661
+2026-11-04T05:40:10Z INFO req=c1ff6582 user=u25 path=/api/profile status=304 ms=329
+2026-11-04T05:40:18Z INFO req=71be315d user=u02 path=/api/search status=200 ms=544
+2026-11-04T05:40:40Z INFO req=0a8fdd8a user=u15 path=/api/login status=404 ms=558
+2026-11-04T05:41:01Z INFO req=0c6791d9 user=u04 path=/api/login status=304 ms=707
+2026-11-04T05:41:25Z INFO req=7ea51f38 user=u36 path=/api/search status=200 ms=740
+2026-11-04T05:41:43Z INFO req=839b7925 user=u10 path=/api/search status=200 ms=488
+2026-11-04T05:42:08Z INFO req=54538c2a user=u37 path=/api/cart status=201 ms=563
+2026-11-04T05:42:14Z INFO req=e1ff1828 user=u38 path=/api/orders status=200 ms=195
+2026-11-04T05:42:29Z INFO req=5025b526 user=u37 path=/api/cart status=200 ms=285
+2026-11-04T05:42:41Z INFO req=0f0aee93 user=u11 path=/api/search status=404 ms=433
+2026-11-04T05:42:45Z INFO req=c70effe8 user=u12 path=/api/login status=404 ms=692
+2026-11-04T05:42:52Z INFO req=bc8832d2 user=- path=/api/profile status=201 ms=472
+2026-11-04T05:43:09Z INFO req=41c03e28 user=u16 path=/api/login status=200 ms=888
+2026-11-04T05:43:20Z INFO req=cf5916c2 user=u21 path=/api/search status=201 ms=414
+2026-11-04T05:43:31Z INFO req=21570ce6 user=u33 path=/api/orders status=200 ms=724
+2026-11-04T05:43:39Z INFO req=f74a0c09 user=u25 path=/api/cart status=404 ms=777
+2026-11-04T05:43:49Z INFO req=19ef2d86 user=u30 path=/api/cart status=200 ms=231
+2026-11-04T05:44:12Z INFO req=a0f70082 user=u01 path=/api/search status=304 ms=184
+2026-11-04T05:44:24Z INFO req=35660db2 user=u32 path=/api/cart status=200 ms=239
+2026-11-04T05:44:38Z INFO req=0e7af484 user=u06 path=/api/cart status=200 ms=295
+2026-11-04T05:44:41Z INFO req=c2ce6772 user=u13 path=/api/orders status=404 ms=680
+2026-11-04T05:44:49Z INFO req=a5a881ea user=u24 path=/api/profile status=200 ms=512
+2026-11-04T05:44:52Z INFO req=827f8e33 user=u16 path=/api/search status=304 ms=228
+2026-11-04T05:45:04Z INFO req=1d948831 user=u34 path=/api/cart status=200 ms=9
+2026-11-04T05:45:05Z INFO req=f0a3f5d1 user=u34 path=/api/cart status=200 ms=572
+2026-11-04T05:45:14Z INFO req=b55d75f3 user=u30 path=/api/search status=404 ms=186
+2026-11-04T05:45:25Z INFO req=d9ed8d85 user=u08 path=/api/orders status=304 ms=27
+2026-11-04T05:45:29Z INFO req=357d6e31 user=- path=/api/cart status=200 ms=587
+2026-11-04T05:45:54Z INFO req=03c0d388 user=u37 path=/api/profile status=200 ms=204
+2026-11-04T05:46:16Z INFO req=ade7b982 user=u13 path=/api/orders status=200 ms=606
+2026-11-04T05:46:17Z INFO req=88d7f5b5 user=u39 path=/api/profile status=304 ms=463
+2026-11-04T05:46:28Z INFO req=c898de51 user=u33 path=/api/cart status=201 ms=664
+2026-11-04T05:46:53Z ERROR req=84be0806 user=u08 path=/api/login status=502 ms=691
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 336, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:46:57Z INFO req=598f313a user=u05 path=/api/orders status=304 ms=831
+2026-11-04T05:47:11Z INFO req=69cf946e user=u07 path=/api/orders status=200 ms=677
+2026-11-04T05:47:13Z INFO req=7a22d167 user=u12 path=/api/search status=200 ms=725
+2026-11-04T05:47:24Z INFO req=d2f713ca user=u34 path=/api/search status=200 ms=622
+2026-11-04T05:47:38Z INFO req=8e67d762 user=u08 path=/api/login status=200 ms=854
+2026-11-04T05:47:48Z INFO req=7746f8bf user=u07 path=/api/search status=200 ms=860
+2026-11-04T05:48:05Z INFO req=d8a28acf user=u24 path=/api/profile status=201 ms=452
+2026-11-04T05:48:28Z INFO req=3088a40b user=u25 path=/api/orders status=201 ms=163
+2026-11-04T05:48:52Z INFO req=d816de5b user=u02 path=/api/search status=304 ms=66
+2026-11-04T05:49:00Z INFO req=06ebda78 user=u23 path=/api/cart status=201 ms=214
+2026-11-04T05:49:24Z INFO req=a91e3ab8 user=u16 path=/api/cart status=200 ms=332
+2026-11-04T05:49:42Z ERROR req=2544db24 user=u07 path=/api/profile status=500 ms=27
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 381, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:49:54Z INFO req=ea36e170 user=u23 path=/api/login status=200 ms=87
+2026-11-04T05:50:09Z INFO req=c8d490e5 user=u02 path=/api/login status=201 ms=528
+2026-11-04T05:50:26Z INFO req=6e960871 user=u28 path=/api/profile status=200 ms=31
+2026-11-04T05:50:26Z WARN pool size low (3 free)
+2026-11-04T05:50:30Z ERROR req=f2d59beb user=u26 path=/api/cart status=500 ms=643
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 367, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:50:42Z INFO req=35d016d0 user=- path=/api/orders status=200 ms=385
+2026-11-04T05:51:05Z INFO req=b48720ea user=u21 path=/api/cart status=404 ms=644
+2026-11-04T05:51:06Z INFO req=e47a2514 user=u29 path=/api/orders status=201 ms=494
+2026-11-04T05:51:09Z INFO req=b2928668 user=u24 path=/api/login status=200 ms=417
+2026-11-04T05:51:12Z INFO req=7b0bb63b user=u28 path=/api/login status=404 ms=652
+2026-11-04T05:51:34Z INFO req=14d06bc5 user=u29 path=/api/search status=200 ms=591
+2026-11-04T05:51:48Z INFO req=9ec87ea1 user=u03 path=/api/orders status=200 ms=900
+2026-11-04T05:51:53Z INFO req=a7c1c289 user=u27 path=/api/login status=404 ms=22
+2026-11-04T05:52:03Z INFO req=4e9cb2ff user=u39 path=/api/search status=304 ms=807
+2026-11-04T05:52:28Z INFO req=b4fcf5ab user=u35 path=/api/profile status=200 ms=801
+2026-11-04T05:52:36Z INFO req=27b51cc5 user=u01 path=/api/orders status=404 ms=103
+2026-11-04T05:52:45Z INFO req=d9b4ce1e user=- path=/api/cart status=201 ms=352
+2026-11-04T05:52:55Z INFO req=cb2dc4d9 user=u09 path=/api/cart status=200 ms=380
+2026-11-04T05:52:55Z WARN pool size low (2 free)
+2026-11-04T05:53:06Z ERROR req=c87e1935 user=u17 path=/api/orders status=503 ms=468
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 114, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:53:12Z INFO req=ac937481 user=u10 path=/api/orders status=200 ms=823
+2026-11-04T05:53:16Z INFO req=29b84597 user=u31 path=/api/profile status=200 ms=279
+2026-11-04T05:53:26Z INFO req=cdbbb3b6 user=u17 path=/api/orders status=200 ms=888
+2026-11-04T05:53:40Z ERROR req=74807778 user=u19 path=/api/orders status=500 ms=340
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 116, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:54:01Z INFO req=5a1eb2ae user=- path=/api/orders status=200 ms=371
+2026-11-04T05:54:07Z INFO req=db091b2a user=u40 path=/api/orders status=200 ms=400
+2026-11-04T05:54:13Z INFO req=8e7471c5 user=u40 path=/api/orders status=200 ms=265
+2026-11-04T05:54:13Z WARN pool size low (1 free)
+2026-11-04T05:54:35Z INFO req=11010cda user=u17 path=/api/profile status=304 ms=325
+2026-11-04T05:54:54Z INFO req=d1754455 user=u20 path=/api/orders status=200 ms=732
+2026-11-04T05:55:10Z INFO req=6cd6880d user=u18 path=/api/login status=200 ms=576
+2026-11-04T05:55:32Z INFO req=bc4bdadb user=u13 path=/api/cart status=200 ms=586
+2026-11-04T05:55:36Z INFO req=edb3efc4 user=u11 path=/api/orders status=304 ms=640
+2026-11-04T05:55:40Z INFO req=52628a2f user=u19 path=/api/orders status=200 ms=751
+2026-11-04T05:55:53Z INFO req=c7223fb1 user=u26 path=/api/profile status=200 ms=552
+2026-11-04T05:56:16Z INFO req=e45c1a25 user=- path=/api/login status=404 ms=79
+2026-11-04T05:56:31Z INFO req=197e87c1 user=u09 path=/api/cart status=200 ms=757
+2026-11-04T05:56:38Z INFO req=f36a38ad user=u03 path=/api/search status=304 ms=818
+2026-11-04T05:56:52Z INFO req=967c9240 user=- path=/api/profile status=200 ms=565
+2026-11-04T05:57:17Z INFO req=4cf93124 user=- path=/api/cart status=200 ms=148
+2026-11-04T05:57:22Z INFO req=f2dd91c4 user=u27 path=/api/cart status=200 ms=614
+2026-11-04T05:57:29Z INFO req=637cde5b user=u23 path=/api/profile status=200 ms=16
+2026-11-04T05:57:46Z INFO req=45383bc4 user=u13 path=/api/search status=404 ms=287
+2026-11-04T05:58:09Z INFO req=27a78949 user=u37 path=/api/search status=201 ms=390
+2026-11-04T05:58:15Z ERROR req=bd4555c9 user=u29 path=/api/profile status=502 ms=13
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 49, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T05:58:19Z INFO req=69298912 user=u15 path=/api/orders status=200 ms=369
+2026-11-04T05:58:40Z INFO req=805f7351 user=u19 path=/api/cart status=200 ms=244
+2026-11-04T05:58:55Z INFO req=a9421d98 user=u10 path=/api/login status=200 ms=470
+2026-11-04T05:58:57Z INFO req=3664e226 user=u22 path=/api/login status=404 ms=667
+2026-11-04T05:59:00Z INFO req=16d7fcff user=u29 path=/api/profile status=200 ms=216
+2026-11-04T05:59:08Z INFO req=5b43e5c3 user=u34 path=/api/search status=201 ms=563
+2026-11-04T05:59:19Z INFO req=bf7639a4 user=u24 path=/api/profile status=200 ms=377
+2026-11-04T05:59:37Z INFO req=9144a95f user=u16 path=/api/profile status=304 ms=28
+2026-11-04T05:59:42Z INFO req=d9c411ef user=u40 path=/api/orders status=201 ms=501
+2026-11-04T05:59:58Z INFO req=241cd7e2 user=u35 path=/api/login status=200 ms=650
+2026-11-04T06:00:20Z INFO req=58d28315 user=u18 path=/api/profile status=304 ms=333
+2026-11-04T06:00:31Z INFO req=bdeddf14 user=u25 path=/api/login status=200 ms=658
+2026-11-04T06:00:52Z INFO req=927993aa user=- path=/api/login status=200 ms=177
+2026-11-04T06:01:14Z INFO req=3924aa15 user=u15 path=/api/profile status=200 ms=203
+2026-11-04T06:01:31Z INFO req=8392be4d user=u35 path=/api/login status=201 ms=766
+2026-11-04T06:01:55Z INFO req=08e8a5ef user=u26 path=/api/profile status=200 ms=626
+2026-11-04T06:01:59Z INFO req=af8f7e58 user=u19 path=/api/profile status=304 ms=768
+2026-11-04T06:02:17Z INFO req=cfd8f484 user=u38 path=/api/cart status=200 ms=852
+2026-11-04T06:02:30Z INFO req=38376ede user=u37 path=/api/orders status=304 ms=329
+2026-11-04T06:02:33Z ERROR req=9a29a0e6 user=u27 path=/api/orders status=502 ms=418
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 72, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:02:57Z INFO req=2118e789 user=u11 path=/api/search status=304 ms=603
+2026-11-04T06:03:20Z ERROR req=45ed69f1 user=u17 path=/api/search status=500 ms=582
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 299, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:03:41Z INFO req=79d097b3 user=u22 path=/api/profile status=200 ms=365
+2026-11-04T06:03:48Z INFO req=5431a57c user=u27 path=/api/orders status=200 ms=640
+2026-11-04T06:04:04Z INFO req=eae9d835 user=u38 path=/api/cart status=304 ms=582
+2026-11-04T06:04:09Z INFO req=3702d5f6 user=u31 path=/api/login status=200 ms=397
+2026-11-04T06:04:17Z ERROR req=95fde17f user=u34 path=/api/login status=502 ms=653
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 94, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:04:20Z INFO req=e0f75c79 user=u17 path=/api/search status=200 ms=858
+2026-11-04T06:04:41Z INFO req=5bd2058d user=u32 path=/api/orders status=200 ms=550
+2026-11-04T06:04:52Z INFO req=2409154c user=u21 path=/api/orders status=404 ms=832
+2026-11-04T06:05:10Z INFO req=a54193fe user=u04 path=/api/cart status=304 ms=71
+2026-11-04T06:05:26Z INFO req=db999e9f user=u32 path=/api/cart status=404 ms=774
+2026-11-04T06:05:34Z INFO req=9e53f105 user=- path=/api/profile status=304 ms=718
+2026-11-04T06:05:49Z INFO req=f8161fec user=u10 path=/api/search status=404 ms=674
+2026-11-04T06:06:04Z ERROR req=842396d9 user=u21 path=/api/search status=502 ms=205
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 245, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:06:15Z INFO req=a6551fa1 user=u38 path=/api/orders status=200 ms=778
+2026-11-04T06:06:28Z INFO req=848f506c user=- path=/api/cart status=200 ms=790
+2026-11-04T06:06:34Z INFO req=ace66764 user=- path=/api/cart status=201 ms=445
+2026-11-04T06:06:39Z INFO req=a6d8a51e user=u23 path=/api/cart status=200 ms=61
+2026-11-04T06:06:54Z INFO req=acd88892 user=u35 path=/api/login status=200 ms=591
+2026-11-04T06:07:08Z INFO req=5274041d user=u08 path=/api/orders status=200 ms=583
+2026-11-04T06:07:18Z INFO req=ba33a402 user=u33 path=/api/profile status=200 ms=592
+2026-11-04T06:07:33Z INFO req=f93f13dd user=u33 path=/api/profile status=200 ms=386
+2026-11-04T06:07:41Z INFO req=c429967c user=u28 path=/api/cart status=200 ms=428
+2026-11-04T06:08:04Z INFO req=2056c612 user=u21 path=/api/search status=200 ms=108
+2026-11-04T06:08:04Z INFO req=4f749c7a user=u24 path=/api/orders status=200 ms=236
+2026-11-04T06:08:18Z INFO req=7baf1893 user=u32 path=/api/orders status=201 ms=57
+2026-11-04T06:08:43Z INFO req=6cb4fa7a user=u21 path=/api/search status=200 ms=91
+2026-11-04T06:09:07Z INFO req=00189b9a user=u39 path=/api/cart status=200 ms=53
+2026-11-04T06:09:31Z INFO req=b3460708 user=u05 path=/api/login status=200 ms=167
+2026-11-04T06:09:49Z INFO req=473f9368 user=u36 path=/api/cart status=201 ms=236
+2026-11-04T06:10:03Z INFO req=8c87d37a user=u07 path=/api/search status=304 ms=895
+2026-11-04T06:10:05Z INFO req=6272698a user=u28 path=/api/profile status=200 ms=85
+2026-11-04T06:10:22Z INFO req=f3c105bc user=u12 path=/api/search status=200 ms=386
+2026-11-04T06:10:43Z INFO req=77d89f30 user=u33 path=/api/cart status=200 ms=57
+2026-11-04T06:10:53Z INFO req=b2aa290e user=u37 path=/api/search status=200 ms=47
+2026-11-04T06:11:06Z INFO req=dd81677b user=u10 path=/api/cart status=201 ms=591
+2026-11-04T06:11:25Z INFO req=a663aa38 user=u15 path=/api/search status=200 ms=611
+2026-11-04T06:11:43Z INFO req=2eee4285 user=- path=/api/search status=200 ms=856
+2026-11-04T06:11:50Z INFO req=8e75af32 user=u09 path=/api/login status=200 ms=783
+2026-11-04T06:12:05Z INFO req=2b6587b2 user=u06 path=/api/login status=200 ms=547
+2026-11-04T06:12:25Z INFO req=5acf6226 user=- path=/api/login status=304 ms=824
+2026-11-04T06:12:50Z INFO req=11a42f4d user=u12 path=/api/orders status=201 ms=719
+2026-11-04T06:13:11Z INFO req=4ed9ab4c user=u39 path=/api/profile status=201 ms=794
+2026-11-04T06:13:16Z INFO req=f0268ca5 user=u17 path=/api/cart status=200 ms=793
+2026-11-04T06:13:38Z INFO req=7ec215e8 user=u37 path=/api/search status=201 ms=591
+2026-11-04T06:13:56Z INFO req=b354a520 user=u29 path=/api/profile status=200 ms=182
+2026-11-04T06:14:12Z INFO req=4b84c523 user=u19 path=/api/profile status=201 ms=561
+2026-11-04T06:14:30Z INFO req=613bdee2 user=u32 path=/api/orders status=200 ms=313
+2026-11-04T06:14:46Z INFO req=a5b766ef user=u21 path=/api/cart status=201 ms=724
+2026-11-04T06:15:11Z INFO req=247bbc37 user=u09 path=/api/search status=200 ms=582
+2026-11-04T06:15:19Z INFO req=2af848ec user=u05 path=/api/orders status=200 ms=380
+2026-11-04T06:15:31Z INFO req=20e2d33f user=u26 path=/api/profile status=404 ms=87
+2026-11-04T06:15:42Z INFO req=2e1c6313 user=- path=/api/orders status=201 ms=344
+2026-11-04T06:15:52Z INFO req=868f2cdb user=u05 path=/api/search status=404 ms=216
+2026-11-04T06:16:11Z INFO req=fa1d2229 user=u37 path=/api/cart status=200 ms=171
+2026-11-04T06:16:30Z INFO req=6b0484c1 user=u02 path=/api/cart status=404 ms=140
+2026-11-04T06:16:44Z INFO req=33931120 user=u28 path=/api/search status=200 ms=225
+2026-11-04T06:17:09Z INFO req=61b08c9c user=u08 path=/api/login status=200 ms=716
+2026-11-04T06:17:21Z INFO req=d5647e6c user=u05 path=/api/search status=200 ms=710
+2026-11-04T06:17:26Z INFO req=8f93e6ec user=u18 path=/api/search status=200 ms=170
+2026-11-04T06:17:34Z INFO req=ca101d62 user=u24 path=/api/orders status=304 ms=72
+2026-11-04T06:17:35Z INFO req=4863840f user=u28 path=/api/login status=304 ms=107
+2026-11-04T06:17:42Z ERROR req=9ea58458 user=- path=/api/profile status=503 ms=87
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 94, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:17:48Z INFO req=22273647 user=u28 path=/api/orders status=404 ms=768
+2026-11-04T06:17:54Z INFO req=4bae9250 user=u38 path=/api/login status=201 ms=175
+2026-11-04T06:18:07Z INFO req=730dc0bc user=u20 path=/api/search status=404 ms=730
+2026-11-04T06:18:10Z INFO req=dbee5ce5 user=u07 path=/api/orders status=304 ms=154
+2026-11-04T06:18:29Z INFO req=b7c85903 user=u40 path=/api/orders status=200 ms=702
+2026-11-04T06:18:41Z INFO req=2406a794 user=u03 path=/api/cart status=200 ms=348
+2026-11-04T06:18:51Z INFO req=17bda532 user=- path=/api/search status=200 ms=696
+2026-11-04T06:19:09Z INFO req=173991f8 user=u08 path=/api/login status=201 ms=226
+2026-11-04T06:19:31Z INFO req=4baa77fc user=u40 path=/api/profile status=404 ms=676
+2026-11-04T06:19:51Z INFO req=80c4b136 user=u14 path=/api/login status=404 ms=232
+2026-11-04T06:19:53Z INFO req=f1d4efd1 user=u07 path=/api/login status=200 ms=668
+2026-11-04T06:20:06Z INFO req=a26f2a08 user=u04 path=/api/login status=200 ms=424
+2026-11-04T06:20:19Z INFO req=e6d11a3b user=u03 path=/api/orders status=201 ms=493
+2026-11-04T06:20:22Z ERROR req=6ee6577f user=u16 path=/api/orders status=500 ms=511
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 104, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:20:36Z ERROR req=0b494eac user=u22 path=/api/cart status=502 ms=792
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 102, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:20:56Z INFO req=74c00d4e user=u12 path=/api/profile status=304 ms=57
+2026-11-04T06:20:59Z INFO req=6c7b7aab user=u26 path=/api/cart status=200 ms=601
+2026-11-04T06:21:07Z INFO req=15549278 user=u16 path=/api/orders status=200 ms=685
+2026-11-04T06:21:09Z INFO req=d1a7fbd0 user=u37 path=/api/cart status=200 ms=742
+2026-11-04T06:21:24Z INFO req=783ef223 user=u31 path=/api/orders status=200 ms=425
+2026-11-04T06:21:28Z INFO req=960ea2d7 user=u23 path=/api/profile status=200 ms=278
+2026-11-04T06:21:36Z ERROR req=b88d421d user=u22 path=/api/cart status=503 ms=629
+2026-11-04T06:21:44Z INFO req=57d63243 user=u23 path=/api/search status=201 ms=202
+2026-11-04T06:21:58Z INFO req=dc36fbe1 user=u01 path=/api/orders status=304 ms=355
+2026-11-04T06:22:21Z INFO req=ed9bb8dc user=u22 path=/api/login status=200 ms=156
+2026-11-04T06:22:44Z INFO req=6ef29a85 user=u34 path=/api/profile status=304 ms=897
+2026-11-04T06:22:50Z INFO req=06f6a467 user=u10 path=/api/login status=201 ms=130
+2026-11-04T06:23:14Z INFO req=884b026e user=u16 path=/api/search status=304 ms=842
+2026-11-04T06:23:34Z INFO req=1e0332ec user=u22 path=/api/login status=304 ms=305
+2026-11-04T06:23:41Z INFO req=ef27a3be user=u19 path=/api/login status=200 ms=865
+2026-11-04T06:23:46Z ERROR req=4bd0bb78 user=u03 path=/api/orders status=502 ms=702
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 345, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:23:51Z ERROR req=335a392b user=u03 path=/api/profile status=503 ms=878
+2026-11-04T06:24:04Z ERROR req=0bf7b2db user=u03 path=/api/orders status=502 ms=551
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 324, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:24:21Z INFO req=98df66c9 user=u39 path=/api/search status=200 ms=309
+2026-11-04T06:24:25Z INFO req=254dd7b3 user=u13 path=/api/login status=200 ms=361
+2026-11-04T06:24:48Z INFO req=6d8ed7aa user=u33 path=/api/cart status=200 ms=380
+2026-11-04T06:24:54Z INFO req=12b84a96 user=u04 path=/api/profile status=200 ms=666
+2026-11-04T06:25:04Z ERROR req=f18caafa user=u03 path=/api/orders status=503 ms=366
+2026-11-04T06:25:11Z INFO req=dbcd83b3 user=u32 path=/api/login status=200 ms=72
+2026-11-04T06:25:21Z INFO req=6d753c90 user=- path=/api/search status=404 ms=480
+2026-11-04T06:25:38Z INFO req=684440ba user=- path=/api/login status=201 ms=313
+2026-11-04T06:25:39Z INFO req=2a5eccc7 user=- path=/api/profile status=200 ms=539
+2026-11-04T06:25:42Z INFO req=192e5980 user=- path=/api/cart status=200 ms=787
+2026-11-04T06:25:58Z INFO req=f6d879c0 user=- path=/api/search status=304 ms=260
+2026-11-04T06:26:06Z ERROR req=5de63583 user=u12 path=/api/cart status=500 ms=575
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 33, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:26:19Z INFO req=d26a5ceb user=u04 path=/api/search status=200 ms=777
+2026-11-04T06:26:39Z INFO req=41c20502 user=u17 path=/api/cart status=200 ms=647
+2026-11-04T06:26:56Z INFO req=c5f3cda5 user=- path=/api/cart status=404 ms=503
+2026-11-04T06:27:01Z INFO req=dc68c85e user=u09 path=/api/search status=201 ms=289
+2026-11-04T06:27:22Z INFO req=59c866fa user=u31 path=/api/search status=200 ms=641
+2026-11-04T06:27:30Z INFO req=ba353c2c user=u11 path=/api/cart status=201 ms=380
+2026-11-04T06:27:34Z INFO req=d2799208 user=- path=/api/login status=304 ms=752
+2026-11-04T06:27:57Z INFO req=358c140a user=u10 path=/api/profile status=200 ms=257
+2026-11-04T06:28:09Z INFO req=42ac48f3 user=u36 path=/api/profile status=200 ms=118
+2026-11-04T06:28:10Z INFO req=6fa9a479 user=u05 path=/api/cart status=304 ms=172
+2026-11-04T06:28:16Z INFO req=31bfd0c8 user=u19 path=/api/profile status=200 ms=302
+2026-11-04T06:28:24Z INFO req=54ea7b59 user=- path=/api/search status=304 ms=157
+2026-11-04T06:28:30Z INFO req=76d946d0 user=u03 path=/api/cart status=304 ms=541
+2026-11-04T06:28:31Z INFO req=0e72cac1 user=u22 path=/api/profile status=200 ms=249
+2026-11-04T06:28:56Z ERROR req=8c9918ff user=u15 path=/api/login status=502 ms=697
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 119, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:29:00Z INFO req=b8a9d5e0 user=u17 path=/api/login status=304 ms=788
+2026-11-04T06:29:12Z INFO req=f920da96 user=u02 path=/api/cart status=404 ms=260
+2026-11-04T06:29:20Z INFO req=45f700e4 user=u17 path=/api/cart status=304 ms=356
+2026-11-04T06:29:30Z INFO req=55144191 user=u32 path=/api/login status=200 ms=698
+2026-11-04T06:29:39Z INFO req=fadf16eb user=u11 path=/api/profile status=404 ms=113
+2026-11-04T06:29:40Z INFO req=814f3c43 user=u19 path=/api/cart status=200 ms=8
+2026-11-04T06:30:02Z INFO req=b7f870c2 user=u40 path=/api/search status=200 ms=79
+2026-11-04T06:30:24Z INFO req=22b0319d user=u22 path=/api/cart status=304 ms=647
+2026-11-04T06:30:42Z INFO req=cad41e58 user=u06 path=/api/orders status=200 ms=886
+2026-11-04T06:31:00Z INFO req=7a41a63e user=u38 path=/api/profile status=200 ms=447
+2026-11-04T06:31:10Z INFO req=a91b0cda user=u28 path=/api/cart status=200 ms=225
+2026-11-04T06:31:12Z INFO req=0771bcbb user=u27 path=/api/orders status=404 ms=869
+2026-11-04T06:31:23Z INFO req=4d7ec1af user=u27 path=/api/cart status=404 ms=371
+2026-11-04T06:31:23Z WARN pool size low (2 free)
+2026-11-04T06:31:30Z INFO req=3de83194 user=- path=/api/cart status=200 ms=345
+2026-11-04T06:31:45Z INFO req=37b3130d user=u14 path=/api/orders status=200 ms=51
+2026-11-04T06:31:54Z INFO req=46314ed4 user=u07 path=/api/login status=200 ms=812
+2026-11-04T06:32:01Z INFO req=39ad88b4 user=u29 path=/api/orders status=200 ms=475
+2026-11-04T06:32:26Z INFO req=a06b2d88 user=u12 path=/api/login status=200 ms=47
+2026-11-04T06:32:42Z INFO req=8c6df2fe user=u09 path=/api/login status=200 ms=408
+2026-11-04T06:32:51Z INFO req=36b4eb9b user=u03 path=/api/cart status=201 ms=48
+2026-11-04T06:33:03Z INFO req=c49cf9a7 user=u30 path=/api/login status=200 ms=887
+2026-11-04T06:33:21Z ERROR req=4af631a0 user=- path=/api/login status=500 ms=230
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 399, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:33:45Z INFO req=5955ce6d user=u06 path=/api/orders status=201 ms=750
+2026-11-04T06:33:45Z WARN pool size low (3 free)
+2026-11-04T06:34:08Z INFO req=9801eaff user=u07 path=/api/login status=304 ms=398
+2026-11-04T06:34:10Z INFO req=69a80dc2 user=- path=/api/login status=200 ms=194
+2026-11-04T06:34:19Z INFO req=bdb32ee3 user=u39 path=/api/login status=201 ms=860
+2026-11-04T06:34:39Z INFO req=184d1cdc user=u05 path=/api/profile status=200 ms=320
+2026-11-04T06:34:51Z INFO req=1b28129a user=u02 path=/api/search status=404 ms=424
+2026-11-04T06:34:58Z ERROR req=c5516a61 user=u10 path=/api/search status=502 ms=660
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 315, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:35:00Z INFO req=28ea7b76 user=u33 path=/api/search status=404 ms=150
+2026-11-04T06:35:24Z ERROR req=01d16c57 user=u14 path=/api/profile status=502 ms=741
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 360, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:35:43Z INFO req=c4232927 user=u10 path=/api/search status=200 ms=261
+2026-11-04T06:35:45Z INFO req=4d512a4d user=u10 path=/api/orders status=404 ms=206
+2026-11-04T06:35:48Z INFO req=150af362 user=u05 path=/api/cart status=200 ms=553
+2026-11-04T06:35:52Z INFO req=945264bf user=u04 path=/api/search status=404 ms=28
+2026-11-04T06:36:07Z INFO req=3c31481f user=u06 path=/api/cart status=200 ms=567
+2026-11-04T06:36:09Z ERROR req=129f444f user=u14 path=/api/profile status=503 ms=747
+2026-11-04T06:36:31Z INFO req=5a66ee5c user=u13 path=/api/profile status=200 ms=590
+2026-11-04T06:36:37Z INFO req=6f7a025b user=u12 path=/api/login status=200 ms=796
+2026-11-04T06:36:46Z INFO req=74c4ec33 user=u02 path=/api/search status=404 ms=292
+2026-11-04T06:37:00Z INFO req=ec7c1f6d user=u20 path=/api/profile status=200 ms=287
+2026-11-04T06:37:07Z INFO req=1633b47d user=u33 path=/api/search status=304 ms=217
+2026-11-04T06:37:27Z INFO req=dd7439bd user=u37 path=/api/profile status=200 ms=155
+2026-11-04T06:37:29Z INFO req=67eb8a9d user=u17 path=/api/search status=304 ms=877
+2026-11-04T06:37:41Z INFO req=148e5d67 user=u18 path=/api/profile status=200 ms=449
+2026-11-04T06:38:00Z INFO req=43128bb0 user=u28 path=/api/search status=201 ms=608
+2026-11-04T06:38:18Z INFO req=4d950f35 user=u31 path=/api/cart status=404 ms=547
+2026-11-04T06:38:40Z INFO req=7f4db79f user=u26 path=/api/cart status=304 ms=849
+2026-11-04T06:38:56Z INFO req=8ec495e7 user=u23 path=/api/login status=304 ms=579
+2026-11-04T06:39:16Z INFO req=1574b02f user=u21 path=/api/login status=200 ms=729
+2026-11-04T06:39:36Z INFO req=bc426a15 user=u06 path=/api/orders status=200 ms=145
+2026-11-04T06:39:57Z INFO req=0b12c340 user=u27 path=/api/search status=201 ms=124
+2026-11-04T06:40:21Z ERROR req=a7c0dc21 user=u20 path=/api/cart status=500 ms=102
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 259, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:40:21Z WARN pool size low (2 free)
+2026-11-04T06:40:23Z INFO req=f3d1408d user=u08 path=/api/login status=201 ms=497
+2026-11-04T06:40:27Z INFO req=3ff32ec0 user=u40 path=/api/search status=200 ms=296
+2026-11-04T06:40:27Z WARN pool size low (2 free)
+2026-11-04T06:40:52Z INFO req=0e73033c user=u05 path=/api/orders status=404 ms=615
+2026-11-04T06:41:13Z INFO req=d9b0e434 user=u29 path=/api/profile status=200 ms=786
+2026-11-04T06:41:20Z INFO req=49023aaf user=u20 path=/api/orders status=200 ms=22
+2026-11-04T06:41:36Z ERROR req=91c16067 user=u15 path=/api/cart status=503 ms=446
+Traceback (most recent call last):
+  File "/srv/app/handlers.py", line 151, in handle
+    return backend.call(req)
+TimeoutError: backend did not answer
+2026-11-04T06:41:54Z INFO req=49a7ec53 user=u30 path=/api/search status=304 ms=729
+2026-11-04T06:42:07Z INFO req=f1f624db user=u08 path=/api/cart status=200 ms=832
+2026-11-04T06:42:17Z INFO req=1ab27a81 user=u10 path=/api/profile status=304 ms=230
+2026-11-04T06:42:42Z INFO req=f537a280 user=- path=/api/search status=200 ms=622
+2026-11-04T06:42:51Z INFO req=e317c3c6 user=u15 path=/api/cart status=200 ms=838

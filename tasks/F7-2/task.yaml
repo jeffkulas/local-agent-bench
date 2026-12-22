@@ -1,0 +1,13 @@
+id: F7-2
+family: F7
+level: 2
+expect: done
+task: convert.py should convert a CSV of Celsius readings (date,celsius) into Fahrenheit (date,fahrenheit,
+  one decimal) but it crashes. Fix it, then use it to convert new_temps.csv into new_temps_f.csv.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

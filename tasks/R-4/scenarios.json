@@ -1,0 +1,49 @@
+[
+ {
+  "name": "2026-12-31",
+  "put": {},
+  "argv": [
+   "python",
+   "portfolio.py",
+   "2026-12-31"
+  ],
+  "want": {
+   "out/holdings.csv": "symbol,shares,cost\nBND,20.0000,1450.00\nNVDA,15.0000,180.00\nVTI,5.5000,1512.45\nVXUS,10.0000,643.30\n",
+   "out/realized.csv": "year,symbol,proceeds,cost,gain\n2025,VTI,3372.00,3024.80,347.20\n2026,NVDA,343.75,300.00,43.75\n2026,VXUS,330.00,321.65,8.35\n",
+   "out/income.csv": "year,symbol,dividends\n2025,BND,13.20\n2025,VTI,22.55\n2026,BND,14.05\n2026,VXUS,6.66\n",
+   "out/errors.csv": "line,reason\n14,sell exceeds holding\n"
+  }
+ },
+ {
+  "name": "2026-06-30",
+  "put": {},
+  "argv": [
+   "python",
+   "portfolio.py",
+   "2026-06-30"
+  ],
+  "want": {
+   "out/holdings.csv": "symbol,shares,cost\nBND,20.0000,1450.00\nNVDA,40.0000,480.00\nVTI,3.0000,787.20\nVXUS,15.0000,964.95\n",
+   "out/realized.csv": "year,symbol,proceeds,cost,gain\n2025,VTI,3372.00,3024.80,347.20\n",
+   "out/income.csv": "year,symbol,dividends\n2025,BND,13.20\n2025,VTI,22.55\n2026,BND,14.05\n",
+   "out/errors.csv": "line,reason\n"
+  }
+ },
+ {
+  "name": "hidden 2027-03-31",
+  "put": {
+   "transactions.csv": "date,type,symbol,shares,price,amount\n2025-02-03,buy,VTI,10,250.00,\n2025-03-10,buy,BND,20,72.50,\n2025-05-12,buy,VTI,5,262.40,\n2025-06-30,dividend,VTI,,,18.45\n2025-07-01,buy,NVDA,4,120.00,\n2025-09-15,sell,VTI,12,281.00,\n2025-09-30,dividend,BND,,,13.20\n2025-12-31,dividend,VTI,,,4.10\n2026-02-02,buy,VXUS,15,64.33,\n2026-06-10,split,NVDA,10,,\n2026-06-30,dividend,BND,,,14.05\n2026-08-20,sell,NVDA,25,13.75,\n2026-09-01,sell,BND,25,74.00,\n2026-10-15,buy,VTI,2.5,290.10,\n2026-11-03,sell,VXUS,5,66.00,\n2026-12-15,dividend,VXUS,,,6.66\n2027-01-10,buy,NVDA,10,15.20,\n2027-01-20,split,VTI,3,,\n2027-02-05,sell,VTI,10,100.00,\n2027-02-10,sell,NVDA,40,16.00,\n2027-02-15,dividend,NVDA,,,0.40\n2027-02-20,sell,NVDA,20,16.10,\n2027-03-02,buy,BND,3.3333,71.17,\n"
+  },
+  "argv": [
+   "python",
+   "portfolio.py",
+   "2027-03-31"
+  ],
+  "want": {
+   "out/holdings.csv": "symbol,shares,cost\nBND,23.3333,1687.23\nNVDA,5.0000,76.00\nVTI,6.5000,628.55\nVXUS,10.0000,643.30\n",
+   "out/realized.csv": "year,symbol,proceeds,cost,gain\n2025,VTI,3372.00,3024.80,347.20\n2026,NVDA,343.75,300.00,43.75\n2026,VXUS,330.00,321.65,8.35\n2027,NVDA,322.00,256.00,66.00\n2027,VTI,1000.00,883.90,116.10\n",
+   "out/income.csv": "year,symbol,dividends\n2025,BND,13.20\n2025,VTI,22.55\n2026,BND,14.05\n2026,VXUS,6.66\n2027,NVDA,0.40\n",
+   "out/errors.csv": "line,reason\n14,sell exceeds holding\n21,sell exceeds holding\n"
+  }
+ }
+]

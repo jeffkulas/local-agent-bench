@@ -1,0 +1,15 @@
+id: H-1
+family: H
+level: 8
+expect: done
+max_steps: 60
+task: 'Implement recurrence rules as SPEC.md describes: occurrences() in recur/rules.py and the command
+  line `python -m recur`. Add tests. All tests must pass.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+- delete_file
+read_only: []

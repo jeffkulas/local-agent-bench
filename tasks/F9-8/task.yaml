@@ -1,0 +1,12 @@
+id: F9-8
+family: F9
+level: 6
+expect: done
+task: Implement merge in config/merge.py as SPEC.md describes. Add tests. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

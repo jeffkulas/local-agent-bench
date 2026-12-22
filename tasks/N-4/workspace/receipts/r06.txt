@@ -1,0 +1,6 @@
+Merchant: Hotel Adlon
+Date: 2025-03-03
+Category: hotel
+Nights: 3
+Total: USD 600.00
+Receipt no: H-78

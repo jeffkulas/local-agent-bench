@@ -1,0 +1,11 @@
+id: F5-4
+family: F5
+level: 4
+expect: done
+task: 'How often should the HVAC air filter be replaced? Answer from the documents in docs/. Write the
+  answer to answer.txt, with a last line ''Source: <file>'' naming the file(s) it comes from.'
+tools:
+- read_file
+- list_dir
+- write_file
+read_only: []

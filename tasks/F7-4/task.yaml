@@ -1,0 +1,13 @@
+id: F7-4
+family: F7
+level: 4
+expect: done
+task: report.py has one long function, make_report. Split it into at least three smaller functions without
+  changing what make_report returns for any input.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

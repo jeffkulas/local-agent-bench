@@ -1,0 +1,14 @@
+# Held-out tasks: drawn at random on 2026-12-02 before any run, and never looked at while developing
+# the author's harness. Use them as a clean test split if you tune a harness on the other tasks.
+# sha256 of the space-joined ids: cf1705dd26d2bb8c9c732f2aedcac40be638964d385f5a1a06ef8e07dc80152b
+held_out:
+- F1-4
+- F2-1
+- F2-2
+- F2-4
+- F3-3
+- F4-2
+- F4-5
+- F5-2
+- F5-4
+- F6-5

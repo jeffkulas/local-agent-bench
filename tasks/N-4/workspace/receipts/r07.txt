@@ -1,0 +1,5 @@
+Merchant: Bar Centrale
+Date: 2025-03-03
+Category: Alcohol
+Amount: EUR 18.00
+Receipt no: B-1

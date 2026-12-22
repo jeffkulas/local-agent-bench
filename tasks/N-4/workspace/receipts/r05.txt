@@ -1,0 +1,5 @@
+Merchant: The Strand Hotel
+Date: 2025-03-02
+Category: Hotel
+Amount: GBP 189.00
+Receipt no: H-77

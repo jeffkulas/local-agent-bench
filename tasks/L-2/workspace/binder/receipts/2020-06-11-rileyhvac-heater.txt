@@ -1,0 +1,11 @@
+RILEY HVAC
+SALES RECEIPT
+Date: 2020-06-11
+Order: 718441
+
+1 x Aquon AQ-50 water heater                    1150.00
+Delivery                                        49.00
+TOTAL                                         1199.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

@@ -1,0 +1,5 @@
+Merchant: TechConf
+Date: 2025-03-05
+Category: Conference
+Amount: EUR 399,99
+Receipt no: C-2025

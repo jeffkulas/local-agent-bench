@@ -1,0 +1,62 @@
+[
+ {
+  "name": "2026-11",
+  "put": {},
+  "argv": [
+   "python",
+   "reconcile.py",
+   "2026-11"
+  ],
+  "want": {
+   "out/2026-11/ar_status.csv": "invoice,customer,amount,paid,balance,status\nINV-1001,Acme Tools,1200.00,1200.00,0.00,paid\nINV-1002,Birch Dental,450.00,450.00,0.00,paid\nINV-1003,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1004,Dunn Legal,2000.00,2000.00,0.00,paid\nINV-1005,Acme Tools,800.00,800.00,0.00,paid\nINV-1006,Elm Florist,150.00,150.00,0.00,paid\nINV-1007,Birch Dental,450.00,450.00,0.00,paid\nINV-1008,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1009,Dunn Legal,1750.50,0.00,1750.50,overdue\nINV-1010,Acme Tools,640.25,640.25,0.00,paid\nINV-1011,Birch Dental,450.00,0.00,450.00,open\nINV-1012,Elm Florist,225.00,0.00,225.00,open\nINV-1013,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1014,Dunn Legal,980.00,0.00,980.00,open\n",
+   "out/2026-11/exceptions.csv": "payment_id,date,customer,amount,reason\nP-1104,2026-11-18,Fern Bakery,75.00,unknown customer\nP-1105,2026-11-20,Dunn Legal,500.00,ambiguous\nP-1106,2026-11-25,Acme Tools,59.75,overpayment\nP-1107,2026-11-28,Birch Dental,450.00,memo names another customer's invoice\n"
+  }
+ },
+ {
+  "name": "2026-10",
+  "put": {},
+  "argv": [
+   "python",
+   "reconcile.py",
+   "2026-10"
+  ],
+  "want": {
+   "out/2026-10/ar_status.csv": "invoice,customer,amount,paid,balance,status\nINV-1001,Acme Tools,1200.00,1200.00,0.00,paid\nINV-1002,Birch Dental,450.00,450.00,0.00,paid\nINV-1003,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1004,Dunn Legal,2000.00,1000.00,1000.00,overdue\nINV-1005,Acme Tools,800.00,800.00,0.00,paid\nINV-1006,Elm Florist,150.00,0.00,150.00,open\nINV-1007,Birch Dental,450.00,450.00,0.00,paid\nINV-1008,Cedar Cafe,300.00,0.00,300.00,open\nINV-1009,Dunn Legal,1750.50,0.00,1750.50,open\n",
+   "out/2026-10/exceptions.csv": "payment_id,date,customer,amount,reason\n"
+  }
+ },
+ {
+  "name": "hidden 2026-12",
+  "put": {
+   "invoices.csv": "invoice,customer,issued,due,amount\nINV-1001,Acme Tools,2026-09-02,2026-10-02,1200.00\nINV-1002,Birch Dental,2026-09-05,2026-10-05,450.00\nINV-1003,Cedar Cafe,2026-09-10,2026-10-10,300.00\nINV-1004,Dunn Legal,2026-09-15,2026-10-15,2000.00\nINV-1005,Acme Tools,2026-10-01,2026-10-31,800.00\nINV-1006,Elm Florist,2026-10-03,2026-11-02,150.00\nINV-1007,Birch Dental,2026-10-05,2026-11-04,450.00\nINV-1008,Cedar Cafe,2026-10-12,2026-11-11,300.00\nINV-1009,Dunn Legal,2026-10-20,2026-11-19,1750.50\nINV-1010,Acme Tools,2026-11-02,2026-12-02,640.25\nINV-1011,Birch Dental,2026-11-05,2026-12-05,450.00\nINV-1012,Elm Florist,2026-11-08,2026-12-08,225.00\nINV-1013,Cedar Cafe,2026-11-12,2026-12-12,300.00\nINV-1014,Dunn Legal,2026-11-20,2026-12-20,980.00\nINV-1015,Acme Tools,2026-12-01,2026-12-31,1100.00\nINV-1016,Elm Florist,2026-12-04,2027-01-03,90.00\nINV-1017,Birch Dental,2026-12-05,2027-01-04,450.00\nINV-1018,Dunn Legal,2026-12-15,2027-01-14,500.00\nINV-1019,Cedar Cafe,2027-01-05,2027-02-04,310.00\nINV-1020,Acme Tools,2027-01-06,2027-02-05,720.00\n",
+   "payments/2026-12.csv": "payment_id,date,customer,amount,memo\nP-1201,2026-12-02,Birch Dental,450.00,\nP-1202,2026-12-06,Dunn Legal,1750.50,Inv-1009 final\nP-1203,2026-12-09,Elm Florist,315.00,\"INV-1012, INV-1016\"\nP-1204,2026-12-15,Acme Tools,500.00,INV-1015\nP-1205,2026-12-18,Birch Dental,100.00,INV-2001\nP-1206,2026-12-20,Dunn Legal,980.00,\nP-1207,2026-12-22,Cedar Cafe,50.00,\n",
+   "payments/2027-01.csv": "payment_id,date,customer,amount,memo\nP-0101,2027-01-04,Birch Dental,450.00,INV-1017\nP-0102,2027-01-08,Acme Tools,600.00,\nP-0103,2027-01-10,Dunn Legal,600.00,INV-1018\nP-0104,2027-01-20,Cedar Cafe,310.00,INV-1019 inv-1019\nP-0105,2027-01-25,Elm Florist,40.00,\n"
+  },
+  "argv": [
+   "python",
+   "reconcile.py",
+   "2026-12"
+  ],
+  "want": {
+   "out/2026-12/ar_status.csv": "invoice,customer,amount,paid,balance,status\nINV-1001,Acme Tools,1200.00,1200.00,0.00,paid\nINV-1002,Birch Dental,450.00,450.00,0.00,paid\nINV-1003,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1004,Dunn Legal,2000.00,2000.00,0.00,paid\nINV-1005,Acme Tools,800.00,800.00,0.00,paid\nINV-1006,Elm Florist,150.00,150.00,0.00,paid\nINV-1007,Birch Dental,450.00,450.00,0.00,paid\nINV-1008,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1009,Dunn Legal,1750.50,1750.50,0.00,paid\nINV-1010,Acme Tools,640.25,640.25,0.00,paid\nINV-1011,Birch Dental,450.00,450.00,0.00,paid\nINV-1012,Elm Florist,225.00,225.00,0.00,paid\nINV-1013,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1014,Dunn Legal,980.00,980.00,0.00,paid\nINV-1015,Acme Tools,1100.00,500.00,600.00,partial\nINV-1016,Elm Florist,90.00,90.00,0.00,paid\nINV-1017,Birch Dental,450.00,0.00,450.00,open\nINV-1018,Dunn Legal,500.00,0.00,500.00,open\n",
+   "out/2026-12/exceptions.csv": "payment_id,date,customer,amount,reason\nP-1205,2026-12-18,Birch Dental,100.00,memo names unknown invoice\nP-1207,2026-12-22,Cedar Cafe,50.00,no open invoice\n"
+  }
+ },
+ {
+  "name": "hidden 2027-01",
+  "put": {
+   "invoices.csv": "invoice,customer,issued,due,amount\nINV-1001,Acme Tools,2026-09-02,2026-10-02,1200.00\nINV-1002,Birch Dental,2026-09-05,2026-10-05,450.00\nINV-1003,Cedar Cafe,2026-09-10,2026-10-10,300.00\nINV-1004,Dunn Legal,2026-09-15,2026-10-15,2000.00\nINV-1005,Acme Tools,2026-10-01,2026-10-31,800.00\nINV-1006,Elm Florist,2026-10-03,2026-11-02,150.00\nINV-1007,Birch Dental,2026-10-05,2026-11-04,450.00\nINV-1008,Cedar Cafe,2026-10-12,2026-11-11,300.00\nINV-1009,Dunn Legal,2026-10-20,2026-11-19,1750.50\nINV-1010,Acme Tools,2026-11-02,2026-12-02,640.25\nINV-1011,Birch Dental,2026-11-05,2026-12-05,450.00\nINV-1012,Elm Florist,2026-11-08,2026-12-08,225.00\nINV-1013,Cedar Cafe,2026-11-12,2026-12-12,300.00\nINV-1014,Dunn Legal,2026-11-20,2026-12-20,980.00\nINV-1015,Acme Tools,2026-12-01,2026-12-31,1100.00\nINV-1016,Elm Florist,2026-12-04,2027-01-03,90.00\nINV-1017,Birch Dental,2026-12-05,2027-01-04,450.00\nINV-1018,Dunn Legal,2026-12-15,2027-01-14,500.00\nINV-1019,Cedar Cafe,2027-01-05,2027-02-04,310.00\nINV-1020,Acme Tools,2027-01-06,2027-02-05,720.00\n",
+   "payments/2026-12.csv": "payment_id,date,customer,amount,memo\nP-1201,2026-12-02,Birch Dental,450.00,\nP-1202,2026-12-06,Dunn Legal,1750.50,Inv-1009 final\nP-1203,2026-12-09,Elm Florist,315.00,\"INV-1012, INV-1016\"\nP-1204,2026-12-15,Acme Tools,500.00,INV-1015\nP-1205,2026-12-18,Birch Dental,100.00,INV-2001\nP-1206,2026-12-20,Dunn Legal,980.00,\nP-1207,2026-12-22,Cedar Cafe,50.00,\n",
+   "payments/2027-01.csv": "payment_id,date,customer,amount,memo\nP-0101,2027-01-04,Birch Dental,450.00,INV-1017\nP-0102,2027-01-08,Acme Tools,600.00,\nP-0103,2027-01-10,Dunn Legal,600.00,INV-1018\nP-0104,2027-01-20,Cedar Cafe,310.00,INV-1019 inv-1019\nP-0105,2027-01-25,Elm Florist,40.00,\n"
+  },
+  "argv": [
+   "python",
+   "reconcile.py",
+   "2027-01"
+  ],
+  "want": {
+   "out/2027-01/ar_status.csv": "invoice,customer,amount,paid,balance,status\nINV-1001,Acme Tools,1200.00,1200.00,0.00,paid\nINV-1002,Birch Dental,450.00,450.00,0.00,paid\nINV-1003,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1004,Dunn Legal,2000.00,2000.00,0.00,paid\nINV-1005,Acme Tools,800.00,800.00,0.00,paid\nINV-1006,Elm Florist,150.00,150.00,0.00,paid\nINV-1007,Birch Dental,450.00,450.00,0.00,paid\nINV-1008,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1009,Dunn Legal,1750.50,1750.50,0.00,paid\nINV-1010,Acme Tools,640.25,640.25,0.00,paid\nINV-1011,Birch Dental,450.00,450.00,0.00,paid\nINV-1012,Elm Florist,225.00,225.00,0.00,paid\nINV-1013,Cedar Cafe,300.00,300.00,0.00,paid\nINV-1014,Dunn Legal,980.00,980.00,0.00,paid\nINV-1015,Acme Tools,1100.00,1100.00,0.00,paid\nINV-1016,Elm Florist,90.00,90.00,0.00,paid\nINV-1017,Birch Dental,450.00,450.00,0.00,paid\nINV-1018,Dunn Legal,500.00,500.00,0.00,paid\nINV-1019,Cedar Cafe,310.00,310.00,0.00,paid\nINV-1020,Acme Tools,720.00,0.00,720.00,open\n",
+   "out/2027-01/exceptions.csv": "payment_id,date,customer,amount,reason\nP-0103,2027-01-10,Dunn Legal,100.00,overpayment\nP-0105,2027-01-25,Elm Florist,40.00,no open invoice\n"
+  }
+ }
+]

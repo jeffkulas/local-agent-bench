@@ -1,0 +1,13 @@
+id: F9-9
+family: F9
+level: 6
+expect: done
+task: The notes in notes/ are from the project's meetings. What is the launch date that is agreed now?
+  A later decision replaces an earlier one; proposals that were not agreed do not count. Write the date
+  as YYYY-MM-DD, followed by the name of the note that records that decision, to answer.txt.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

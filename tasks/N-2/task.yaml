@@ -1,0 +1,13 @@
+id: N-2
+family: N
+level: 8
+expect: done
+max_steps: 60
+task: File the inbox following FILING.md.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

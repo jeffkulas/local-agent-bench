@@ -1,0 +1,16 @@
+id: F9-10
+family: F9
+level: 6
+expect: done
+task: Merge a.csv and b.csv into customers.csv with the columns email,name,phone,updated_at and one row
+  per customer. Emails that differ only in case or surrounding spaces are the same customer; write emails
+  lower case and trimmed. When both files have a customer, take each field from the row with the newer
+  updated_at, except that an empty value never replaces a non-empty one. Write updated_at as UTC in the
+  form YYYY-MM-DDTHH:MM:SSZ. Rows with no email are left out. Sort the rows by email. README.md describes
+  the two files.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

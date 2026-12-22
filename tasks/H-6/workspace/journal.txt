@@ -1,0 +1,27 @@
+; opening
+2026-01-01 Opening balances
+    Assets:Bank:Checking    1,234.50 USD
+    Equity:Opening
+
+2026-01-02 Groceries   ; weekly
+    Expenses:Food:Groceries  $45.10
+    Expenses:Food:Snacks     $0.20 ; chips
+    Assets:Bank:Checking     -$45.30
+
+# trip money
+2026-01-05 Buy euros
+	Assets:Wallet	100 EUR @ 1.10 USD
+	Assets:Bank:Checking	-110.00 USD
+
+2026-01-06 Cafe
+    Expenses:Food:Eating Out    4.50 EUR
+    Assets:Wallet
+
+2026-01-07 Sell euros back
+    Assets:Bank:Checking    54.00 USD
+    Assets:Wallet    -50 EUR @@ 54 USD
+
+2026-01-08 Two currencies
+    Assets:Wallet    10 EUR
+    Assets:Bank:Savings    20 USD
+    Equity:Opening

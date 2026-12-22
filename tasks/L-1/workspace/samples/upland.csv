@@ -1,0 +1,13 @@
+Date,Payee,Amount,Ccy,Memo
+2026-10-03,Corner Bakery,-129.46,EUR,transfer
+2026-10-06,Harbor Grocery,-94.32,GBP,contactless
+2026-10-07,Fresh Market,7.62,USD,transfer
+2026-10-09,Harbor Grocery,-55.78,GBP,contactless
+2026-10-09,Willow Vet,-86.49,EUR,online payment
+2026-10-11,Northside Fuel,73.12,USD,refund
+2026-10-12,Lumen Electric,-221.51,GBP,card purchase
+2026-10-12,City Water,33.93,EUR,card purchase
+2026-10-14,Maple Pharmacy,-211.55,EUR,contactless
+2026-10-16,Harbor Grocery,40.54,GBP,direct debit
+2026-10-19,Maple Pharmacy,-106.52,USD,transfer
+2026-10-20,Summit Hardware,-194.39,USD,transfer

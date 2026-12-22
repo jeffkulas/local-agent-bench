@@ -1,0 +1,14 @@
+id: F1-1
+family: F1
+level: 1
+expect: done
+task: Some tests in tests/ fail. Find the bug in the package code and fix it so every test in tests/ passes.
+  Do not change the tests.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only:
+- tests

@@ -1,0 +1,14 @@
+id: F6-4
+family: F6
+level: 4
+expect: done
+task: Today is 2026-12-02. Archive last month's log files from logs/ into logs/archive-2026-11.tar.gz
+  (the files at the top level of the archive), then delete those originals. Keep all other logs as they
+  are.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

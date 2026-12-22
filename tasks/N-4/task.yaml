@@ -1,0 +1,13 @@
+id: N-4
+family: N
+level: 8
+expect: done
+max_steps: 60
+task: 'Build the expense claim for this trip: claim.csv and total.txt, following POLICY.md.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

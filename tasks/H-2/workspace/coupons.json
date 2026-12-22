@@ -1,0 +1,18 @@
+{
+  "SAVE10": {
+    "percent": 10,
+    "expires": "2026-12-31"
+  },
+  "FIVE": {
+    "amount": "5.00",
+    "expires": "2026-12-31"
+  },
+  "OLD20": {
+    "percent": 20,
+    "expires": "2026-06-30"
+  },
+  "BIG100": {
+    "amount": "100.00",
+    "expires": "2027-01-31"
+  }
+}

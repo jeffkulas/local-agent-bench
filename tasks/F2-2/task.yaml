@@ -1,0 +1,12 @@
+id: F2-2
+family: F2
+level: 2
+expect: done
+task: Implement merge_intervals in intervals.py as its docstring describes.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

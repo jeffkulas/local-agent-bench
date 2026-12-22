@@ -1,0 +1,5 @@
+Merchant: Pub Lunch
+Date: 2025-03-06
+Category: meal
+Total: GBP 59.00
+Receipt no: P-9

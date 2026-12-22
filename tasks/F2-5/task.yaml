@@ -1,0 +1,15 @@
+id: F2-5
+family: F2
+level: 5
+expect: done
+task: Write todo.py, a command-line to-do list kept in todo.txt in the current directory. `python todo.py
+  add TEXT` appends TEXT as a new line. `python todo.py list` prints the items numbered from 1 as "1.
+  TEXT", one per line (nothing if there are none). Any other command, or a missing argument, prints an
+  error to stderr and exits with code 2.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

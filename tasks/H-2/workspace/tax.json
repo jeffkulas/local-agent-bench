@@ -1,0 +1,19 @@
+{
+  "CA": {
+    "rate": "0.0725",
+    "exempt": [
+      "food"
+    ]
+  },
+  "NY": {
+    "rate": "0.08875",
+    "exempt": [
+      "food",
+      "clothing"
+    ]
+  },
+  "OR": {
+    "rate": "0",
+    "exempt": []
+  }
+}

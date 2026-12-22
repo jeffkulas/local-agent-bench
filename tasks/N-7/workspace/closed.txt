@@ -1,0 +1,3 @@
+# days the library is closed (besides Sundays)
+2026-03-05
+2026-03-20

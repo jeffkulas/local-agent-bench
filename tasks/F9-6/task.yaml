@@ -1,0 +1,14 @@
+id: F9-6
+family: F9
+level: 6
+expect: done
+task: app.log is a day of request logs. How many distinct users had a failed request (status 500 or above)
+  that was not followed by a successful retry? A successful retry is a request by the same user to the
+  same path with a status below 400, 60 seconds or less after the failure. Ignore anonymous requests (user=-).
+  Write the number to answer.txt.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

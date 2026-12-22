@@ -1,0 +1,13 @@
+id: N-5
+family: N
+level: 8
+expect: done
+max_steps: 60
+task: Build the event roster and waitlist from the registrations, following RULES.md.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

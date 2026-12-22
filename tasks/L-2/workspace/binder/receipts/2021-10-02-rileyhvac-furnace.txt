@@ -1,0 +1,11 @@
+RILEY HVAC
+SALES RECEIPT
+Date: 2021-10-02
+Order: 822980
+
+1 x Torrin TG-96 gas furnace                     3900.00
+Delivery                                        49.00
+TOTAL                                         3949.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

@@ -1,0 +1,15 @@
+id: H-2
+family: H
+level: 8
+expect: done
+max_steps: 60
+task: Implement price() in shop/pricing.py as PRICING.md describes, using coupons.json and tax.json. Add
+  tests. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+- delete_file
+read_only: []

@@ -1,0 +1,5 @@
+Merchant: Bakery
+Date: 2025-03-06
+Category: meal
+Amount: $5.00
+Receipt no: K-3

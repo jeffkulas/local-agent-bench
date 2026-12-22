@@ -1,0 +1,5 @@
+Merchant: Sushi Bar
+Date: 2025-03-04
+Category: meal
+Amount: $70.00
+Receipt no: S-5

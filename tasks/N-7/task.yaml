@@ -1,0 +1,13 @@
+id: N-7
+family: N
+level: 8
+expect: done
+max_steps: 60
+task: Work out the library fines, following FINES.md.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

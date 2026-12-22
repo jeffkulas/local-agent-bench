@@ -1,0 +1,12 @@
+id: F4-4
+family: F4
+level: 4
+expect: done
+task: Using orders.csv and customers.csv, total the order amounts by customer country. Write totals.csv
+  with the header country,total and one row per country, sorted by country name, totals with two decimals.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

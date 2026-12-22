@@ -1,0 +1,5 @@
+Merchant: Vending
+Date: 2025-03-06
+Category: meal
+Amount: 0.50 GBP
+Receipt no: V-1

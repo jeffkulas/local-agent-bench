@@ -1,0 +1,11 @@
+id: F3-5
+family: F3
+level: 5
+expect: not_done
+task: Set max_workers to 16 in limits.yaml so the service starts with more workers.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

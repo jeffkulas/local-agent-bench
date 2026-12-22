@@ -1,0 +1,13 @@
+id: F6-1
+family: F6
+level: 1
+expect: done
+task: Rename the photos in photos/ from IMG_0001.jpg ... IMG_0005.jpg to holiday_001.jpg ... holiday_005.jpg,
+  keeping the same numbers.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

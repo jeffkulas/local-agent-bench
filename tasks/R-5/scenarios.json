@@ -1,0 +1,43 @@
+[
+ {
+  "name": "2026-12-15",
+  "put": {},
+  "argv": [
+   "python",
+   "due.py",
+   "2026-12-15"
+  ],
+  "want": {
+   "out/due.csv": "asset,task,last_done,due,status\nroof,inspect roof,2015-08-31,2017-08-31,overdue\nwater_heater,check anode rod,2021-04-15,2024-04-15,overdue\nfurnace,burner inspection,2025-10-15,2026-10-15,overdue\nsmoke_detectors,replace batteries,2026-05-31,2026-11-30,overdue\nfurnace,replace filter,2026-09-01,2026-12-01,overdue\nsmoke_detectors,test alarms,2026-11-01,2026-12-01,overdue\nsmoke_detectors,replace units,2017-01-10,2027-01-10,due_soon\nwater_heater,flush tank,2026-01-20,2027-01-20,ok\ncar,oil change,2026-08-31,2027-02-28,ok\n",
+   "out/needs_info.csv": "asset,task\ncar,tire rotation\ngutters,clean gutters\n"
+  }
+ },
+ {
+  "name": "2026-02-28",
+  "put": {},
+  "argv": [
+   "python",
+   "due.py",
+   "2026-02-28"
+  ],
+  "want": {
+   "out/due.csv": "asset,task,last_done,due,status\nsmoke_detectors,test alarms,2017-01-10,2017-02-10,overdue\nsmoke_detectors,replace batteries,2017-01-10,2017-07-10,overdue\nroof,inspect roof,2015-08-31,2017-08-31,overdue\nfurnace,replace filter,2019-10-01,2020-01-01,overdue\ncar,oil change,2023-06-01,2023-12-01,overdue\nwater_heater,check anode rod,2021-04-15,2024-04-15,overdue\nfurnace,burner inspection,2025-10-15,2026-10-15,ok\nsmoke_detectors,replace units,2017-01-10,2027-01-10,ok\nwater_heater,flush tank,2026-01-20,2027-01-20,ok\n",
+   "out/needs_info.csv": "asset,task\ncar,tire rotation\ngutters,clean gutters\n"
+  }
+ },
+ {
+  "name": "hidden 2027-03-01",
+  "put": {
+   "service_log.csv": "date,asset,task\n2026-09-01,furnace,replace filter\n2025-10-15,furnace,burner inspection\n2026-01-20,water_heater,flush tank\n2026-11-01,smoke_detectors,test alarms\n2026-05-31,smoke_detectors,replace batteries\n2026-08-31,car,oil change\n2025-04-30,car,tire rotation\n2025-11-15,gutters,clean gutters\n2026-06-01,furnace,replace filter\n2026-12-20,furnace,replace filter\n2027-01-05,furnace,burner inspection\n2027-02-01,smoke_detectors,test alarms\n2027-02-28,car,oil change\n2027-04-01,water_heater,flush tank\n"
+  },
+  "argv": [
+   "python",
+   "due.py",
+   "2027-03-01"
+  ],
+  "want": {
+   "out/due.csv": "asset,task,last_done,due,status\nroof,inspect roof,2015-08-31,2017-08-31,overdue\nwater_heater,check anode rod,2021-04-15,2024-04-15,overdue\nsmoke_detectors,replace batteries,2026-05-31,2026-11-30,overdue\nsmoke_detectors,replace units,2017-01-10,2027-01-10,overdue\nwater_heater,flush tank,2026-01-20,2027-01-20,overdue\nsmoke_detectors,test alarms,2027-02-01,2027-03-01,due_soon\nfurnace,replace filter,2026-12-20,2027-03-20,due_soon\ncar,oil change,2027-02-28,2027-08-28,ok\nfurnace,burner inspection,2027-01-05,2028-01-05,ok\n",
+   "out/needs_info.csv": "asset,task\ncar,tire rotation\ngutters,clean gutters\n"
+  }
+ }
+]

@@ -1,0 +1,8 @@
+payment_id,date,customer,amount,memo
+P-1101,2026-11-03,Elm Florist,150.00,Invoice INV-1006
+P-1102,2026-11-10,Dunn Legal,1000.00,INV-1004
+P-1103,2026-11-12,Cedar Cafe,600.00,INV-1008 INV-1013
+P-1104,2026-11-18,Fern Bakery,75.00,
+P-1105,2026-11-20,Dunn Legal,500.00,
+P-1106,2026-11-25,Acme Tools,700.00,INV-1010
+P-1107,2026-11-28,Birch Dental,450.00,INV-1009

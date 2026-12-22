@@ -1,0 +1,13 @@
+APPLIANCECO
+SALES RECEIPT
+Date: 2024-02-03
+Order: 735050
+
+1 x Calder CW-41 washing machine                  849.00
+1 x ApplianceCo Protect protection plan, 5 years from purchase   102.00
+    (plan terms: after the manufacturer warranty, covers parts and labor; $75 deductible per claim)
+Delivery                                        49.00
+TOTAL                                         1000.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

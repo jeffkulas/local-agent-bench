@@ -1,0 +1,11 @@
+APPLIANCECO
+SALES RECEIPT
+Date: 2024-02-03
+Order: 637350
+
+1 x Calder CD-41 clothes dryer                    749.00
+Delivery                                        49.00
+TOTAL                                          798.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

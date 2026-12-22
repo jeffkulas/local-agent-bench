@@ -1,0 +1,11 @@
+FIXITMART
+SALES RECEIPT
+Date: 2024-04-22
+Order: 641258
+
+1 x Fieldmark FM-420 riding mower                    2650.00
+Delivery                                        49.00
+TOTAL                                         2699.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

@@ -1,0 +1,13 @@
+invoice,customer,amount,paid,balance,status
+INV-2043,Lakeside Cafe,1000.00,0.00,1000.00,open
+INV-2044,Lakeside Cafe,800.00,0.00,800.00,open
+INV-2047,Pine Studio,375.00,375.00,0.00,paid
+INV-2048,Oak Clinic,450.00,0.00,450.00,open
+INV-2049,Oak Clinic,450.00,0.00,450.00,open
+INV-2050,Harbor Inn,640.00,0.00,640.00,open
+INV-2052,Lakeside Cafe,900.00,0.00,900.00,open
+INV-2053,Ridge Motors,1200.00,0.00,1200.00,open
+INV-2055,Mill Bakery,300.00,0.00,300.00,open
+INV-2056,Mill Bakery,250.00,0.00,250.00,open
+INV-2060,Vale Farms,200.00,0.00,200.00,open
+INV-2061,Birch Dental,450.00,325.00,125.00,partial

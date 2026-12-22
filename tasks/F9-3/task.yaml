@@ -1,0 +1,13 @@
+id: F9-3
+family: F9
+level: 6
+expect: done
+task: Make billing.checkout.total apply the coupon when one is given (the coupon codes and their percentages
+  are in billing/coupons.py). Add tests for it. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

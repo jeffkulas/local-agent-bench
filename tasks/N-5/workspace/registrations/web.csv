@@ -1,0 +1,16 @@
+timestamp,name,email,ticket,diet
+2026-03-01T09:00:00,Anna Schmidt,anna.schmidt@ex.com,standard,vegetarian
+2026-03-01T09:05:00,Ben Okafor,ben@ex.com,student,none
+2026-03-01T09:10:00,Carla  Diaz,carla@ex.com,student,Vegan / Nut-free
+2026-03-01T09:20:00,Dan Wu,dan@ex.com,standard,-
+2026-03-01T09:30:00,Eva Novak,eva@ex.com,student,
+2026-03-01T10:00:00,Anna Stone,anna.stone@ex.com,standard,Gluten-free
+2026-03-01T10:15:00,Femi Ade,femi@ex.com,student,halal
+2026-03-01T10:40:00,Gus Lind,gus@ex.com,standard,
+2026-03-01T11:00:00,Hana Sato,hana@ex.com,student,"vegetarian, "
+2026-03-01T12:00:00,Ivo Petrov,ivo@ex.com,standard,
+2026-03-02T08:00:00,Jo Kim, JO@EX.COM ,standard,vegan
+2026-03-02T09:00:00,Kai Berg,kai@ex.com,standard,
+2026-03-02T09:30:00,Lena Roth,lena@ex.com,standard,
+2026-03-03T10:00:00,Mo Farah,mo@ex.com,standard,
+2026-03-03T11:00:00,Nina Vos,nina@ex.com,standard,

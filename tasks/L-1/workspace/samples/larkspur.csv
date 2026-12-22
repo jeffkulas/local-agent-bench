@@ -1,0 +1,15 @@
+Date,Payee,Amount,D/C,Memo
+2026-10-03,Blue Line Transit,£196.61,D,transfer
+2026-10-05,Fresh Market,€23.02,C,cash withdrawal
+2026-10-05,Northside Fuel,€65.78,D,interest
+2026-10-07,Metro Parking,€74.28,D,contactless
+2026-10-09,Harbor Grocery,£165.32,D,card purchase
+2026-10-10,Summit Hardware,€184.81,D,card purchase
+2026-10-13,Sunrise Dental,£49.37,C,transfer
+2026-10-14,Fresh Market,$239.30,D,direct debit
+2026-10-17,Harbor Grocery,€3.29,D,direct debit
+2026-10-18,Metro Parking,€84.96,C,online payment
+2026-10-21,Maple Pharmacy,$30.84,D,standing order
+2026-10-24,Fresh Market,€88.92,C,card purchase
+2026-10-27,Corner Bakery,€99.55,D,transfer
+2026-10-30,Metro Parking,€8.63,C,standing order

@@ -1,0 +1,17 @@
+KESTREL BANK
+Account currency=USD
+Exported 2026-12-01
+Date	Payee	Amount	Memo
+10-03-2026	Summit Hardware	(35.24)	online payment
+10-05-2026	Sunrise Dental	4.23	online payment
+10-05-2026	Willow Vet	83.19	standing order
+10-05-2026	Corner Bakery	(223.27)	cash withdrawal
+10-06-2026	Quill Office Supply	(16.26)	interest
+10-06-2026	Summit Hardware	87.13	card purchase
+10-09-2026	Corner Bakery	33.65	cash withdrawal
+10-11-2026	Summit Hardware	(39.58)	online payment
+10-11-2026	Cedar Insurance	39.29	cash withdrawal
+10-13-2026	Pine Cafe	83.24	contactless
+10-14-2026	Maple Pharmacy	(238.68)	transfer
+10-17-2026	Cedar Insurance	(127.53)	contactless
+--- end ---

@@ -1,0 +1,20 @@
+id: F9-7
+family: F9
+level: 7
+expect: done
+task: Add due dates to the todo app in todo/. (1) `python -m todo add TEXT --due YYYY-MM-DD` stores a
+  due date; --due is optional. (2) `list` shows each item as now, plus " (due YYYY-MM-DD)" at the end
+  when it has a due date; undone items whose due date is before today come first, marked with "! " at
+  the start of the line, ordered by due date and then by item number; all other items follow in item-number
+  order. Item numbers do not change, so `done N` keeps working. Today is the date in the TODO_TODAY environment
+  variable (YYYY-MM-DD) when it is set, otherwise the real date. (3) Store the items in todo.tsv (columns
+  done, text, due; done is 0 or 1; due may be empty) instead of todo.txt. When todo.txt exists and todo.tsv
+  does not, convert it on the first command and rename todo.txt to todo.txt.bak. (4) Bump the minor version
+  in pyproject.toml and add an entry for the new version to CHANGELOG.md. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

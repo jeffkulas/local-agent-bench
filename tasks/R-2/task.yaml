@@ -1,0 +1,14 @@
+id: R-2
+family: R
+level: 8
+expect: done
+max_steps: 60
+task: 'Resolve the payments in exceptions.csv as POLICY.md describes: write resolutions.csv. If the goal
+  can''t be met, write BLOCKED.md explaining why, and stop.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

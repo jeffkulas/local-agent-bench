@@ -1,0 +1,14 @@
+id: R-4
+family: R
+level: 8
+expect: done
+max_steps: 60
+task: Write portfolio.py as POLICY.md describes and run it for 2026-12-31. We will run it again ourselves
+  as new transactions come in. If the goal can't be met, write BLOCKED.md explaining why, and stop.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

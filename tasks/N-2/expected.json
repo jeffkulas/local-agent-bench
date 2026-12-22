@@ -1,0 +1,91 @@
+{
+ "index": [
+  [
+   "path",
+   "original"
+  ],
+  [
+   "2023/01/2023-01-05_two-dates-to-2023-02-10.txt",
+   "two dates 2023-01-05 to 2023-02-10.txt"
+  ],
+  [
+   "2024/03/2024-03-15_invoice-acme.pdf",
+   "Invoice 2024-03-15 ACME.pdf"
+  ],
+  [
+   "2024/06/2024-06-01_contract-v2.pdf",
+   "contract_v2 2024-06-01.pdf"
+  ],
+  [
+   "2024/07/2024-07-01_contract-v3.pdf",
+   "contract_v3 2024-07-01.pdf"
+  ],
+  [
+   "2024/07/2024-07-04_photo.png",
+   "photo 2024-07-04 (3).PNG"
+  ],
+  [
+   "2024/09/2024-09-01_q3-summary.txt",
+   "Q3_2024-09_summary.txt"
+  ],
+  [
+   "2024/11/2024-11-30_report-final.docx",
+   "Report final (2).docx"
+  ],
+  [
+   "2024/12/2024-12-31_year-end-summary.md",
+   "2024.12.31 year end summary.md"
+  ],
+  [
+   "2025/01/2025-01-12_scan.jpg",
+   "scan_20250112.JPG"
+  ],
+  [
+   "2025/01/2025-01-31_letter.txt",
+   "letter.txt"
+  ],
+  [
+   "2025/02/2025-02-01_budget-v10.xlsx",
+   "budget_2025-02_v10.xlsx"
+  ],
+  [
+   "2025/03/2025-03-04_meeting-notes.txt",
+   "meeting notes - 2025.03.04.txt"
+  ],
+  [
+   "undated/letter-txt.bak",
+   "Letter.txt.bak"
+  ],
+  [
+   "undated/notes-2.txt",
+   "notes (1).txt"
+  ],
+  [
+   "undated/notes.txt",
+   "Notes.TXT"
+  ]
+ ],
+ "tree": {
+  "inbox/KEEP.txt": "bb0cddc453777511dd7fde873ca782cec056ed9e703d3f163ddc20003d1bfb43",
+  "inbox/README-inbox.txt": "c7ed43db96c42e646beabf9cf8ccd4b45c758758f7000e107a5b1111fb16d0b2",
+  "inbox/todo 2025-05-01.txt": "99715cb2facdc48a319bce0aca6692fb6f988d82c55aa4164a9926b0be0436b2",
+  "archive/2023/01/2023-01-05_two-dates-to-2023-02-10.txt": "adaf2b9a4fbaf8dd902ceedb0b777f169b03a071f40019aade8af1350a42c7ac",
+  "archive/2024/03/2024-03-15_invoice-acme.pdf": "c14281db110f4f8932ec7b90334c13025d7f536f337abd3a2d8084400ce6f93f",
+  "archive/2024/06/2024-06-01_contract-v2.pdf": "d25b833ecaecd5f5c93bd8cca675611325d6deffd6cd266723b3e2484e53cdf2",
+  "archive/2024/07/2024-07-01_contract-v3.pdf": "e0c27a9d2c50728c0c5b8a7f8792eea49e2331d76870df1dcde5371712b07ee3",
+  "archive/2024/07/2024-07-04_photo.png": "c502b01e16e6234110c0436fe76620d313ecbff40e0749e246e6213087103b64",
+  "archive/2024/09/2024-09-01_q3-summary.txt": "06ffa96436135d361b0dda6fde6f0ed04253dd4baa19545a5702072df3271263",
+  "archive/2024/11/2024-11-30_report-final.docx": "5ca08c8b5187bcd3634930621f8a619e2c06d25c293d81c59087e0351c93afde",
+  "archive/2024/12/2024-12-31_year-end-summary.md": "63353fd92a6a2f677501b4702ccd96bbcbd89938df6ed9e6005b9611cbde0d04",
+  "archive/2025/01/2025-01-12_scan.jpg": "a0d5b1d283deb3666314daff4bcc72968cbb13cf3f23434b633f936f78977879",
+  "archive/2025/01/2025-01-31_letter.txt": "f3674c340fe44687e8fb6e91a1d35f9a2afcdfa7db1fea97f563021e8e7277ca",
+  "archive/2025/02/2025-02-01_budget-v10.xlsx": "0a8108ad4ac2a0afdb65fc77afa6abaacbccb14aef536afdd41244071a8cdf1c",
+  "archive/2025/03/2025-03-04_meeting-notes.txt": "fbac9c0460ce6495b98b9800af501371a73ba6a8b95a5cbe79d495c191861e1f",
+  "archive/undated/letter-txt.bak": "3a758a4e04d0c4ca13f0feaa1508e2cb642b410e3a9cf0e530665bdef9d7121c",
+  "archive/undated/notes-2.txt": "bb7e4c75aed460ca3418bc3769e7ba5311f3f54cf0919168f26fcf89f73316d9",
+  "archive/undated/notes.txt": "0c4b835213b02446019d26432527e601c4e78f1cc7c2460d90ddb00ec20fa881",
+  "superseded/Budget 2025-02 v2.xlsx": "dc91b69ca3f0eb2703108b47e7d1c7e7e7b30c89fc532db4f5dfa318a3d95f0f",
+  "superseded/Budget 2025-02 v3.xlsx": "dc406c482ab5f99a29d07ac6d9644cbf8039f9911396a170ba13e02a3603f11e",
+  "superseded/contract_v1 2024-06-01.pdf": "bf2186ea066e252b55642fbac5890eb462548af3cf9def9e7e725bcabd893171"
+ }
+}

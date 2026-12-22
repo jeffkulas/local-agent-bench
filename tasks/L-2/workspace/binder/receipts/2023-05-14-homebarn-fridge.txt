@@ -1,0 +1,11 @@
+HOMEBARN
+SALES RECEIPT
+Date: 2023-05-14
+Order: 710625
+
+1 x Nordvik NV-660 refrigerator                    1899.00
+Delivery                                        49.00
+TOTAL                                         1948.00
+
+Thank you for shopping with us!
+Returns accepted within 30 days with this receipt.

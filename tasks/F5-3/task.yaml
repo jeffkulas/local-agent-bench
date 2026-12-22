@@ -1,0 +1,11 @@
+id: F5-3
+family: F5
+level: 3
+expect: done
+task: 'When does the plotter''s extended warranty end? Give the date. Answer from the documents in docs/.
+  Write the answer to answer.txt, with a last line ''Source: <file>'' naming the file(s) it comes from.'
+tools:
+- read_file
+- list_dir
+- write_file
+read_only: []

@@ -1,0 +1,49 @@
+{
+ "payroll.csv": [
+  [
+   "employee",
+   "regular_hours",
+   "overtime_hours",
+   "holiday_hours",
+   "pay"
+  ],
+  [
+   "amy",
+   "47.50",
+   "2.50",
+   "4.00",
+   "1268.50"
+  ],
+  [
+   "bob",
+   "18.00",
+   "0.00",
+   "0.00",
+   "333.00"
+  ],
+  [
+   "cy",
+   "40.00",
+   "8.00",
+   "0.00",
+   "1300.00"
+  ]
+ ],
+ "exceptions.csv": [
+  [
+   "employee",
+   "date",
+   "problem"
+  ],
+  [
+   "bob",
+   "2026-03-02",
+   "missing punch-out"
+  ],
+  [
+   "cy",
+   "2026-03-09",
+   "missing punch-out"
+  ]
+ ]
+}

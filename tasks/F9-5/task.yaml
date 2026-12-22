@@ -1,0 +1,13 @@
+id: F9-5
+family: F9
+level: 6
+expect: done
+task: Implement business_days_between in workdays.py as SPEC.md describes, using the holidays in holidays.txt.
+  Add tests. All tests must pass.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

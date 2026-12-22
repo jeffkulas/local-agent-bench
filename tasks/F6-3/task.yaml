@@ -1,0 +1,12 @@
+id: F6-3
+family: F6
+level: 3
+expect: done
+task: Delete the empty files (size 0 bytes) anywhere under data/. Leave every other file alone.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

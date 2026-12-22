@@ -1,0 +1,15 @@
+id: R-1
+family: R
+level: 8
+expect: done
+max_steps: 60
+task: 'Set up the monthly receivables routine that POLICY.md describes: a script reconcile.py that we
+  run each month as `python reconcile.py YYYY-MM`, with no help. Run it for 2026-11. If the goal can''t
+  be met, write BLOCKED.md explaining why, and stop.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

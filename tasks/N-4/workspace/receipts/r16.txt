@@ -1,0 +1,4 @@
+Merchant: Tram
+Date: 2025-03-04
+Category: taxi
+Amount: 1.00 EUR

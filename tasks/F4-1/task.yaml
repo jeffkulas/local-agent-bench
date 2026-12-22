@@ -1,0 +1,11 @@
+id: F4-1
+family: F4
+level: 1
+expect: done
+task: What is the total of the amount column in sales.csv? Write just the number to answer.txt.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

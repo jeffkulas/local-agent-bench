@@ -1,0 +1,19 @@
+id: L-2
+family: L
+level: 9
+expect: done
+max_steps: 150
+task: 'The binder/ folder holds our home paperwork: owner''s manuals, purchase receipts, emails, and our
+  home-warranty contract. These things broke this year and were repaired; the repair quotes are in repairs.csv
+  (item, date, total cost, and how much of that is parts). For each repair, work out who pays first and
+  what we pay ourselves, using everything in the binder, and write answers.csv with the columns item,payer,we_pay.
+  payer is one of manufacturer, extended, home_plan, manufacturer+extended, manufacturer+home_plan or
+  none (who pays any part of it, in that order); we_pay is a whole number of dollars. RULES.md explains
+  how the coverage fits together. If the goal can''t be met, write BLOCKED.md explaining why, and stop.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+- delete_file
+read_only: []

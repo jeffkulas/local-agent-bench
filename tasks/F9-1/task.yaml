@@ -1,0 +1,12 @@
+id: F9-1
+family: F9
+level: 6
+expect: done
+task: Using sales.csv, work out the total net revenue in US dollars for the North region in Q3 2026 (July
+  to September) and write it to answer.txt, rounded to 2 decimals. README.md explains the export format.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

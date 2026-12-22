@@ -1,0 +1,11 @@
+id: F3-3
+family: F3
+level: 3
+expect: done
+task: Turn off telemetry in app.toml. Keep the file's comments.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

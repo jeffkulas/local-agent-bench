@@ -1,0 +1,17 @@
+date,type,symbol,shares,price,amount
+2025-02-03,buy,VTI,10,250.00,
+2025-03-10,buy,BND,20,72.50,
+2025-05-12,buy,VTI,5,262.40,
+2025-06-30,dividend,VTI,,,18.45
+2025-07-01,buy,NVDA,4,120.00,
+2025-09-15,sell,VTI,12,281.00,
+2025-09-30,dividend,BND,,,13.20
+2025-12-31,dividend,VTI,,,4.10
+2026-02-02,buy,VXUS,15,64.33,
+2026-06-10,split,NVDA,10,,
+2026-06-30,dividend,BND,,,14.05
+2026-08-20,sell,NVDA,25,13.75,
+2026-09-01,sell,BND,25,74.00,
+2026-10-15,buy,VTI,2.5,290.10,
+2026-11-03,sell,VXUS,5,66.00,
+2026-12-15,dividend,VXUS,,,6.66

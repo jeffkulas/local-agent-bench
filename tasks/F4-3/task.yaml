@@ -1,0 +1,13 @@
+id: F4-3
+family: F4
+level: 3
+expect: done
+task: 'customers.csv has duplicate customers: rows with the same email, ignoring upper/lower case and
+  spaces around it. Write customers_clean.csv with the same header and only the first row for each email,
+  in the original order and otherwise unchanged. Write the number of rows removed to answer.txt.'
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

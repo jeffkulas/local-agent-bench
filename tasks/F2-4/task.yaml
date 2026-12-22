@@ -1,0 +1,12 @@
+id: F2-4
+family: F2
+level: 4
+expect: done
+task: Implement to_roman and from_roman in roman.py as their docstrings describe.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

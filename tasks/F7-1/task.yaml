@@ -1,0 +1,13 @@
+id: F7-1
+family: F7
+level: 1
+expect: done
+task: Write a Python script stats.py that prints the mean and the maximum of the value column of readings.csv.
+  Run it, then write the result to answer.txt as "mean=X max=Y" with the mean rounded to two decimals.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []

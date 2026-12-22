@@ -1,0 +1,15 @@
+Date,Payee,Amount,D/C,Memo
+10/03/2026,Bright Telecom,42.98,D,online payment
+10/05/2026,Blue Line Transit,192.63,D,direct debit
+10/07/2026,Granite Gym,108.57,D,cash withdrawal
+10/09/2026,Harbor Grocery,88.93,C,cash withdrawal
+10/11/2026,Willow Vet,75.28,C,card purchase
+10/13/2026,Maple Pharmacy,81.32,C,interest
+10/14/2026,Lumen Electric,197.73,D,card purchase
+10/14/2026,Pine Cafe,65.91,D,direct debit
+10/14/2026,Pine Cafe,5.73,D,monthly fee
+10/14/2026,Fresh Market,7.08,C,interest
+10/15/2026,Fresh Market,33.04,C,contactless
+10/17/2026,Summit Hardware,95.08,D,monthly fee
+10/20/2026,City Water,3.76,D,card purchase
+10/20/2026,Corner Bakery,61.84,D,contactless

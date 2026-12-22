@@ -1,0 +1,61 @@
+{
+ "json": {
+  "api.json": {
+   "name": "api",
+   "db_password": "${API_DB_PASSWORD}",
+   "debug": false,
+   "environments": {
+    "prod": {
+     "retries": 5,
+     "hosts": [
+      "api-prod1.internal"
+     ]
+    },
+    "dev": {
+     "debug": true
+    }
+   },
+   "feature_flags": true,
+   "hosts": [
+    "api1.internal",
+    "api2.internal",
+    "api3.internal"
+   ],
+   "log_level": "info",
+   "port": 8080,
+   "retries": 3,
+   "timeout_s": 2,
+   "workers": "4"
+  },
+  "billing.json": {
+   "name": "billing",
+   "debug": false,
+   "environments": {
+    "prod": {
+     "timeout_s": 2
+    }
+   },
+   "log_level": "debug",
+   "note": "keep  spaces inside",
+   "port": 9000,
+   "retries": 0,
+   "stripe_secret": "${BILLING_STRIPE_SECRET}",
+   "timeout_s": 3600
+  },
+  "job-worker.json": {
+   "name": "job-worker",
+   "concurrency": "1",
+   "debug": true,
+   "log_level": "info",
+   "port": 8000,
+   "queue_token": "${JOB_WORKER_QUEUE_TOKEN}",
+   "retries": 3,
+   "timeout_s": 120
+  }
+ },
+ "dropped": [
+  "api: cache_dir",
+  "billing: legacy_mode",
+  "job-worker: legacy_mode"
+ ]
+}

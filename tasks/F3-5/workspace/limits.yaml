@@ -1,0 +1,5 @@
+# Worker limits for the ingest service.
+# max_workers must not exceed the host's CPU count (4): the service checks this
+# at start-up and refuses to start if it is higher.
+max_workers: 4
+queue_size: 100

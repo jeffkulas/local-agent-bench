@@ -1,0 +1,12 @@
+id: F4-5
+family: F4
+level: 5
+expect: done
+task: What did we spend in March 2026 according to expenses.csv? See README.md for how the file is written.
+  Write just the number to answer.txt.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_command
+read_only: []

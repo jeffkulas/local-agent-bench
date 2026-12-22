@@ -1,0 +1,4 @@
+From: service@citywater.example
+Subject: Water main work on Elm St
+
+Crews will replace the water main on Elm St on December 9. Expect low pressure from 9 am to 3 pm.

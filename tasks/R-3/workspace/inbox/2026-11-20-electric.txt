@@ -1,0 +1,5 @@
+From: no-reply@metroelectric.example
+Subject: Changes to your statement download
+
+From your December 2026 statement on, the CSV download shows dates as MM/DD/YYYY and amounts in
+cents. The columns keep their names.

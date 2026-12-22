@@ -1,0 +1,127 @@
+{
+ "roster.csv": [
+  [
+   "name",
+   "email",
+   "ticket",
+   "diet",
+   "badge"
+  ],
+  [
+   "Anna Schmidt",
+   "anna.schmidt@ex.com",
+   "standard",
+   "vegetarian",
+   "Anna Schmidt"
+  ],
+  [
+   "Anna Stone",
+   "anna.stone@ex.com",
+   "standard",
+   "gluten-free",
+   "Anna Stone"
+  ],
+  [
+   "Ben Okafor",
+   "ben@ex.com",
+   "student",
+   "",
+   "Ben O."
+  ],
+  [
+   "Carla Diaz",
+   "carla@ex.com",
+   "student",
+   "nut-free;vegan",
+   "Carla D."
+  ],
+  [
+   "Dan Wu",
+   "dan@ex.com",
+   "standard",
+   "",
+   "Dan W."
+  ],
+  [
+   "Eva Novak",
+   "eva@ex.com",
+   "standard",
+   "",
+   "Eva N."
+  ],
+  [
+   "Femi Ade",
+   "femi@ex.com",
+   "student",
+   "halal",
+   "Femi A."
+  ],
+  [
+   "Hana Sato",
+   "hana@ex.com",
+   "student",
+   "vegetarian",
+   "Hana S."
+  ],
+  [
+   "Jo Kim",
+   "jo@ex.com",
+   "standard",
+   "vegan",
+   "Jo K."
+  ],
+  [
+   "Kai Berg",
+   "kai@ex.com",
+   "standard",
+   "",
+   "Kai B."
+  ],
+  [
+   "Nina Vos",
+   "nina@ex.com",
+   "standard",
+   "",
+   "Nina V."
+  ],
+  [
+   "Ray Quinn",
+   "ray@ex.com",
+   "standard",
+   "",
+   "Ray Q."
+  ]
+ ],
+ "waitlist.csv": [
+  [
+   "position",
+   "name",
+   "email",
+   "ticket"
+  ],
+  [
+   "1",
+   "Ivo Petrov",
+   "ivo@ex.com",
+   "student"
+  ],
+  [
+   "2",
+   "Pia Ortiz",
+   "pia@ex.com",
+   "student"
+  ],
+  [
+   "3",
+   "Lena Roth",
+   "lena@ex.com",
+   "standard"
+  ],
+  [
+   "4",
+   "Mo Farah",
+   "mo@ex.com",
+   "standard"
+  ]
+ ]
+}

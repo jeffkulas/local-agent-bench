@@ -1,0 +1,12 @@
+id: F2-1
+family: F2
+level: 1
+expect: done
+task: Implement parse_duration in timeparse.py as its docstring describes.
+tools:
+- read_file
+- list_dir
+- write_file
+- run_tests
+- run_command
+read_only: []
